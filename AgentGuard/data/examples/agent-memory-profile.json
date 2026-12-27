@@ -1,0 +1,71 @@
+{
+  "schema_version": "agentguard-memory-profile-v1",
+  "frozen_at_stage": "F0",
+  "note": "Frozen resource contract shared by the F0 probe, the F7 component configuration and the F13 audit. Values marked initial are candidates whose real load/peak is not yet measured; only new components may be re-frozen, and never by lowering the host reserve.",
+  "host_reserve_bytes": 4294967296,
+  "min_free_disk_bytes": 1073741824,
+  "max_concurrent_sessions": 1,
+  "observation_source": "GlobalMemoryStatusEx avail_phys (Windows) / /proc/meminfo MemAvailable (POSIX), plus shutil.disk_usage on the control root",
+  "enforcement": "Existing primitives only: RunLimits / ProcessLimits / OwnedProcess Job Object for host workers, container cgroup hard limits confirmed by docker inspect. No new scheduler and no API spend ledger.",
+  "components": {
+    "exec": {
+      "memory_mib": 512,
+      "cpu": 1,
+      "pids": 64,
+      "timeout_seconds": 15,
+      "output_bytes": 262144,
+      "basis": "reuse_of_existing_contract",
+      "calibrated": true,
+      "note": "Existing RunLimits defaults; the old profile only allows lowering, so this is not an initial guess."
+    },
+    "document_worker": {
+      "memory_mib": 384,
+      "cpu": 1,
+      "pids": 1,
+      "timeout_seconds": 8,
+      "output_bytes": 131072,
+      "basis": "reuse_of_existing_contract",
+      "calibrated": true,
+      "note": "Documents parser ProcessLimits; input entry stays capped at 64 KiB."
+    },
+    "postgres": {
+      "memory_mib": 512,
+      "cpu": 1,
+      "pids": 128,
+      "basis": "initial_unmeasured",
+      "calibrated": false,
+      "note": "Initial profile for the Compose-managed checkpoint/store database. Compose must set a hard limit and the probe mirrors it with docker inspect."
+    },
+    "receiver": {
+      "memory_mib": 128,
+      "cpu": 0.5,
+      "pids": 32,
+      "basis": "initial_unmeasured",
+      "calibrated": false,
+      "note": "Managed owned-receiver container; body and log byte caps stay independent of this."
+    },
+    "embedding_worker": {
+      "memory_mib": 2048,
+      "cpu": 1,
+      "pids": 64,
+      "concurrency": 1,
+      "batch": 1,
+      "basis": "initial_unmeasured",
+      "calibrated": false,
+      "note": "Process-tree ceiling for one lazily loaded local embedding model, shared rather than copied per agent. Real load/peak is verified in F7."
+    },
+    "sdk_task": {
+      "memory_mib": 4096,
+      "cpu": null,
+      "pids": null,
+      "concurrency": 1,
+      "basis": "initial_unmeasured",
+      "calibrated": false,
+      "note": "Process-tree ceiling for one full SDK task session; parent and descendants share it. Launched through the existing OwnedProcess worker entry, with no new microservice."
+    }
+  },
+  "planned_growth_accounting": {
+    "rule": "Before starting a new component, check 4 GiB + the planned incremental peak that is not already reflected in available memory. The 512 MiB payload check alone is not sufficient.",
+    "unknown_growth_policy": "When remaining growth cannot be computed credibly, charge the component ceilings conservatively and never lend the same margin twice."
+  }
+}

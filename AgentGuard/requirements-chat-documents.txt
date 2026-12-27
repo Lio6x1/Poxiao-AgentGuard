@@ -1,0 +1,3 @@
+# Optional PDF text extraction. DOCX uses the existing standard-library worker.
+# Current code validates document limits and uses the owned parser process.
+pypdf==6.10.0

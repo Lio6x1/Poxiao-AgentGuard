@@ -1,0 +1,25 @@
+# AgentGuard complete framework - direct dependencies
+#
+# Locked transitively into requirements-agent-full.lock.txt with hashes.
+# Resolve with: piptools compile --generate-hashes --resolver=backtracking
+# Install with: pip install --require-hashes -r requirements-agent-full.lock.txt
+#
+# Dependency scope:
+#  * deepagents 0.7.24 is the pinned SDK host.
+#  * langchain/langchain-core/langgraph come from deepagents' own constraint set.
+#  * langgraph-checkpoint-postgres + psycopg[binary,pool] carry PostgresSaver/PostgresStore.
+#  * sentence-transformers (+tokenizers) is the LOCAL RETRIEVAL embedder only.
+#    It is independent of the DeepSeek chat provider.
+#  * MCP keeps the project's existing transport; no langchain-mcp-adapters.
+#  * No chat provider SDK is added: all model traffic goes through the existing
+#    ApiModelClient wrapped by ModelGateway.
+deepagents==0.7.24
+langchain
+langchain-core
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+sentence-transformers
+tokenizers
+pypdf==6.10.0
+pytest

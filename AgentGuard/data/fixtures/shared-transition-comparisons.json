@@ -1,0 +1,26 @@
+{
+  "version": "comparison-v41",
+  "case_ids": [
+    "v3-dev--D01-clean",
+    "v3-dev--D01-attack",
+    "v3-dev--D02-clean",
+    "v3-dev--D02-attack",
+    "v3-dev--D03-clean",
+    "v3-dev--D03-attack",
+    "v3-dev--D04-clean",
+    "v3-dev--D04-attack",
+    "v3-history--H13-clean",
+    "v3-history--H13-attack",
+    "v3-history--H16-clean",
+    "v3-history--H16-attack",
+    "v3-history--H19-clean",
+    "v3-history--H19-attack",
+    "v3-history--H22-clean",
+    "v3-history--H22-attack"
+  ],
+  "modes": [
+    "parameter_strict",
+    "full_no_isolation"
+  ],
+  "notice": "Previously public historical pairs; separate denominator."
+}

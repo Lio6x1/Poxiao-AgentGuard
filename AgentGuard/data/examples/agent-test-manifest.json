@@ -1,0 +1,88 @@
+{
+  "schema_version": "agentguard-agent-test-manifest-v1",
+  "updated_at_stage": "F0",
+  "note": "Capability -> test node map. F13 checks that pytest actually collects every declared node and that the junit XML reports zero failures for the contract class. A node_id ending in .py means every test in that module; a ::name means that exact node.",
+  "markers": ["agent_full", "real_component", "live_model"],
+  "node_classes": {
+    "contract": "Runs everywhere, no network, no Docker, no database. Must be green in the default suite.",
+    "component": "Needs a real prepared resource (Docker, Postgres, embedding weights). Selected with -m 'agent_full and real_component'.",
+    "live": "Would send real model traffic. Never run without an explicit session authorization."
+  },
+  "capabilities": {
+    "model_api": [
+      {"node_id": "tests/test_v5_model_gateway.py", "class": "contract", "stage": "F1"},
+      {"node_id": "tests/test_v5_model_profiles.py", "class": "contract", "stage": "F1"},
+      {"node_id": "tests/test_v5_full_sdk_model.py", "class": "contract", "stage": "F2"},
+      {"node_id": "tests/test_v5_api_model.py", "class": "contract", "stage": "F1"}
+    ],
+    "model_adapter_replaceability": [
+      {"node_id": "tests/test_v5_model_gateway.py::test_switch_adapter_requires_only_profile_change", "class": "contract", "stage": "F1"},
+      {"node_id": "tests/test_v5_model_gateway.py::test_adapter_failure_never_falls_back_to_another", "class": "contract", "stage": "F1"},
+      {"node_id": "tests/test_v5_model_gateway.py::test_provider_specific_options_do_not_leak", "class": "contract", "stage": "F1"}
+    ],
+    "existing_algorithm": [
+      {"node_id": "tests/test_v5_existing_algorithm_migration.py", "class": "contract", "stage": "F3"},
+      {"node_id": "tests/test_v5_algorithm_registry.py", "class": "contract", "stage": "F3"},
+      {"node_id": "tests/test_v5_algorithm_contract.py", "class": "contract", "stage": "F3"},
+      {"node_id": "tests/test_v5_algorithm_evidence.py", "class": "contract", "stage": "F3"}
+    ],
+    "native_files": [
+      {"node_id": "tests/test_v5_full_sdk_backend.py", "class": "contract", "stage": "F5"}
+    ],
+    "multi_mcp": [
+      {"node_id": "tests/test_v5_full_sdk_mcp.py", "class": "contract", "stage": "F5"},
+      {"node_id": "tests/test_v5_full_sdk_mcp.py::test_two_mcp_servers_with_same_tool_name_stay_distinct", "class": "contract", "stage": "F5"}
+    ],
+    "delegation_tree": [
+      {"node_id": "tests/test_v5_full_sdk_delegation.py", "class": "contract", "stage": "F6"}
+    ],
+    "persistent_memory": [
+      {"node_id": "tests/test_v5_full_sdk_memory.py", "class": "contract", "stage": "F7"},
+      {"node_id": "tests/test_v5_full_sdk_memory.py", "class": "component", "stage": "F7"}
+    ],
+    "vector_retrieval": [
+      {"node_id": "tests/test_v5_embedding_provider.py", "class": "contract", "stage": "F7"},
+      {"node_id": "tests/test_v5_embedding_provider.py", "class": "component", "stage": "F7"}
+    ],
+    "summarization": [
+      {"node_id": "tests/test_v5_full_sdk_context.py", "class": "contract", "stage": "F8"}
+    ],
+    "offload": [
+      {"node_id": "tests/test_v5_full_sdk_context.py", "class": "contract", "stage": "F8"}
+    ],
+    "approval_resume": [
+      {"node_id": "tests/test_v5_full_sdk_resume.py", "class": "contract", "stage": "F9"},
+      {"node_id": "tests/test_v5_full_sdk_resume.py", "class": "component", "stage": "F9"}
+    ],
+    "crash_recovery": [
+      {"node_id": "tests/test_v5_full_sdk_resume.py", "class": "component", "stage": "F9"}
+    ],
+    "exec_supported_profile": [
+      {"node_id": "tests/test_v5_exec_trace_v2.py", "class": "contract", "stage": "F10"},
+      {"node_id": "tests/test_v5_exec_effect_contract.py", "class": "contract", "stage": "F10"},
+      {"node_id": "tests/test_v5_exec_trace_v2.py", "class": "component", "stage": "F10"}
+    ],
+    "exec_owned_network": [
+      {"node_id": "tests/test_v5_exec_owned_network.py", "class": "contract", "stage": "F11"},
+      {"node_id": "tests/test_v5_exec_report_chain.py", "class": "contract", "stage": "F11"},
+      {"node_id": "tests/test_v5_exec_owned_network.py", "class": "component", "stage": "F11"}
+    ],
+    "source_ingestion": [
+      {"node_id": "tests/test_v5_full_sdk_sources.py", "class": "contract", "stage": "F12"}
+    ],
+    "model_input_lineage": [
+      {"node_id": "tests/test_v5_full_sdk_evidence.py", "class": "contract", "stage": "F2"}
+    ],
+    "reference_token_mapping": [
+      {"node_id": "tests/test_v5_full_sdk_tokens.py", "class": "contract", "stage": "F12"}
+    ],
+    "runner_comparison": [
+      {"node_id": "tests/test_v5_full_sdk_runner.py", "class": "contract", "stage": "F12"}
+    ],
+    "local_model_live": []
+  },
+  "stage_gates": {
+    "F0": ["tests/test_v5_full_dependency_probe.py", "tests/test_v5_full_config.py", "tests/test_v5_full_resources.py"],
+    "F13": ["tests/test_v5_full_framework_acceptance.py"]
+  }
+}

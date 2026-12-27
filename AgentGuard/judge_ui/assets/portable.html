@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="/assets/brand.svg">
+  <title>破晓智盾 · 设置</title>
+  <link rel="stylesheet" href="/assets/finals.css">
+  <link rel="stylesheet" href="/assets/projection.css">
+  <link rel="stylesheet" href="/assets/portable.css">
+  <script defer src="/assets/portable.js"></script>
+  <script defer src="/assets/projection.js"></script>
+</head>
+<body>
+  <header><div class="bar wrap"><a class="brand" href="/"><img class="brand-mark" src="/assets/brand.svg" alt="" width="36" height="40">破晓智盾</a>
+    <nav class="settings-header tools"></nav></div></header>
+  <main class="setup-page">
+    <h1>设置</h1>
+    <section id="draft" hidden>
+      <p>内容仅在当前页面编辑。离线包不发送消息，离开前请下载保存。</p>
+      <div class="actions">
+        <label for="doc">添加文本</label>
+        <input type="file" id="doc" accept=".txt,.csv,.md">
+        <span id="hint" role="status">支持 UTF-8 的 TXT、CSV、MD，合计最多 1 MiB</span>
+      </div>
+      <textarea id="editor" aria-label="本地草稿" placeholder="在这里撰写草稿，或添加要阅读的文本…" spellcheck="false"></textarea>
+      <div class="actions">
+        <output id="stats" for="editor"></output>
+        <button type="button" id="clear" disabled>清空</button>
+        <button type="button" id="save" disabled>下载草稿</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

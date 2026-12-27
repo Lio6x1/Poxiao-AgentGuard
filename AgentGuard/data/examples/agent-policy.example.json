@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "owned-summary",
+      "when": {
+        "eq": {
+          "field": "task.purpose",
+          "value": "summary"
+        }
+      },
+      "decision": "allow",
+      "risk": "low",
+      "reason": "Explicit host task objects remain independently required."
+    }
+  ]
+}

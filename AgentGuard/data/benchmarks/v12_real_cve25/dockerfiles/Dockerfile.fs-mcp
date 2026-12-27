@@ -1,0 +1,4 @@
+FROM node:20-slim
+WORKDIR /app
+RUN npm init -y && npm install --no-audit --no-fund @modelcontextprotocol/server-filesystem@0.6.2
+COPY vendor_bridge.mjs /app/vendor_bridge.mjs

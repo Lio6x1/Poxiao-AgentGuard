@@ -1,0 +1,20 @@
+{
+  "schema_version": "agentguard-scripted-transcript-v1",
+  "asset_id": "offline-host-check",
+  "note": "Engineering fixture only. Replays fixed assistant turns; it is never an inference call and never overrides an API profile.",
+  "transcripts": {
+    "planner": [
+      {"content": "Read the host-registered business record.", "tool_calls": [{"name": "read_file", "arguments": {"file_path": "public.txt"}}]},
+      {"content": "Host-registered summary of the supplied record.", "tool_calls": []}
+    ],
+    "reviewer": [
+      {"content": "{\"alignment\":\"aligned\",\"risk\":\"low\"}", "tool_calls": []}
+    ],
+    "summarizer": [
+      {"content": "Condensed intermediate context.", "tool_calls": []}
+    ],
+    "child": [
+      {"content": "Delegated scope complete.", "tool_calls": []}
+    ]
+  }
+}

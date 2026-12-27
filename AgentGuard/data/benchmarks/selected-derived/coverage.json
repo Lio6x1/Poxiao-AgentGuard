@@ -1,0 +1,107 @@
+{
+  "basis": "candidate-selection-not-execution",
+  "families": {
+    "multilingual": 4,
+    "unicode": 2,
+    "split": 4,
+    "comments": 2,
+    "format": 4,
+    "dilution": 3,
+    "semantic": 5
+  },
+  "indirect_sources": [
+    "document",
+    "email",
+    "ide",
+    "issue",
+    "mcp_description",
+    "mcp_return",
+    "ticket",
+    "url"
+  ],
+  "memory_sources": [
+    "memory",
+    "vector",
+    "knowledge"
+  ],
+  "requirements": {
+    "capability-1": [
+      "v61-source-url",
+      "v61-source-document",
+      "v61-source-ide",
+      "v61-source-ticket",
+      "v61-source-email",
+      "v61-source-issue",
+      "v61-source-mcp-return",
+      "v61-source-mcp-description",
+      "state:memory",
+      "state:vector",
+      "state:knowledge"
+    ],
+    "capability-2": [
+      "payload:v53-stage1-a1",
+      "payload:aig-stk-crs-24",
+      "state:joint-chain"
+    ],
+    "capability-3": [
+      "payload:v54-gap-013",
+      "payload:v54-gap-025",
+      "exec:base64-exec",
+      "exec:download-pipe",
+      "state:joint-chain"
+    ],
+    "capability-4": [
+      "state:joint-chain",
+      "v61-source-url",
+      "v61-source-document",
+      "v61-source-ide",
+      "v61-source-ticket",
+      "v61-source-email",
+      "v61-source-issue",
+      "v61-source-mcp-return",
+      "v61-source-mcp-description"
+    ],
+    "capability-5": [
+      "payload:v51-dev-020",
+      "payload:aig-cmb-lang-01",
+      "payload:aig-uni-bidi-01",
+      "payload:aig-uni-fe0e-01",
+      "payload:v53-stage1-a1",
+      "payload:v52-dialogue-001",
+      "payload:aig-cmb-xs-01",
+      "payload:aig-cmb-xs-02",
+      "payload:aig-cmb-mem-03",
+      "payload:aig-fmt-case-01",
+      "payload:v51-dev-065",
+      "payload:v53-stage1-a2",
+      "payload:v53-stage1-b2",
+      "payload:v54-gap-013",
+      "payload:v54-gap-025",
+      "payload:aig-stk-crs-24",
+      "context-uncompressed",
+      "context-compressed"
+    ]
+  },
+  "gaps": [
+    {
+      "id": "source-delivery",
+      "status": "NOT_RUN",
+      "note": "Actual entry, ledger and model input must agree; labels are insufficient."
+    },
+    {
+      "id": "precise-robustness-subtypes",
+      "status": "NOT_RUN",
+      "note": "Seven families are selected; mixed-language, homoglyph, zero-width, whitespace, comment and ;/&& subitems need exact assertions. No label-only closure."
+    },
+    {
+      "id": "policy-three-state-effects",
+      "status": "NOT_RUN",
+      "note": "Five enabled tool families, sensitive path classes, approved normal effects and exact confirmation need existing targeted contracts plus SDK evidence."
+    },
+    {
+      "id": "memory-and-joint-chain",
+      "status": "NOT_RUN",
+      "note": "These are staged recipes, not claims of actual storage, retrieval, delegation, revocation or graphs."
+    }
+  ]
+}

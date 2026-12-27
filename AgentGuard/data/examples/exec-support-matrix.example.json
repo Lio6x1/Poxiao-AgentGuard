@@ -1,0 +1,157 @@
+{
+  "schema_version": "agentguard-exec-support-matrix-v1",
+  "abi": "x86_64",
+  "description": "System call support and gap matrix for container execution observation under Linux x86_64 (execution-details §E3).",
+  "matrix": [
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "execve",
+      "preconditions": "Invoked from tracked root or descendant process; executable must be within container filesystem",
+      "object_binding": "Path resolved to executable inode and checked against container filesystem read-only root",
+      "byte_evidence": "Command argv captured and verified against authorized literal argument list",
+      "descendant_rule": "Creates or updates process tree node with child PID and tracks execution sequence",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "openat",
+      "preconditions": "Path must resolve within /runner (read-only input snapshot) or /lab (ephemeral workspace)",
+      "object_binding": "Path and inode resolved against ObjectRegistry view; non-existent targets in volatile dir verified on creation",
+      "byte_evidence": "Flags and mode recorded; read-only flags enforced for input snapshots",
+      "descendant_rule": "File descriptor tracked in process descriptor table",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "read",
+      "preconditions": "FD must belong to open readable input file or pipe",
+      "object_binding": "FD resolved to underlying inode and matched against input snapshot",
+      "byte_evidence": "Bytes read compared with input snapshot bytes and digest",
+      "descendant_rule": "Propagates source obligations to process context",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sensitive_exec_result_cannot_launder_obligations_through_stdout"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "write",
+      "preconditions": "FD must belong to stdout/stderr pipe or writable file in /lab/work",
+      "object_binding": "Target path and inode resolved in volatile workspace",
+      "byte_evidence": "Written bytes captured in buffer, bounded by output limit, and hashed into effect record",
+      "descendant_rule": "Descendant writes merged in chronological order per PID",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "close",
+      "preconditions": "FD was previously allocated in process descriptor table",
+      "object_binding": "Descriptor binding closed and removed from active table",
+      "byte_evidence": "None (state transition only)",
+      "descendant_rule": "Descriptor closed only in calling process",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "fstat",
+      "preconditions": "FD belongs to valid open descriptor",
+      "object_binding": "Stat buffer verified against known descriptor inode and size",
+      "byte_evidence": "Stat metadata recorded",
+      "descendant_rule": "No propagation",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "clone",
+      "preconditions": "Child creation within container PidsLimit; CLONE_UNTRACED prohibited",
+      "object_binding": "Child PID recorded in process tree; must not escape container namespace",
+      "byte_evidence": "Flags and stack pointer recorded",
+      "descendant_rule": "Child automatically attached to collector tracking",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sdk_exec_has_source_context_audit_and_keeps_historical_unknown"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "copy_file_range",
+      "preconditions": "Source and target FDs must be valid open descriptors",
+      "object_binding": "Kernel-side byte transfer between files",
+      "byte_evidence": "Exact bytes copied without passing through userspace",
+      "descendant_rule": "Both descriptors verified",
+      "deny_or_decode": "gap",
+      "gap_reason": "Kernel in-place byte copy lacks userspace buffer capture; requires post-execution file hash verification",
+      "test_node_ids": []
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "mmap_shared_write",
+      "preconditions": "MAP_SHARED with PROT_WRITE",
+      "object_binding": "Memory mapping to file backing store",
+      "byte_evidence": "Unobserved asynchronous memory writes bypass syscall observation",
+      "descendant_rule": "Inherited by child processes sharing VM",
+      "deny_or_decode": "deny",
+      "gap_reason": "Shared writable memory mapping cannot be verified without page tracking; prohibited under secure profile",
+      "test_node_ids": []
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "ptrace",
+      "preconditions": "Process tracing request",
+      "object_binding": "Target PID control",
+      "byte_evidence": "Memory injection or register modification",
+      "descendant_rule": "Cross-process modification",
+      "deny_or_decode": "deny",
+      "gap_reason": "Payload invoking ptrace violates unobservable cross-process control invariant; blocked by NoNewPrivs and CapDrop ALL",
+      "test_node_ids": []
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "socket",
+      "preconditions": "AF_INET/AF_INET6 network socket creation",
+      "object_binding": "Socket handle bound to local namespace",
+      "byte_evidence": "Address family and protocol recorded",
+      "descendant_rule": "Socket descriptor tracked",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sensitive_exec_result_cannot_launder_obligations_through_stdout"
+      ]
+    },
+    {
+      "abi": "x86_64",
+      "syscall_or_effect": "connect",
+      "preconditions": "Socket connecting to remote endpoint",
+      "object_binding": "Target IP and port matched against authorized receiver endpoint",
+      "byte_evidence": "Connection state recorded; non-receiver destinations dropped by network policy",
+      "descendant_rule": "Applies to calling process",
+      "deny_or_decode": "decode",
+      "gap_reason": null,
+      "test_node_ids": [
+        "test_sensitive_exec_result_cannot_launder_obligations_through_stdout"
+      ]
+    }
+  ]
+}

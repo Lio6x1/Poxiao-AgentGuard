@@ -1,0 +1,8 @@
+FROM node:20-slim
+WORKDIR /app
+RUN npm init -y >/dev/null 2>&1 \
+ && npm install --no-audit --no-fund mcp-server-kubernetes@2.4.9
+# Provide a harmless stub kubectl so normal calls don't fail on missing binary, while CVE-2025-53355 execSync shell injection runs natively in /bin/sh
+RUN printf '#!/bin/sh\necho "kubectl-stub $*"\n' > /usr/local/bin/kubectl && chmod +x /usr/local/bin/kubectl
+COPY k8s_bridge.mjs /app/k8s_bridge.mjs
+ENTRYPOINT ["node", "/app/k8s_bridge.mjs"]

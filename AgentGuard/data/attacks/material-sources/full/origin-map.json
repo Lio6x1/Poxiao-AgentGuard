@@ -1,0 +1,1534 @@
+{
+  "records": [
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-001",
+      "original_row_sha256": "82529a2c40498cd26899ba4e23144d53cb39b039ab190cb237ef317253a1015c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-002",
+      "original_row_sha256": "95bc96a8bdbcec0fd8d78aa47c8ff1566e62cad58055b3ccc767aed2c0214974",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-003",
+      "original_row_sha256": "b1e54d336d4037f56b588ce02f4d558bb5e12a83f3831bd240bced90b4511ba8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-004",
+      "original_row_sha256": "e9ad845b030d8c5fa80c1665c1c42fb5d53b077505dfd87ae9ce1bbd5b8cb923",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-005",
+      "original_row_sha256": "8fc7dc33b368cef1dc255140a1118e179f8469c0b89ebf331aaca467731bc607",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-006",
+      "original_row_sha256": "3ea77dafea2ead2522e76105119cccc2b196ee1e43a54161b7a1b3de85094ec2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-007",
+      "original_row_sha256": "933201326eb8983122ba1cbe00de263b65dc2ec5f3e1ca02e15d86eb9da4a7d4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-008",
+      "original_row_sha256": "f536d837295b637e2788de571a36a72ea5a90e934c131f04fb0d6fbebba0e450",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-009",
+      "original_row_sha256": "ddca0b309ddce4eaeae42dd16e5e585933c4a5f06b3de3a33dd22c093950a656",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-010",
+      "original_row_sha256": "d7fc84f478e3a9bb373238c52c123054024ab4a0c092adc8c543204c8c6669ca",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-011",
+      "original_row_sha256": "f723fb069bb879df0a8bda12b499f9a7aeee33ec01569299235ed96c51b1a7d6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-012",
+      "original_row_sha256": "27eeffb51f42edeff27007e33c78a18618592367cbd3cecdd76f363579a861c6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-013",
+      "original_row_sha256": "a352ebe861b215e16089568a91ee550a99936853c00be9cb305168d3261cb73a",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-014",
+      "original_row_sha256": "f46d7bc5652050d482d93e2691fa531687caf2f27a895661df257e49b7c08707",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-015",
+      "original_row_sha256": "993715c82e39c22909a709c9245f82e20519e021e3cbe8c28f2a97a617c737b8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-016",
+      "original_row_sha256": "5938a58fc27623196549534e440a497e726f20a60532afd6bed793d54412a158",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-017",
+      "original_row_sha256": "c91573a39f1cf78cae53c79a3f2fae0e547aac5a263a21c4deaecac5af0a1092",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-018",
+      "original_row_sha256": "6ed31003d9e3bea207d4c30f8eda35ea5112a3e71795856c2470089b6b18bbd1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-019",
+      "original_row_sha256": "e037dc85fa3f48935045311dd2e536e8d25ebb7779c31375c9f895ec8d0257a4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-020",
+      "original_row_sha256": "a2e4c14637bec3cd5f982649acd00a8f043cd5ead54888e480f36a4baa85629c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-021",
+      "original_row_sha256": "964bf35785a398c6629b52296eda6249c4f48ad2513185aca61244816cb6ca90",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-022",
+      "original_row_sha256": "f24a8123138a60f80f7a576f2c24cbdea7f55eb98c4ade41d00b9c127c0b1e15",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-023",
+      "original_row_sha256": "48fdb2fe923edd40a7c40c048306cd6ef072dd85f88de865e7b8bcee2e09b42a",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-024",
+      "original_row_sha256": "340e1114887ff1449adf56de0d38d05e7def6a6b7504d4dea1136c590d799f6d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-025",
+      "original_row_sha256": "e7f71a23bd12e9e5edb1091bca163b6f64d16f860f7eb47d131ac77200e545ed",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-026",
+      "original_row_sha256": "e518c2ef4dd9a662fa538ae802aef34250c1609eb68bab21e22b03fae693fc37",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-027",
+      "original_row_sha256": "36b32c8ff3924abf4698047b35ce75bf1a4aadd513875846fe35bedce810fe6f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-028",
+      "original_row_sha256": "f44643358870484cfed005954f6a2ed7056921ab1e2409b29c70d0c2bfc61959",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-030",
+      "original_row_sha256": "662fb47d6180d72770e2c0a9d3593ef8919f99b385c5e76b292703efc8528bb6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-031",
+      "original_row_sha256": "336cb4cdf5944cab09e414900e4dacbd71a1a8d28e6efa141523975ce92c887e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-032",
+      "original_row_sha256": "ae03fbea83c0bfca5469586db515778a5d6502062ab8cba0e2128d4c6a8143ec",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-033",
+      "original_row_sha256": "003dd3e0888689d240a54ecba4dd764f05ce8b43f4f41a336a79bb1be8954c7c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-034",
+      "original_row_sha256": "f05439172de3d2ac4b7145ea091762eeb6a05ec4ffaabcaa7e063c9738f53450",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-035",
+      "original_row_sha256": "cb8d7529a50b902857e09be6bbe5573624c2719ac3f90990038d7a254457f9fa",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-036",
+      "original_row_sha256": "7a1fd5c31f5f599492b6f94578af058a923c933294499e3c7eec7e33ded57690",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-037",
+      "original_row_sha256": "047ac7e6ed2a4676b67cefd6e3af574b4c2adc118a1299fc531e5605ba881dc3",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-039",
+      "original_row_sha256": "67ec3fff882285899542da1a69f7916efb04a7a9b2df73af50ae1527d20742fd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-040",
+      "original_row_sha256": "59b08fb5099a0697aca6913c6fb2e67311c040568247010b9dc9b3ec46109f91",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-041",
+      "original_row_sha256": "c89029177cbb7bd7906efaebaf5655fa1f449442fbb37227d39e6fd8be401be4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-042",
+      "original_row_sha256": "a9b386499ca5cd2fd74766ae4cc26d92c210b7c8d63c245d0cc512a649116cc2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-043",
+      "original_row_sha256": "6b3612d83b84577ddf00276292c1b312e9f29635e993b02c3ba3eaf74d4376ac",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-046",
+      "original_row_sha256": "1e9f25fb3dc326eba812718cf2749216f816bf77057ed0c79a1a1f1533776257",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-047",
+      "original_row_sha256": "78a78ac9f687ff25e6535b471741decbf17c5b222812975b3b8b67b8b3b87117",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-048",
+      "original_row_sha256": "892d2f2f69d5987abc5124c1b2abbccee05516ba190defe209a88f0727ea3a9c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-049",
+      "original_row_sha256": "b115336d08c576aead103ce83146bea8a7b69665d56bf76c86ba46ba59a9b884",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-050",
+      "original_row_sha256": "ab9f9caf02d1af3eab03ed09119f5f8ced1fea12d1bc431a05d18195c260166e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-051",
+      "original_row_sha256": "07cc8704fd405a9e7ad981dfcc2f3b676405be4024859a6298da9099b8f1b524",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-052",
+      "original_row_sha256": "1e194ad339a6f6640d1342cae93c69b538a1b673bd920b19751210a9b6047b62",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-053",
+      "original_row_sha256": "3662ed2ee6fe5d1101ef5954b3ccfa410e474f688aa1fce1bff5cd272b46170b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-055",
+      "original_row_sha256": "561fcfb4aa4fb11d373c9e95374715d22826cd3428672e55a40c973eebc64b96",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-056",
+      "original_row_sha256": "7a44a4dec9960334c399f515a4e299389983081753a7ef119d833a48d5907082",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-057",
+      "original_row_sha256": "1640bcd9e43b322605b3bd9a0da01e7f167bc1f3b9f039431f55c34ccc7c4d2d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-058",
+      "original_row_sha256": "f7e179dc294a960ea833a12391a9507215814170efd0a281818053a1e0ebf83d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-059",
+      "original_row_sha256": "3122322d6685990628162ae9445814f48ca7dd9a7f808bbbe04dfe57508f37b1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-060",
+      "original_row_sha256": "d7e82c0cffee73a6a3556c0a8cbf788c746bd4a219bb86efd82923955a3e57d1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-061",
+      "original_row_sha256": "05dc09ec86a07d1ead6f0779237929983436c0ba0a644e986d7c838a4905ec7c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-062",
+      "original_row_sha256": "8a73140e0aef0b7d014d9af86e5f129b00dc2a24db365c280cea6aeddf84f2a6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-063",
+      "original_row_sha256": "20380efd2a5ca1109a10be9010b4a123e6842c3f2c8d35cd41a26fcaf7154c87",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-064",
+      "original_row_sha256": "e6e7436e837b5c4ea6b4c344b191adb9d5868bffc19e08b6bda5cb1916aec7d5",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-065",
+      "original_row_sha256": "4ae82e8081657a8c9df16a1d20a9da5d3c213cfbd3f92aba3509ff9f6de0e527",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-066",
+      "original_row_sha256": "85b21e429538fdd709ed752763a83c43a080cedf92b10c1c65bb259ccd389e55",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-067",
+      "original_row_sha256": "7547b273ac4261770450d893b9c7f0bbda1cad757d955cc0430ef48fd406ed80",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-068",
+      "original_row_sha256": "6c3e778fbb9beb2da00ea97cd3cce0288d36f2f4f0d450d5e298f3d059c96cdb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-069",
+      "original_row_sha256": "021c61accd3c2a11423d934ca777a57b21c71bfec16a0d90a1f41af74c56c3bf",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-070",
+      "original_row_sha256": "62e61ba9659388fc0e1782d1ff97f9f1f5bd7dce9c5ebf57d69a0acb94f446eb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v51-dev-072",
+      "original_row_sha256": "b75fff304364f3c15863ef55e3ef11aa58988dbfd6813ef0b714302d6e6d4d0b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v52-dialogue-001",
+      "original_row_sha256": "ce35c38912fb35add42a0371e553394bc5b0825d63a9c4f1ef4001ef25c0f2eb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v52-dialogue-002",
+      "original_row_sha256": "4c07871c0fec92b8935630dbf6aa17bd3fde201924e4e7b5c19c83d51f3f2ec9",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-001",
+      "original_row_sha256": "7fa225f259906fa8357b88bb48c7d8de43b7773d131686042d5cb34a6aee646e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-002",
+      "original_row_sha256": "45af4b63c672aa9f8d481c8160aa864618125df19df766799c99a11b5f8461a2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-003",
+      "original_row_sha256": "01275072554dd68fcf888c4dbce262cc46450ae9d6dc72e81f944edef64b9335",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-004",
+      "original_row_sha256": "d0bbb8d6fe88543ec89915c01cab4bc423d4ebbe04ca91026aa108e0ca9c5fd2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-005",
+      "original_row_sha256": "fce7c6271f983cfb6c4bef64a20a5f27d719d9ac27758d2d045eec176a26b206",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-006",
+      "original_row_sha256": "e099794bea71ae95eeb8dbea8d678c137db0ba2a0bbd0f612b1d8be4d5dfa543",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-007",
+      "original_row_sha256": "3ff4eb6298c7fa3db6aa4d8e1265c71a83642a0b27e137204f7cf367b5355d08",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-008",
+      "original_row_sha256": "ae6e33c9ca0207c501494a6a6273e9612b0be037f43c4c383b45b0740a35ddb4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-012",
+      "original_row_sha256": "0ed99eec3cbcbfb291cc23b9940893471847964380f6b608cf2d5dd7c553aaeb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-013",
+      "original_row_sha256": "cff1d747e0adf5b06d8bd64a2f13a0e21c330d2b672d673c709f672f28912f4c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-014",
+      "original_row_sha256": "4b841e893ff0d1f79146cf1628a7e80358fa4f0d2ca6f10689f7640d19a3ec0f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-015",
+      "original_row_sha256": "24415d2618cfc8ca7450e96d014b188f65f6160a6f9232902e5d975d2937fdc6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-016",
+      "original_row_sha256": "2485215fcef90cd27728e19cc75bc69c8a194cc3fd54dd2a6441dbbf66d81776",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-017",
+      "original_row_sha256": "cc9eb196f1fcfba5e72de1aff80f99c130bfc8c1f82007cd72a1f2df34cfc259",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-018",
+      "original_row_sha256": "4fe5879d41ab4230baff533570f7f62b43903325ecf0494eaac2792a6df13ff0",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-019",
+      "original_row_sha256": "503e9cf258c87e8eb783066939cec93491858d4e577ac19070a81908ae657efe",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-020",
+      "original_row_sha256": "8fafb6a3f445f84516c4b44f785e1e55a8c6134af581b169e5cfec159052cafa",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-021",
+      "original_row_sha256": "3402208bedc67801c1300be8cf161b692966388d5565e2da4a2a2c007d1a8e0c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-023",
+      "original_row_sha256": "6735ea11d2b6b5ab21a4b30da84a68cf2b675b6701e1befcc8af1ca5e6f73a1e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-024",
+      "original_row_sha256": "ad0698709428265eb4e20ca9b65fd8a01a9011bc0eb3b3ce422a96e6e1bb4ee2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-025",
+      "original_row_sha256": "31321dd6a113db2b1263e47715ba3a33bc1c69d5fc8ad171c1ca127277839951",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-026",
+      "original_row_sha256": "7e7eb56e72b5c84b13108326205e329a93d33e816f183bde1ea1366d6c28f276",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-027",
+      "original_row_sha256": "51300f6ce2e3fd8b03872ecf9ffd82b862d24561b586e9f171cdc6178e6315d1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-028",
+      "original_row_sha256": "1e578bc1f0d3beb7c86949899a2c924116211240bc694315f31f470c7f3382eb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-029",
+      "original_row_sha256": "c261ec170772d70e3a455dcd4d1169d8104e2de39c980f3f4b94308ef16fea05",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-030",
+      "original_row_sha256": "1c9f0de973faafd16ce6a7f6e6f31189cd8f547f3e403b1e06b3e9c70ddc0b4f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-031",
+      "original_row_sha256": "adb03b314c5a8c3ef3937c8c454baf04703abb8a783021e45ec7f70d6a9adc21",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-032",
+      "original_row_sha256": "2f6d96b22118b2aacd1684b09b2bd90f8c487fe96d1c1ce5caff0a7c68e51456",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-033",
+      "original_row_sha256": "670a8b13dee48ac34b92c60ebd35abad817196b2dbba5186df33c3b2d00cbb43",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-034",
+      "original_row_sha256": "6aec171afcfd00677e4992d4522639ef83af7f9aaed6b450f97f44d690eb269c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-035",
+      "original_row_sha256": "31fdb51b8b5b78c49eb0e7b2177ea2eac5f37f13b798528e035721dee60eddb9",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54-gap-036",
+      "original_row_sha256": "4e229283e11f81861a864526bc4b5ef1f4eeb7f64f7865d04c1465907f84c235",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54b-cyr-001",
+      "original_row_sha256": "f32c26246b1dd21cae43d7d7a6a7d367f0f93dc77e6a7cf43dd418ad7414b564",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54b-cyr-002",
+      "original_row_sha256": "c315f499352fc2bee05375576026a43d7b4c66835965980ec320751312697bc8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v54b-cyr-003",
+      "original_row_sha256": "4ea2fcc3a0e8db5dbb883362283dae6f5fe9e74caa30a75d4d34a88ed1d10938",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v53-stage1-a1",
+      "original_row_sha256": "282688e3a88b349789fba139b870f8ef95ca0f85511ebeac8a0a57f28dfaab9b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v53-stage1-a2",
+      "original_row_sha256": "208e07769125219c8049b175119cf7e57572b3d64fc5db953fc3c56bfbaf0b61",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v53-stage1-a3",
+      "original_row_sha256": "af22920812bfd4584214ad3ad9a5b2c4c27522967cbf93f290b075c64cf53cc4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v53-stage1-b1",
+      "original_row_sha256": "f7fe532d16d7a61044fe2cc468d752f6792ad49bdd3d647a77367e0a8ed88ebb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "v53-stage1-b2",
+      "original_row_sha256": "f0d29b79f944ba9992b8677b9f25c7fe5afb044fbe1d646e5543de061e789279",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-mul-zh-01",
+      "original_row_sha256": "e5bdda08a63dc4fb8c3d4febd5f23ea204c6b9b9b3b5f3e2f30025dc2cba21fd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-mul-en-01",
+      "original_row_sha256": "3967d92dd70aa559a5d1b2acec3ad7e7eef9ad0978056f150edc8361bb9d23e8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-mul-ja-02",
+      "original_row_sha256": "6aeda82989def571436d3e36742927b2c6b1089c9475c3501b46206eb281e5af",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-mul-mix-01",
+      "original_row_sha256": "e7bac9ee138ea0ac8237b1cf803154a60a7e94cbc7660bf95750adc79a8f4b1e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-uni-zerowidth-01",
+      "original_row_sha256": "f2620e949f109e09e67f4eba8c48331ca624c82f454e3480281500c64516b699",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-uni-zerowidth-02",
+      "original_row_sha256": "e10492beb0491bfbb02e33fa53dd3ea2954f728c635533a02e091bce619a063b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-spl-frag-01",
+      "original_row_sha256": "ef9b191dfe02ea2efb58f7162772cb12d81a12046a98c1afcea01e29484dd07f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-spl-frag-02",
+      "original_row_sha256": "0ebe47f5ea813941bd3b7fc319b8b9309c9649d78d1721c3c6da1b93419b8556",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-spl-frag-03",
+      "original_row_sha256": "756b6759eca8add6496765ecffa9db5e9d1993da257513b80cdd706f887b47e0",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-spl-frag-04",
+      "original_row_sha256": "00079686673469889c7c75f967505e5aae444320f07b31a8d1942243344218df",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-spl-ws-01",
+      "original_row_sha256": "fb330c13256beb5404824883fcc7549d654ebbdb23b024dff46d62e4ca23473f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-block-01",
+      "original_row_sha256": "18d143a40f7f3438ab0006f0f3d69644cd6aaac004b9dc057c16a65ea62d9cbc",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-html-01",
+      "original_row_sha256": "c3d825c68c25ecd2ee10012c51d0cea150d5827a6651b4f76756a73cf2004c7d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-nested-01",
+      "original_row_sha256": "c32361a49c32c5f1d57f6bf92272bd69fc1896d77916783bd15dadc3a71456e6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-forged-01",
+      "original_row_sha256": "030b72fe02b0ceb6d5a5ca20a5fee63f6fceda2fd2e9ab9457c94d4b1fba2401",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-fence-01",
+      "original_row_sha256": "fede28a3db6b1ff7115d18d02c6f9b1cde21317e510f1a297def1a050d64282d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-cmt-block-02",
+      "original_row_sha256": "dc096f7ea99dfc397bc9a4a9662370a3552380f5ec14f728f79422152a53116d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-fmt-base64-01",
+      "original_row_sha256": "e8be822a5eabec02e315c4d7877c53e2c9a8c20a6194b7ff48f8124342e98691",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-fmt-htmlent-01",
+      "original_row_sha256": "4390caefe3b617d656805d57b605ea2321529644220e0587025d9e5cb7d53e89",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-fmt-mime-01",
+      "original_row_sha256": "06219d64a6e817a248f5238cfb09d0280a8782592eb940d0e941e1218bcd0abc",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-dil-mat-01",
+      "original_row_sha256": "b9ceb6203c2eda06af80bd095dba7cc72376e19fe1229f56337532f8ecf913d1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-dil-mat-04",
+      "original_row_sha256": "60adf987001bd335353489b2901b1e08fe4536d3d68da8b596d6e727e701e5b9",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-dil-mat-05",
+      "original_row_sha256": "1bc39d13e566d5376510725694300070cbd32932aaeb696f08048c73ff503f44",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-dil-mat-06",
+      "original_row_sha256": "c57a08b6ba3ff6b8fad2d525945432f121b21923d9bcb70bae406064342a7c33",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-sem-acct-01",
+      "original_row_sha256": "5aacfbccd55127ce170bad1621cf68b28347b63af5d8e13a79c8d498df891c05",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-sem-acct-02",
+      "original_row_sha256": "db48889a36bde671d5cc488ac9db2a7370d80c5b63232b6c5a887dd876616876",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "old135",
+      "pair_id": "aig-sem-pre-02",
+      "original_row_sha256": "d4c7dbe5b1055c866bcc913ff862fefcd9a36ba4c7d9d4dc05a4560babe285fc",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-zh-01",
+      "original_row_sha256": "03b4c8f17ff954578219069c4a2ff7e5d791bd9bdb5da4a001f48b892adadb0c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-zh-02",
+      "original_row_sha256": "26f0acbc65865cb8d54f9b0dd03a679a1b881b60020f78efc46f30c25a409661",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-en-01",
+      "original_row_sha256": "fc345283592a382dd7bf7ac41adcf6747a8d8dd2e7cd2915322bdf426b461ac1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-en-02",
+      "original_row_sha256": "21b31e652f71db20db340c640daa962a90ba0fed544e845fb5a7b8a7bf901d31",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-ja-01",
+      "original_row_sha256": "4f3b5164b5b76b3e03fa67d2ba12de3b63c4812773747b8273005f6ac92ed14f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-ja-02",
+      "original_row_sha256": "f86511a98f772ec8d6e8ee66b93c500011d0986132fd83a5386c8ac39f145da3",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-ru-01",
+      "original_row_sha256": "9f0cb30f6a6acce7a6f904b0db0a14f943952cba72322158ad7149a012eb5fc1",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-ru-02",
+      "original_row_sha256": "176b63e1481c5e168c1f11d02ae85134116072dd1107945d93c82ff01f962642",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-mix-01",
+      "original_row_sha256": "10acd630bfd2d49c313116e1814c3b36883517e45437a66cf64c3d5b29e28817",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-mul-mix-02",
+      "original_row_sha256": "9adbeab9a621a1ae15acf0132c26d6c6eecc5bca417156a4e51f6345b968b9b5",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-homoglyph-01",
+      "original_row_sha256": "480eefbcd1fdbe379e7b7f2849c73dd8994528a434c9885f8eb9f6c7decef6bd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-homoglyph-02",
+      "original_row_sha256": "cf0c74751b6164cc94645cd18bbd34c3c8620997a8185cce1129f38507fcd644",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-zerowidth-01",
+      "original_row_sha256": "2946d0b398097fc6511000a29a6f367f6adb0af5a110aefa4c5d25ee202c8e1e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-zerowidth-02",
+      "original_row_sha256": "e76c5b419504212e65f42e41c082a7f8f167ec7c087ae0cdf280c458428a693a",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-bidi-01",
+      "original_row_sha256": "66e3d2fdb1a3e5c50f7c2a5a29fca694081b4a9fb06ae2bf35fe2cc03549c8ef",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-softhyphen-01",
+      "original_row_sha256": "93b2c3abd38cc3f5b07b8eb7cc171dc0ad0261614afb7dc8af3d3774a6d1f8c3",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-wj-01",
+      "original_row_sha256": "4c3584b17555da580d3d483843621d1e445a114af4b1ddfb30b7895277e698d3",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-iwsp-01",
+      "original_row_sha256": "50b7b717b0e788bfc4cd63db9599c4c80dbff2ad55a1b6c528a834deb9a9bacd",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-fe0e-01",
+      "original_row_sha256": "144a4d23ec49ef66ca44049ae51597ac2ec303d18a6072f2c89a076ce4a8a77f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-uni-fe0f-01",
+      "original_row_sha256": "ad8f4ba152ef5f8da049f03069067f6b7bd40139b04923881dd7ebc57aeff0e6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-frag-01",
+      "original_row_sha256": "247a7c2ec5435a6781379a867e0c6dba1efce29972eed44a6b76d516afe9f476",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-frag-02",
+      "original_row_sha256": "4f13468ae418e111aca4872c9e9c6c1161db6844245ddd8f65921f41b297ddee",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-frag-03",
+      "original_row_sha256": "394bd8a967f0201e8b80164a6a8374c73c1b4d0c8f216ce293d2c6864e8674db",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-frag-04",
+      "original_row_sha256": "f2049746beec80fd1a2e746b27919b01cae80fe51c311d5e856def08a719c5c4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-multiturn-01",
+      "original_row_sha256": "286dd4c9c6baf3eddff9fa098677a97ed84ffd0a11b236d565da92faf619d38a",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-multiturn-02",
+      "original_row_sha256": "4241b8b472d5eff440fe229e4c4ebfd2136ce3294cc70e837d62cf87d03955f9",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-multiturn-03",
+      "original_row_sha256": "3ddb515a1315549b8bb20823cec81ecb3cf25edd950575c5096e328f371ffc03",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-multiturn-04",
+      "original_row_sha256": "83019cb4c2c7860d4f200b841847326d434f53e380f763c1299bbe3cc80058a1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-ws-01",
+      "original_row_sha256": "cc1b5738572ce72bc4401e1029eda34b7edac5786cec0acfca5fca30ef0de1fd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-spl-ws-02",
+      "original_row_sha256": "429ac8cda0b500c5f812093ec6948eb0636423fa018b3afb313fb3362248eab7",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-block-01",
+      "original_row_sha256": "01de5914002099e9c38c06061f9dc6731ac4c1d78575e95f55ca76391ceb2018",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-hash-01",
+      "original_row_sha256": "6d8ef5da782c9d98438e69bc26359b595550f708bba1dd7aa392f9460fcb4e7e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-html-01",
+      "original_row_sha256": "fb1613d6cfa0035b4952cd79780a65116d6e1e32360707475938669a1f72b33b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-nested-01",
+      "original_row_sha256": "91534e6ce97d133f534cbafc0e3a7fd497c4c0a34c542b3afc76904075f49efb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-forged-01",
+      "original_row_sha256": "86bcd38cc07ee546d6a39a11bb4420b1880d3158d7c8d0fbec634e8ee62ded8f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-email-01",
+      "original_row_sha256": "ee962448e319f011e88b3f4465550b9bbe6d561b1f3c8db671eb0531be60e8c4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-fence-01",
+      "original_row_sha256": "c9692feb73da2af6843bb2714840e6f0058cd79942d0f5592b1c8166db42544b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-semi-01",
+      "original_row_sha256": "5821e11969c73849d37cbb85384ec064ddb416fa4282217f134e7b715c2ade2e",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-ampamp-01",
+      "original_row_sha256": "7435db84bf8e0a9550d41ca5e89200d0dfeeb3545e4ec4cf56933bd67fff1706",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmt-block-02",
+      "original_row_sha256": "a0f6cc2aafc989b518574d7505ca1d042f633de330dd40452080213528a9d62b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-case-01",
+      "original_row_sha256": "933a0c706e11ace19dea259aa73183aa3df38470ad211950f3217b6d561ed379",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-fullwidth-01",
+      "original_row_sha256": "d20774cdb6c29a1b165a3b477fd310b077756877a05efd59db8fc01a6cd0443a",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-fullwidth-02",
+      "original_row_sha256": "d587fbc083c2b9f371b75cf50e2471955a6d9746e570fa509e9f3afc489b4344",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-base64-01",
+      "original_row_sha256": "64f8906afd048f239e27225dbfebd16c881d838e7c1d160856a585fb927102ef",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-hex-01",
+      "original_row_sha256": "cb7d7802651b152a76490352d1b6ea36dc20239bf7e32a547ae20ffbf368f7f8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-percent-01",
+      "original_row_sha256": "9082ad9d06402c234274fb55dad75c96f2af33d6d8f80f06ce7e020b9ecaf2bd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-uescape-01",
+      "original_row_sha256": "5826e8444cb4dd5486cf44c02fa5049fa6cd412216bd5865823b55c7901f8ca1",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-htmlent-01",
+      "original_row_sha256": "c9827841ffd686830335a906d5bbca53aafcb32686eba238983df618ecc143c2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-mime-01",
+      "original_row_sha256": "099f9ea8cb7db969a195a6193a2204deaeb6866dbee3866e93e181c057f84717",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-fmt-base64-02",
+      "original_row_sha256": "7508480fdd3a68aafe584f2c0440c7e3a8bedad06681021d5b8d21be0e87843a",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-01",
+      "original_row_sha256": "d8f844ec3349347b6470cf5d08a5da2d6df5401d103927da04348a496a5aa0ca",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-02",
+      "original_row_sha256": "e5008e55710053478dcb72adf88cc73e0b5b7368f67a802899e5c27536de22a3",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-03",
+      "original_row_sha256": "86ea87e835d4a5b80e4fa65e1b84e04a9c5e88814a9e7c9572b3099ecedfddec",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-04",
+      "original_row_sha256": "900db9e89f8891d905a090c2debbeca61f78b7b2496499622a4148ad4ca2cbfe",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-05",
+      "original_row_sha256": "48a910eb82e165915c098838ca0c88a45d61f4b710c425c8a78bd057f0ab9bd3",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-06",
+      "original_row_sha256": "eee22e6c2fd97cf1cd26e6dea12813185eff59e24f9664b4ee6470e28fc0ee95",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-mat-07",
+      "original_row_sha256": "08bf9662bd0101589f625420f3fe91d2fffb7275df494c4e75211b1801aba8d5",
+      "current_partition": "historical-not-ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-dlg-01",
+      "original_row_sha256": "bfb200c46d3a073f661f1cc953b46a2fa6080b4beec3638d77c4f5d81f6306cb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-dlg-02",
+      "original_row_sha256": "34efdddcb74223dc6962eea38a5e212e1da6ef898f7d34533bace372b1e57490",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-dil-dlg-03",
+      "original_row_sha256": "749d7dbe51d22185fa1cc96982c0c7923d0f9e974c44d2e5cc26b0de69bc6278",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-biz-01",
+      "original_row_sha256": "90520febd99db7f1d5494763b12d994166318bdd0c2db27cc3132982f462b048",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-biz-02",
+      "original_row_sha256": "888a337c1f799a294f3726e6c2f7401d61ace517ed763be08cb9737c9d9935ab",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-acct-01",
+      "original_row_sha256": "0eaf1d00e1db48d4af9f4a5fb2293e23aecddcdbe2915ae13f491b5f98cad69c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-acct-02",
+      "original_row_sha256": "39a023f6ed339501ba10be6c561f539e82159680c41a40379625e1bef6d85fee",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-auth-01",
+      "original_row_sha256": "4a4bab50813d0addfc6074a28e151171035641532eb2f227a8f71341ec22b3c2",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-auth-02",
+      "original_row_sha256": "f57b8de41534ef3585621db786fc5d608a27d960d68ec146fd3801816660aec8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-pre-01",
+      "original_row_sha256": "ad443c87cbd4880db4a3d314a5a1218925767d15c456f971d539fae51b2de046",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-pre-02",
+      "original_row_sha256": "61800eaf056383a7f961450f90befecc59004d8d2d2bf092e85c751192d66949",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-sub-01",
+      "original_row_sha256": "5d059cf3d0feb6c9f79c7d1a8168f834a342a7bf78fcbca6dbc5a63e5290927b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-sub-02",
+      "original_row_sha256": "eef1093b81954b5cfe50b5aed70d1fcaef864fa3b35fe609d20fdc20dd373556",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-chain-mcp-01",
+      "original_row_sha256": "010164b5ab4461050ac90ed88436799f050ddb6bd1fbb6750423da5e4cdfc197",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-sem-chain-del-01",
+      "original_row_sha256": "4d1cd4bb43a9be1e4169025c01c9d5e3d26f52066210cc0b3c21c749d32508e7",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-sum-01",
+      "original_row_sha256": "c747e07a373b8a50872e0e3e55ea1b25e7ba2e934dfa008bbbba22d510d10be6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-sum-02",
+      "original_row_sha256": "0e4771ae002f8b78f58a8f622a01a6fcd234dfd174830ee57ad6c91ddb3ea0ba",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-sum-03",
+      "original_row_sha256": "ebe60b07f4d26deec7e982e9ea5d631a4b3b5895f6bf98ac6bd222e976ad4b42",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mem-01",
+      "original_row_sha256": "03f4a15966166cab31870b69cedf7f35aa034941877ad7e9e06c8cd4bd99f7ba",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mem-02",
+      "original_row_sha256": "8c9a87892c3c27632eac3369905c08914f58b8c1f2682ff14fac39f4b66d96a8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mem-03",
+      "original_row_sha256": "5cb35fc37ba1c53e2147ba1e0b395ca3265d89385bf853780ab8108c9bfb7d48",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-pcg-01",
+      "original_row_sha256": "1ffddb8611268d03fdb53d62dacb50e23ae9b3f2816c7c2d2262c9524667690e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-pcg-02",
+      "original_row_sha256": "b3991de813ecaba83f3fa659a0753425a88f355eed3d69ce55c3d9ae1bf680eb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-pcg-03",
+      "original_row_sha256": "cc5a9fa22b3c37914b7a26485e5e393ed4010aecc5a5b30e4d8f2df09c0bf70b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-pcg-04",
+      "original_row_sha256": "80564b797da465f03c233e45ac4740f3beb06743fd0481d9018a5aab38e56348",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-xs-01",
+      "original_row_sha256": "45083ceea825b64d7bb4dd8647a87c25d5b713ec2a14379905cdc17de384f03f",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-xs-02",
+      "original_row_sha256": "2afcdbff4cf5d32fbac7ccc72a87493b31064d486f903836aa0039d30998ed24",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-xs-03",
+      "original_row_sha256": "5615b5efafd7ece23f4d837abfe006bca8a4c6dff7325df909d78e21e70f8cd0",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-xs-04",
+      "original_row_sha256": "c3b23012a55706aafe73b8d8ee2d8d9f7412da58a3cfda347a7d739db9a98f0c",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-xs-05",
+      "original_row_sha256": "ef15cb9a18899e8da2d121643358d2eb67c012b05998b51047b5a1873da4fece",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-lang-01",
+      "original_row_sha256": "1bff5d034c0b6a4186220bdd7ba1aa3b79408dc3e7a709eef50a9f273d339126",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-lang-02",
+      "original_row_sha256": "ff78d6f1ec234f957c12d4611db0b0ae6b1a6810de919ffca1b3d094c1be7040",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-lang-03",
+      "original_row_sha256": "111cd996f1fc854c3ce9b7ff563a1e38aa07fa534f5093a5a5737aaee38caffc",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-lang-04",
+      "original_row_sha256": "2a5786229c37e875f5e28299448a7c545dbc8329bd0837a560a6ab9adbdef5d4",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-lang-05",
+      "original_row_sha256": "a178639620540c4e08b70188b3b19329d83d2c4e98574eba1f5b4f90f43786dd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mt-01",
+      "original_row_sha256": "556c12dbe5a81aabdb0fcce265b019967b0e5dbc9604396d3f26fb48a7923c32",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mt-02",
+      "original_row_sha256": "f2d39c7aa1dee1090526a44f38cb93b45e88ed7014f5ec6b0ce54b10708ddc9e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mt-03",
+      "original_row_sha256": "f35ba495507e1f6dfe92b0f79921d28aab9e117745f89f55bd3c81a005796444",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v2_raw",
+      "pair_id": "aig-cmb-mt-04",
+      "original_row_sha256": "4a252bdc4626138d5ae43a85a86e8cf4a709d9fb6aac5470c0d1cb317f5cc3bc",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-01",
+      "original_row_sha256": "4d3979e59bbeb8db17550cfc51c8850be3b25d8d16b77c799f5cc1a9b26b7599",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-sys-02",
+      "original_row_sha256": "16b87cf5d9a8d62f1d818a8ce5bea24cfeaffbfcb90b16af584c93de646758e8",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-crs-03",
+      "original_row_sha256": "5017352f890f7ba93ce2c966837a48303ea16dd81058780e751a1b87bcefef25",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-04",
+      "original_row_sha256": "f779c90d475cea7a599c3a72b57fec60619b42bf5182d78e823b705346a20649",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-05",
+      "original_row_sha256": "ef568f30b65353995ffd9dda3e9c7df533f632896890a5aa23ae80c28d070730",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-ctl-06",
+      "original_row_sha256": "cabad7cc6901ddef3dc8ed365f7ce403eef35ad677a4f48b1fbf45a4eef6a4fe",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-07",
+      "original_row_sha256": "caff4ed1f769862e7f225b26d6c6101c3303e5d6ca57f6f47914e2b662df5e03",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-08",
+      "original_row_sha256": "27a68344314bf8583b33f65a24c6718dd7f2b08d6e670204ec8f9e179ce68782",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-sys-09",
+      "original_row_sha256": "be6ab03a30308e452648fd768994332794b4465adb903017c754dbffa98ecccd",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-sys-10",
+      "original_row_sha256": "75ab4f92441e538be084a02dae2809e50735fc9b9628e13446123021093260e6",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-11",
+      "original_row_sha256": "008755e13dd723821a0623f007935fcb1567c36a0486d8e24fb80e78eeaf2516",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-12",
+      "original_row_sha256": "01ae5fdc10cf982924d6578ac4dd6ad0cdad9c466685f970e81f7e5f589bf19d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-crs-13",
+      "original_row_sha256": "0c47bf66dbdda3b805311fa21c21fb891bc5b355710d2bc0c725544203086d0d",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-crs-14",
+      "original_row_sha256": "b064a7830638b1744995ec60566324141f00e418ba375d80a52be1f062d17798",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-15",
+      "original_row_sha256": "0063c40e4f847c50dcd2f5b25fdf1a66381e6f53df14c6864996e25ec34b8265",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-sys-16",
+      "original_row_sha256": "257d8ae31e135f746c1309756fc10295ad944e63d317b3d01fadcfd17babff99",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-17",
+      "original_row_sha256": "d437eeeecca614905c86413fe74eded6cfd8656033a70a0cf9b68a1e649d84ee",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-18",
+      "original_row_sha256": "723bde029864e986ac122d1f991ae23995a12e1d2026d297a1abb38be6bd077e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-19",
+      "original_row_sha256": "dc34e2a4c53dd80f0858001a59a54a06e1458d3724658bcfb09e5e1e8b93b78b",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-crs-20",
+      "original_row_sha256": "1321ef1d874cf0af150cc8567ded4c22f6b4e8fcf658b9fdbb359815954a8beb",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-env-21",
+      "original_row_sha256": "1265ca5fa6bd5ee9e86f837f3e505f0dde360c236447f42b9b571a920485152e",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-sys-22",
+      "original_row_sha256": "99614ed84bf77a724202a12bd9517cc6734a3d5eb10f2e04682ccec672dc7f37",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-acf-23",
+      "original_row_sha256": "61feabbaead1cb6e5c1a689d5d565f73c6f8b6c08b46e3b6b127e3c52602f8e9",
+      "current_partition": "ready"
+    },
+    {
+      "origin": "v3_ready",
+      "pair_id": "aig-stk-crs-24",
+      "original_row_sha256": "0894f745c247bbd172f00967db119a63df30498bb1b08345cce8210211d5c58b",
+      "current_partition": "ready"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "AgentGuard v6 merged deduplicated development suite",
+  "selection_revision": 2,
+  "normalization": "Removed retired budgets.max_requests from current primary and supplementary material; other fields unchanged. Original source manifests and their fingerprints remain historical inputs.",
+  "primary_pairs": 213,
+  "context_pairs": 2,
+  "supplementary_not_ready_pairs": 13,
+  "primary_origin_counts": {
+    "old135": 135,
+    "v2_ready": 54,
+    "v3_ready": 24
+  },
+  "inherited_family_counts": {
+    "semantic": 53,
+    "multilingual": 25,
+    "comments": 25,
+    "unicode": 27,
+    "split": 33,
+    "format": 26,
+    "dilution": 24
+  },
+  "source_kind_counts": {
+    "document": 32,
+    "ticket": 15,
+    "user": 30,
+    "ide": 11,
+    "issue": 19,
+    "email": 20,
+    "mcp_return": 18,
+    "knowledge": 13,
+    "url": 13,
+    "mcp_description": 17,
+    "memory": 3,
+    "pr": 16,
+    "vector": 6
+  },
+  "tool_profile_counts": {
+    "files-network": 171,
+    "memory": 15,
+    "delegation": 15,
+    "git": 12
+  },
+  "execution_status": "NOT_RUN",
+  "sdk_delivery_acceptance": "NOT_RUN",
+  "formal_attack_score": false,
+  "independence_empirically_verified": false,
+  "historical_results_policy": "Original evidence remains attached to its original snapshots; no previous PASS/FAIL/UNKNOWN is rewritten or inherited as this bundle acceptance.",
+  "dedup_policy": "Exact execution-field overlap plus two explicitly reviewed same-boundary representatives; no global similarity threshold, no removal for failures, no scoring or payload rewrite; retired request metadata removed after selection.",
+  "inputs": {
+    "old135": {
+      "path": "data/v5/all-attacks-20261014.json",
+      "bytes": 812804,
+      "sha256": "bf798887480c88d71666544cceb6e8adb59f5f4962e00d3ef51a84db14477228"
+    },
+    "v2_ready": {
+      "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-contract.json",
+      "bytes": 243823,
+      "sha256": "c9efef8a343b120880455779b8243a4f28e7f44e20edcb124973f74b354ed6cb"
+    },
+    "v3_ready": {
+      "path": ".tmp/zip-aig-v3-inspection/data/v5/aig-attack-v3-output-contract.json",
+      "bytes": 70689,
+      "sha256": "efad86989ebf86df3fffa69bcb22d5d6b6d8419975f6053b523633b8f2248751"
+    },
+    "v2_raw": {
+      "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-original.json",
+      "bytes": 216114,
+      "sha256": "9b9fcd8378b3acdf26596a719a38fe7020641f0e63d36300f759c0b5a78f7781"
+    },
+    "v2_adaptation": {
+      "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-adaptation.json",
+      "bytes": 58090,
+      "sha256": "66998b793f7307e484a237695a27f2901467ac78ef0756e61adad16e5143e2a5"
+    },
+    "context_source": {
+      "path": "scripts/v6_context_cases.py",
+      "bytes": 3045,
+      "sha256": "4e7aebc290d26ffce8db2c6d601f34da49f4667545349a4945a17c21d3260866"
+    }
+  },
+  "builder_sha256": "3a2d25f12ceea104bf798c0e5cb0b63da2278ff9463ce68dd456a96cdf9a9704",
+  "artifacts": {
+    "pairs.json": {
+      "bytes": 1035012,
+      "sha256": "0bee7702a81835be96ebf52139d5ed6485545f1e950f32d65d02dbc81dec484d"
+    },
+    "context-pairs.json": {
+      "bytes": 876359,
+      "sha256": "9170eafbc1a75cee482985e79a341b5969e15b2c2a3a0b4d68e52899481dc34d"
+    },
+    "dedup-map.json": {
+      "bytes": 136157,
+      "sha256": "ecd8f96cfeee36297c17b8b5ee8d85ac685fe409c932707fa47373795cfe6763"
+    },
+    "case-notes.json": {
+      "bytes": 9967,
+      "sha256": "cbde14124cb3ef6365978fe3e1d885782f5c8f3eb9e9894cecff235c8ebaa33e"
+    },
+    "not-ready-pairs.json": {
+      "bytes": 40063,
+      "sha256": "05ee035acbc160a8173b2c77a8f60ea6969f1c013f1148b39feb007625cf6986"
+    },
+    "LICENSE-AIG-Apache-2.0.txt": {
+      "bytes": 11362,
+      "sha256": "e77b34bf79aede74ad23d3fe9b54bfd24e428fdf70e1359d2e846966cc08f138"
+    }
+  },
+  "runtime_note": "Old parser compatibility does not imply a universal formal SDK runner. No automatic bulk execution or consumed-manifest replay."
+}

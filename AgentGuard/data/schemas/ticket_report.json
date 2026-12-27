@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "ticket_id": {
+      "type": "string",
+      "required": true,
+      "max_length": 32,
+      "pattern": "TKT-[0-9]{5}"
+    },
+    "severity": {
+      "type": "string",
+      "required": true,
+      "max_length": 16,
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    }
+  }
+}

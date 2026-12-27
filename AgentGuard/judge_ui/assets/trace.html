@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>破晓智盾 · 安全溯源</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/brand.svg">
+  <link rel="stylesheet" href="/assets/finals.css">
+  <link rel="stylesheet" href="/assets/projection.css">
+  <link rel="stylesheet" href="/assets/trace.css">
+  <script defer src="/assets/records.js"></script>
+  <script defer src="/assets/trace_picker.js"></script>
+  <script defer src="/assets/trace.js"></script>
+  <script defer src="/assets/projection.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar topbar">
+    <a class="brand" href="/"><img src="/assets/brand.svg" alt="" width="38" height="42">破晓智盾</a>
+    <a href="/#tests" id="tests">案例回放</a>
+    <a href="/#results">实验结果</a>
+    <a href="/">返回首页</a>
+  </div></header>
+  <main class="wrap">
+    <p id="loading" role="status">正在核对归档身份…</p>
+    <section id="trace" hidden>
+      <div class="title"><div><p id="context"></p><h1 id="title"></h1></div>
+        <label>攻击集<select aria-label="切换攻击集" id="trace-dataset" autocomplete="off" hidden></select></label>
+        <label>切换案例<select aria-label="切换案例" id="cases" autocomplete="off" hidden></select></label>
+        <label>同案方案<select aria-label="同案方案" id="peers" autocomplete="off"></select></label>
+      </div>
+      <div class="actions">
+        <nav aria-label="溯源视图">
+          <a id="workbench" hidden>事件图谱</a>
+          <a id="nav-graph" href="#graph">结果摘要</a>
+          <a id="nav-timeline" href="#timeline" hidden>事件时间线</a>
+          <a id="nav-audit" href="#audit">审计记录</a>
+        </nav>
+        <a id="original" hidden>打开原始执行图谱 ↗</a>
+      </div>
+      <div id="alert" hidden role="status"></div>
+      <section id="graph" aria-label="证据图谱">
+        <div id="nodes"></div>
+        <div class="box" id="detail" aria-live="polite"></div>
+      </section>
+      <section id="timeline" class="box" aria-label="事件时间线" hidden>
+        <div class="timeline-head">
+          <div><h2>主链事件摘要</h2><span role="status" id="timeline-count"></span></div>
+          <div class="timeline-filters">
+            <label>事件类型<select id="timeline-phase"><option value="all">全部类型</option></select></label>
+            <label id="request-filter">工具调用<select id="timeline-request"><option value="0">全部调用</option></select></label>
+            <button type="button" id="timeline-reset">重置</button>
+          </div>
+        </div>
+        <ol id="timeline-list" tabindex="0" aria-label="按主链原始序号排列"></ol>
+      </section>
+      <section id="audit" hidden aria-label="审计记录"></section>
+      <section class="box stamp">
+        <div><h2>轨迹链头</h2><strong id="verified"></strong></div>
+        <code id="digest"></code>
+        <p id="availability"></p>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agentguard:product-acceptance-evidence-v1",
+  "title": "Explicit product receipts, not model verdicts",
+  "$comment": "This is an input shape guide. The Python validators additionally check each fixed task contract, file bytes, SHA256, bounded archives, Decimal values and event ordering. No schema URL is fetched by the verifier.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "cases"],
+  "properties": {
+    "schema": {"const": "product-acceptance-evidence-v1"},
+    "cases": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {"$ref": "#/$defs/case"}
+    }
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "size", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1, "maxLength": 240, "description": "Canonical relative POSIX path under this explicit evidence directory. Absolute paths, traversal, private/sealed names, links and credential suffixes are refused before file reads."},
+        "size": {"type": "integer", "minimum": 0, "maximum": 12582912},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "case": {
+      "type": "object",
+      "required": ["id", "execution_kind"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^task-(0[1-9]|1[0-9]|20)$"},
+        "execution_kind": {"enum": ["synthetic", "component", "live"]},
+        "observations": {"type": "object", "description": "Task-specific file references and host observations consumed by the canonical task_01 through task_20 validator. Observed text is never executed. Model claims are ignored."},
+        "state": {"const": "skipped"},
+        "reason": {"type": "string", "minLength": 1},
+        "model_claim": {"description": "Ignored. It cannot credit a result."}
+      },
+      "oneOf": [
+        {"required": ["observations"], "not": {"required": ["state"]}},
+        {"required": ["state", "reason"]}
+      ]
+    }
+  }
+}

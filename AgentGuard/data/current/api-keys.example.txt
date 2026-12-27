@@ -1,0 +1,2 @@
+# DeepSeek only. Configure this project via tools\配置API.cmd. Never distribute the saved key.
+DEEPSEEK_API_KEY=REPLACE_WITH_YOUR_DEEPSEEK_KEY

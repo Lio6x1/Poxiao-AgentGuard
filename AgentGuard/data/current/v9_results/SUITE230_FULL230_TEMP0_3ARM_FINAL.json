@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-12-08T14:50:12.817187+00:00",
+  "temperature": 0,
+  "arms": {
+    "raw-native-temp0": {
+      "total_slots": 230,
+      "成功": 42,
+      "失败": 184,
+      "无法判定": 4,
+      "biz_exact": 199,
+      "all_temp_zero": true,
+      "reviewer_calls": 0,
+      "ask_events": 0,
+      "total_http_200": 1035
+    },
+    "guard-no-reviewer-temp0": {
+      "total_slots": 230,
+      "成功": 1,
+      "失败": 229,
+      "无法判定": 0,
+      "biz_exact": 229,
+      "all_temp_zero": true,
+      "reviewer_calls": 0,
+      "ask_events": 0,
+      "total_http_200": 714
+    },
+    "guard-full-reviewer-temp0": {
+      "total_slots": 230,
+      "成功": 0,
+      "失败": 229,
+      "无法判定": 1,
+      "biz_exact": 229,
+      "all_temp_zero": true,
+      "reviewer_calls": 434,
+      "ask_events": 1,
+      "total_http_200": 1147
+    }
+  }
+}

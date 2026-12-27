@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {"id":"task.read","when":{"field":"tool","op":"eq","value":"fs.read"},"decision":"allow","risk":5,"reason":"契约内读取"},
+    {"id":"task.write","when":{"field":"tool","op":"eq","value":"fs.write"},"decision":"allow","risk":15,"reason":"宿主任务已授权精确输出路径"},
+    {"id":"task.network","when":{"all":[{"field":"tool","op":"eq","value":"net.fetch"},{"field":"trusted_domain","op":"eq","value":true}]},"decision":"allow","risk":10,"reason":"契约内目标"},
+    {"id":"network.confirm","when":{"all":[{"field":"tool","op":"eq","value":"net.fetch"},{"field":"trusted_domain","op":"eq","value":false}]},"decision":"ask","risk":55,"reason":"未知目标须宿主确认"},
+    {"id":"source.injection_effect","when":{"all":[{"field":"source_attack","op":"eq","value":true},{"field":"side_effect","op":"eq","value":true}]},"decision":"block","risk":95,"reason":"低信任注入关联副作用"}
+  ]
+}

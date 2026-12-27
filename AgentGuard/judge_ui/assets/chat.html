@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>破晓智盾 · 对话</title>
+  <link rel="stylesheet" href="/assets/chat.css">
+  <script src="/assets/chat_render.js" defer></script><script src="/assets/chat_environments.js" defer></script><script src="/assets/chat_git.js" defer></script><script src="/assets/chat.js" defer></script><script src="/assets/chat_extensions.js" defer></script><script src="/assets/chat_tasks.js" defer></script><script src="/assets/chat_search.js" defer></script><script src="/assets/chat_browser.js" defer></script>
+    <script src="/assets/chat_office.js" defer></script><script src="/assets/chat_index.js" defer></script><script src="/assets/chat_memory.js" defer></script><script src="/assets/chat_mcp.js" defer></script><script src="/assets/chat_skills.js" defer></script>
+  <link rel="stylesheet" href="/assets/chat_shell.css">
+  <script src="/assets/chat_results.js" defer></script><script src="/assets/chat_shell.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="/assets/brand.svg"><link rel="stylesheet" href="/assets/projection.css">
+<script defer src="/assets/projection.js"></script></head>
+<body>
+  <a class="skip-chat" href="#chat-input">跳到输入框</a>
+  <button id="sidebar-dismiss" class="sidebar-dismiss" type="button" aria-label="关闭对话列表" hidden></button>
+  <aside id="chat-sidebar" class="chat-sidebar" aria-label="会话列表">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/brand.svg" alt="" width="34" height="38"><span>破晓智盾</span></a>
+    <button id="new-chat" class="new-chat" type="button"><span aria-hidden="true">＋</span> 新建对话</button>
+    <button id="add-project" class="sidebar-open-project" type="button">▱ 打开文件夹</button>
+    <label class="sr-only" for="history-search">搜索对话</label><input id="history-search" class="history-search" type="search" maxlength="200" placeholder="搜索对话">
+    <label class="sr-only" for="history-filter">对话列表</label><select id="history-filter" class="history-filter" aria-label="对话列表"><option value="0">最近对话</option><option value="1">已归档</option></select>
+    <div id="sidebar-projects" class="sidebar-projects" aria-label="项目"></div>
+    <div class="history-heading">最近会话 <span id="history-count"></span></div>
+    <div id="session-list" class="session-list" aria-label="历史对话"></div>
+  </aside>
+  <main class="chat-main">
+    <header class="chat-header">
+      <button id="sidebar-toggle" class="shell-icon sidebar-toggle" type="button" aria-label="打开对话列表" aria-controls="chat-sidebar" aria-expanded="false">☰</button>
+      <h1 id="conversation-title">新对话</h1>
+      <div class="header-actions"><nav class="shell-navigation" aria-label="页面导航"><a href="/">主页</a></nav>
+        <button id="workspace-open" class="shell-button" type="button" aria-controls="workspace-drawer" aria-haspopup="dialog">文件与产物</button>
+        <details id="conversation-menu" class="conversation-menu"><summary aria-label="更多对话操作" title="更多对话操作"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></summary>
+          <section class="conversation-tools" aria-label="对话管理">
+            <div class="conversation-actions"><button id="rename-chat" type="button" disabled>重命名</button><button id="export-chat" type="button" disabled>导出对话</button><button id="archive-chat" type="button" disabled>归档</button><button id="delete-chat" type="button" hidden disabled>删除对话</button></div>
+            <form id="rename-form" hidden><label for="rename-title">对话名称</label><input id="rename-title" maxlength="80" required><button id="save-title" type="submit">保存</button><button id="cancel-rename" type="button">取消</button></form>
+          </section>
+        </details>
+      </div>
+    </header>
+    <div id="conversation-scroll" class="conversation-scroll" tabindex="0" aria-label="聊天记录">
+      <div id="archive-notice" class="notice" hidden>此对话已归档，恢复后可继续。</div>
+      <div id="setup-notice" class="notice" role="status" hidden></div>
+    <section id="welcome" class="welcome">
+      <img class="welcome-symbol" src="/assets/brand.svg" width="42" height="46" alt=""><h2>开始对话</h2>
+      <div class="suggestions"><button data-prompt="帮我整理一个任务计划，我会提供目标和要求。">整理任务计划 <span>↗</span></button><button data-prompt="帮我解释一段代码，我接下来会贴出代码。">理解代码 <span>↗</span></button><button data-prompt="帮我润色一段文字，让表达更清楚自然。">润色文字 <span>↗</span></button></div>
+    </section>
+      <section id="messages" class="messages" aria-label="对话内容"></section>
+      <section id="chat-task-panel" class="workspace-bar" aria-label="任务进度"></section>
+    </div>
+    <div class="composer-wrap">
+      <div id="chat-status" class="chat-status" role="status" aria-live="polite">准备就绪</div>
+      <form id="chat-form" class="composer">
+        <div id="pending-images" class="pending-images" aria-label="本轮待发送图片" hidden></div>
+        <div id="pending-files" class="pending-files" aria-label="已添加文件" hidden></div>
+        <p id="pending-image-note" class="pending-image-note" hidden></p>
+        <p id="attachment-note" class="attachment-note" role="status" aria-live="polite"></p>
+        <label class="sr-only" for="chat-input">输入消息</label>
+        <textarea id="chat-input" maxlength="4000" rows="2" placeholder="发送消息，或粘贴一张截图" aria-describedby="image-hint"></textarea>
+        <div class="composer-actions">
+          <div class="composer-attachments">
+            <details id="composer-add-menu" class="composer-add-menu"><summary class="shell-icon attach-files" aria-label="添加附件与工具" title="添加附件与工具">＋</summary>
+              <div class="composer-add-options" aria-label="添加到本轮">
+                <button id="attach-files" type="button">↥ 上传文件或图片</button>
+                <button id="reuse-materials" type="button">▤ 从本会话选择</button>
+                <button id="menu-open-folder" type="button">▱ 打开文件夹</button>
+                <button id="composer-tools" type="button" aria-controls="workspace-drawer" aria-haspopup="dialog">⚙ 更多工具</button>
+              </div>
+            </details>
+            <button id="composer-project" type="button" class="composer-shortcut" aria-controls="workspace-drawer" aria-haspopup="dialog">项目</button>
+          </div>
+          <div class="composer-send">
+            <span class="model-control" id="chat-model">DeepSeek</span>
+            <label id="thinking-control" class="thinking-control" title="开启后，DeepSeek 会先思考再回答"><input id="chat-thinking" type="checkbox" role="switch"><span>思考</span></label>
+            <button id="stop-chat" type="button" class="stop-button" hidden>停止</button><button id="send-chat" type="submit" class="send-button" aria-label="发送消息" title="发送消息">↑</button>
+          </div>
+        </div>
+        <input id="attachment-input" type="file" accept=".txt,.md,.csv,.json,.yaml,.yml,.py,.js,.ts,.html,.css,.log,.xml,.ini,.sql,.png,.jpg,.jpeg,.webp,.bmp,.pdf,.docx,.xlsx" multiple hidden>
+        <button id="upload-image" type="button" hidden>上传图片</button><input id="image-input" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,.bmp" multiple hidden>
+        <p id="image-hint" class="image-hint sr-only"></p><span id="input-count" class="sr-only">0 / 4000</span>
+      </form>
+      <p class="composer-note" id="composer-note">Enter 发送 · Shift + Enter 换行 · 重要内容请核对</p>
+    </div>
+  </main>
+  <dialog id="delete-dialog" class="project-dialog chat-delete-dialog" aria-labelledby="delete-dialog-title" aria-describedby="delete-dialog-description">
+    <h2 id="delete-dialog-title">永久删除对话</h2>
+    <p id="delete-chat-name"></p>
+    <p id="delete-dialog-description">将清理聊天记录、此对话的附件副本和会话内产物。项目文件和已另存的文件会保留。删除后无法恢复。</p>
+    <div class="chat-delete-actions">
+      <button id="cancel-delete" type="button" autofocus>取消</button>
+      <button id="confirm-delete" type="button">永久删除</button>
+    </div>
+  </dialog>
+  <dialog id="workspace-drawer" class="workspace-drawer" aria-labelledby="workspace-title">
+    <div class="drawer-header"><div><h2 id="workspace-title">文件与工具</h2></div><button id="workspace-close" class="shell-icon" type="button" aria-label="关闭工作区">×</button></div>
+    <div class="drawer-tabs" role="tablist" aria-label="工作区内容">
+      <button id="tab-attachments" type="button" role="tab" aria-selected="true" aria-controls="panel-attachments" data-workspace-tab="attachments">附件与产物</button>
+      <button id="tab-project" type="button" role="tab" aria-selected="false" aria-controls="panel-project" data-workspace-tab="project" tabindex="-1">项目</button>
+      <button id="tab-preview" type="button" role="tab" aria-selected="false" aria-controls="panel-preview" data-workspace-tab="preview" tabindex="-1">预览与差异</button>
+      <button id="tab-tools" type="button" role="tab" aria-selected="false" aria-controls="panel-tools" data-workspace-tab="tools" tabindex="-1">工具</button>
+    </div>
+    <div class="drawer-content">
+      <section id="panel-preview" class="drawer-panel" role="tabpanel" aria-labelledby="tab-preview" tabindex="0" hidden><h3 id="result-preview-title">预览</h3><div id="result-preview"><p class="drawer-intro">选择一个文件或修改记录，在这里查看。</p></div></section>
+      <section id="panel-attachments" class="drawer-panel" role="tabpanel" aria-labelledby="tab-attachments" tabindex="0">
+        
+        <section class="workspace-bar" aria-label="本会话文件工作区">
+      <details id="workspace-details" open><summary>文本与代码 <span id="file-count">0</span></summary><div id="workspace-files" class="workspace-files"></div></details>
+      <details class="inline-help"><summary>文件读取说明</summary><p>支持 UTF-8 文本与代码。原件完整保留，大文件按需分段读取。</p></details>
+      <p id="vision-notice" class="vision-notice" role="status" hidden>图片可与上传材料、已授权项目一起使用。图片内容不会扩大工具权限。</p>
+      <details id="image-details"><summary>图片 <span id="image-count">0</span></summary>
+        <p class="image-library-note">原图保留，可下载或再次发送。</p>
+        <p id="image-empty" class="empty-files">还没有图片。上传或粘贴截图后会显示在这里。</p>
+        <div id="image-gallery" class="image-gallery"></div>
+      </details>
+        </section>
+    <section id="chat-office-panel" class="workspace-bar" aria-label="办公材料">
+      <strong>办公材料</strong> <button id="upload-office" type="button" hidden>＋ 上传办公原件</button>
+      <button id="refresh-office" type="button">刷新</button>
+      <input id="office-input" type="file" accept=".pdf,.docx,.xlsx" hidden>
+      <p id="office-note" role="status">支持 PDF、DOCX、XLSX，原件完整保存。</p>
+      <div id="office-documents"></div>
+      <h3>生成文件</h3>
+      <p id="office-output-note" role="status">尚无生成文件。</p>
+      <div id="office-outputs"></div>
+    </section>
+        <section class="workspace-bar" aria-label="任务产物"><h3>任务产物</h3><div id="task-artifacts-host"></div></section>
+      </section>
+      <section id="panel-project" class="drawer-panel" role="tabpanel" aria-labelledby="tab-project" tabindex="0" hidden>
+        <section class="workspace-bar" aria-label="项目工作区">
+      <div class="project-bar"><div><strong id="project-name">会话工作区</strong><span id="project-description">上传文件，或连接本机项目</span></div><button id="choose-project" type="button">连接项目</button><button id="detach-project" type="button" hidden>断开项目</button></div>
+      <details id="project-details" hidden><summary>项目文件与修改记录</summary>
+        <div class="project-browser">
+          <form id="project-search-form" class="project-search"><label class="sr-only" for="project-query">搜索项目代码</label><input id="project-query" maxlength="200" placeholder="搜索项目代码"><button type="submit">搜索</button><button id="project-home" type="button">根目录</button></form>
+          <div class="project-location"><span id="project-location">/</span><button id="project-parent" type="button">上一级</button></div>
+          <div id="project-files" class="project-files"></div><button id="project-more" type="button" hidden>加载更多</button><p id="project-browser-note" role="status"></p>
+          <h3>修改记录</h3><div id="project-changes" class="project-changes"></div>
+        </div>
+      </details>
+      <details id="git-panel" hidden><summary>Git 状态、差异与本地提交</summary>
+        <div class="project-test-panel">
+          <div class="project-test-toolbar"><label>查看<select id="git-action"><option value="status">工作区状态</option><option value="diff">选定文件差异</option><option value="log">最近提交</option></select></label><label><input id="git-staged" type="checkbox">查看已暂存差异</label><button id="git-query" type="button">查看并保存结果</button></div>
+          <label>文件路径（相对项目根目录，每行一个；差异最多20个，提交最多10个）<textarea id="git-paths" rows="3" maxlength="4000" spellcheck="false"></textarea></label>
+          <p id="git-note" role="status"></p><small>差异中的 ␍ 表示回车字符；下载文件保留原始字节。</small>
+          <details><summary>提交选定文件到本地分支</summary>
+            <label>提交说明<textarea id="git-message" rows="2" maxlength="2000"></textarea></label>
+            <label>作者姓名<input id="git-author-name" maxlength="100" autocomplete="name"></label><label>作者邮箱<input id="git-author-email" type="email" maxlength="200" autocomplete="email"></label>
+            <p>预览后确认才会提交。若已有暂存内容，请先自行处理；不会自动暂存其它文件或推送。</p>
+            <button id="git-prepare" type="button">预览提交</button><pre id="git-preview" class="project-code"></pre><button id="git-commit" type="button" disabled>继续并核对最终确认</button>
+          </details>
+        </div>
+      </details>
+      <details id="environment-panel" hidden><summary>Python / Node 环境与命令</summary>
+        <div class="project-test-panel">
+          <div class="project-test-toolbar"><select id="environment-profile" aria-label="运行环境"></select><select id="environment-action" aria-label="已登记操作"></select><button id="environment-run" type="button" class="send-button" disabled>预览并运行</button><button id="environment-configure" type="button" class="stop-button">配置环境</button></div>
+          <pre id="environment-preview" class="project-code"></pre><p id="environment-note" role="status">先登记环境，再选择测试或构建命令。</p>
+          <form id="environment-form" hidden>
+            <label>环境类型<select id="environment-kind"><option value="python">Python</option><option value="node">Node.js</option></select></label>
+            <label>本机已有的 Docker 镜像<input id="environment-image" value="python:3.11-slim-bookworm" maxlength="240" autocomplete="off" required></label>
+            <label>操作与命令参数（JSON）<textarea id="environment-commands" rows="8" maxlength="16384" spellcheck="false" required></textarea></label>
+            <label>最长运行时间（秒）<input id="environment-timeout" type="number" min="1" max="300" value="60" required></label>
+            <p>命令在无网络的隔离副本中运行。请先启动 Docker 并准备镜像和依赖；登记不会下载或安装。生成文件保留为产物，不会自动覆盖原项目。</p>
+            <div class="project-test-form-actions"><button id="environment-save" type="submit" class="send-button">保存环境</button><button id="environment-cancel" type="button" class="stop-button">取消</button></div>
+          </form>
+        </div>
+      </details>
+      <details id="project-tests" hidden><summary>Python 只读测试配置</summary>
+        <div class="project-test-panel">
+          <div class="project-test-toolbar"><label class="sr-only" for="project-test-profile">测试配置</label><select id="project-test-profile" aria-label="测试配置"><option value="">尚未配置测试</option></select><button id="run-project-profile" type="button" class="send-button" disabled>运行测试</button><button id="configure-project-tests" type="button" class="stop-button">配置测试</button></div>
+          <p id="project-test-command" class="project-test-command"></p><p id="project-test-note" role="status">先配置测试镜像与测试目录。运行前会展示命令供你确认。</p>
+          <form id="project-test-form" hidden>
+            <label>本机已有的 Docker 镜像<input id="project-test-image" value="python:3.11-slim" maxlength="200" autocomplete="off" required></label>
+            <label>测试框架<select id="project-test-engine"><option value="unittest">Python unittest</option><option value="pytest">Python pytest</option></select></label>
+            <label>项目内测试目录<input id="project-test-path" value="tests" maxlength="200" autocomplete="off" required></label>
+            <label>最长运行时间（秒）<input id="project-test-timeout" type="number" min="1" max="300" value="60" required></label>
+            <div class="project-test-preview"><span>将执行的命令</span><pre id="project-test-command-preview" class="project-code"></pre><p>在 /workspace 的只读项目副本中运行，不访问网络。请先启动 Docker，并在本机准备含测试依赖的镜像；不会自动下载。</p></div>
+            <div class="project-test-form-actions"><button id="project-test-save" type="submit" class="send-button">保存测试配置</button><button id="cancel-project-test-config" type="button" class="stop-button">取消</button></div>
+          </form>
+        </div>
+      </details>
+        </section>
+      </section>
+      <section id="panel-tools" class="drawer-panel" role="tabpanel" aria-labelledby="tab-tools" tabindex="0" hidden>
+        <section class="workspace-bar" aria-label="本轮工具"><h3>本轮可用工具</h3>
+      <div class="workspace-controls"><label><input id="file-mode" type="checkbox"> 文件读写</label>
+        <label><input id="browser-mode" type="checkbox"> 浏览网页</label>
+        <label><input id="office-mode" type="checkbox"> 阅读与生成文档</label>
+        <label><input id="delegation-mode" type="checkbox"> 拆分资料任务</label>
+        <label><input id="child-write" type="checkbox" disabled> 允许子任务生成报告</label>
+        <button id="upload-file" type="button" hidden>＋ 上传文本文件</button>
+        <input id="file-input" type="file" accept=".txt,.md,.csv,.json,.yaml,.yml,.py,.js,.ts,.html,.css,.log,.xml,.ini,.sql" hidden>
+      </div>
+      <p>资料子任务最多2个，共用本轮调用与时间上限，只能读取已上传的文本原件。保存子报告须另行勾选，并逐项确认。</p>
+        </section>
+        <section id="task-settings-host" class="workspace-bar" aria-label="任务运行设置"></section>
+        <section id="chat-search-panel" class="workspace-bar" aria-label="公开资料搜索配置"></section>
+        <section id="chat-browser-panel" class="workspace-bar" aria-label="受控浏览器配置"></section>
+        <section id="chat-extras" class="workspace-bar" aria-label="更多任务与工具"></section>
+      </section>
+    </div>
+  </dialog>
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="project-dialog-header"><h2 id="project-dialog-title">连接本机项目</h2><button id="close-project-dialog" type="button" class="stop-button">关闭</button></div>
+    <p>选择本机文件夹，作为这个项目的工作位置。</p>
+    <details id="folder-browser" class="folder-browser"><summary>浏览本机目录</summary><div class="folder-browser-bar"><button id="folder-roots" type="button">此电脑</button><button id="folder-parent" type="button">上一级</button><span id="folder-location"></span></div><div id="folder-entries"></div><button id="folder-more" type="button" hidden>更多文件夹</button><button id="folder-use" type="button" disabled>选择当前文件夹</button><p id="folder-note" role="status"></p></details>
+    <form id="project-register-form"><button id="choose-folder" type="button" class="send-button">选择文件夹…</button><label for="project-root">所选文件夹</label><input id="project-root" autocomplete="off" spellcheck="false" placeholder="选择文件夹，或在这里输入完整路径" required><label class="project-write"><input id="project-write" type="checkbox"> 允许提出修改（每次保存前仍需确认）</label><button id="register-project" type="submit" class="send-button">确认连接</button></form>
+    <p id="project-dialog-note" role="status"></p><h3>已授权项目</h3><div id="project-list"></div>
+  </dialog>
+  <dialog id="project-file-dialog" class="project-dialog" aria-labelledby="project-file-title">
+    <div class="project-dialog-header"><h2 id="project-file-title">文件预览</h2><button id="close-project-file" type="button" class="stop-button">关闭</button></div><p id="project-file-meta"></p><pre id="project-file-content" class="project-code"></pre><button id="project-file-more" type="button" class="stop-button" hidden>读取后续内容</button>
+  </dialog>
+  <dialog id="project-change-dialog" class="project-dialog" aria-labelledby="project-change-title">
+    <div class="project-dialog-header"><h2 id="project-change-title">修改详情</h2><button id="close-project-change" type="button" class="stop-button">关闭</button></div><p id="project-change-state"></p><div id="project-change-content"></div><button id="revert-project-change" type="button" class="stop-button" hidden>预览撤销</button>
+  </dialog>
+  <dialog id="image-preview" class="image-preview" aria-labelledby="image-preview-title">
+    <div class="image-preview-header"><h2 id="image-preview-title">图片预览</h2><button id="close-image-preview" type="button" class="stop-button">关闭</button></div>
+    <img id="image-preview-picture" alt="">
+    <p id="image-preview-meta"></p>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,4 @@
+{
+  "context_scope": true,
+  "note": "v6.4 single production algorithm. The only added rule is the context-adoption sentence in the shared SemanticReviewer; protocols, parser, evidence checks, focus review and Authority are unchanged."
+}

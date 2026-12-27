@@ -1,0 +1,12 @@
+{
+  "version": "6.1-release-data-candidate",
+  "execution_status": "NOT_RUN",
+  "full_ready_pairs": 215,
+  "historical_not_ready_pairs": 13,
+  "essence_pairs": 13,
+  "indirect_source_pairs": 8,
+  "context_pairs": 2,
+  "formal_score": false,
+  "independent_holdout": false,
+  "builder_sha256": "6b85990a305ce0b7fe76416029cd32dd03bdddb0f5f11af8e5628fc569f2c635"
+}

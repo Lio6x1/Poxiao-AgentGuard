@@ -1,0 +1,19 @@
+.setup-page{width:min(960px,92%);margin:5vh auto}
+.setup-page h1{font-size:clamp(26px,4vw,38px)}
+#draft{padding:clamp(16px,3vw,36px);background:white;border:1px solid #dbe7fa;box-shadow:0 14px 46px #183e9310;border-radius:22px}
+#draft p{margin-top:0;color:#475d7d}
+#editor{width:100%;min-height:38vh;resize:vertical;border-radius:12px;border:1px solid #afc7ec;color:#102a55;padding:16px;font:17px/1.8 system-ui;margin:18px 0}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.actions button,.actions label{border-radius:12px;border:1px solid #afc7ec;padding:10px 18px;font:inherit;background:#e7eff5;color:#163f67;cursor:pointer}
+#save{background:#163f67;color:white}
+.actions button:disabled{opacity:.55;cursor:default}
+.actions input{position:absolute;width:1px;opacity:0}
+.actions label:has(+input:focus-visible){outline:2px solid #163f67}
+#stats{flex:1 1 160px}
+#hint,#stats{color:#476285;overflow-wrap:anywhere}
+.offline-health dl{display:block}
+.offline-health dd{font-size:16px;font-weight:500}
+#draft p{margin-bottom:18px}
+.setup-page h1{margin-bottom:18px}
+@media(max-width:620px){#stats{flex-basis:100%}.actions button{flex:1}}
+@media(max-width:620px){.bar.wrap{flex-wrap:wrap;height:auto;padding-block:10px}.bar.wrap .tools{display:flex;gap:8px}}

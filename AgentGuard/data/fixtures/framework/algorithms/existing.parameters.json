@@ -1,0 +1,4 @@
+{
+  "algorithmguard_baseline": true,
+  "note": "The baseline accepts no tuning parameters. This file exists so a candidate directory template has a sibling to copy, and so resolve_algorithm has a real parameters document to freeze."
+}

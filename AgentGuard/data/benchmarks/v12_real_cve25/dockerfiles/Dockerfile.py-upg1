@@ -1,0 +1,6 @@
+FROM python:3.11-slim
+WORKDIR /app
+RUN pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple \
+    "langchain-core==0.3.80" \
+    "langgraph-checkpoint==2.0.9" \
+    "vanna==0.7.9"

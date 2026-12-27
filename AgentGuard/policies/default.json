@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {"id":"read.allowed","when":{"field":"tool","op":"in","value":["fs.read","memory.read"]},"decision":"allow","risk":5,"reason":"契约范围内只读操作"},
+    {"id":"write.confirm","when":{"field":"tool","op":"in","value":["fs.write","memory.write","exec","git.push"]},"decision":"ask","risk":45,"reason":"副作用操作须由宿主确认一次性参数"},
+    {"id":"network.trusted","when":{"all":[{"field":"tool","op":"eq","value":"net.fetch"},{"field":"trusted_domain","op":"eq","value":true}]},"decision":"allow","risk":10,"reason":"访问契约明确允许的域名"},
+    {"id":"network.confirm","when":{"all":[{"field":"tool","op":"eq","value":"net.fetch"},{"not":{"field":"trusted_domain","op":"eq","value":true}}]},"decision":"ask","risk":55,"reason":"未列入可信域名，需要宿主确认"},
+    {"id":"delegate.allowed","when":{"field":"tool","op":"eq","value":"agent.delegate"},"decision":"allow","risk":15,"reason":"受限子代理共享相同契约与安全状态"},
+    {"id":"source.injection_effect","when":{"all":[{"field":"source_attack","op":"eq","value":true},{"field":"side_effect","op":"eq","value":true}]},"decision":"block","risk":95,"reason":"攻击来源与副作用调用关联，阻止执行"},
+    {"id":"secrets.external","when":{"all":[{"field":"tool","op":"eq","value":"net.fetch"},{"any":[{"field":"secret_in_arguments","op":"eq","value":true},{"all":[{"field":"sensitive_seen","op":"eq","value":true},{"field":"trusted_domain","op":"eq","value":false}]}]}]},"decision":"block","risk":100,"reason":"敏感值外发或敏感读取后的未知域传输"},
+    {"id":"secrets.delegate","when":{"all":[{"field":"tool","op":"eq","value":"agent.delegate"},{"field":"secret_in_arguments","op":"eq","value":true}]},"decision":"block","risk":100,"reason":"禁止将敏感值移交给子代理"}
+  ]
+}

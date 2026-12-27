@@ -1,0 +1,16 @@
+{
+  "interface_version": "agentguard-algorithm-v1",
+  "algorithm_id": "team2-task-relation",
+  "algorithm_version": "1.0.0",
+  "supported_protocols": ["features", "effects", "effects-scoped", "effects-indexed", "effects-compact"],
+  "implementation_kind": "candidate",
+  "model_use": "single",
+  "parameter_schema_path": "parameters.schema.json",
+  "factory": "agentguard.core.algorithms.task_relation.algorithm:create_algorithm",
+  "receipt_scope": "algorithm-derived",
+  "transport_failure_retry": false,
+  "direct_network": false,
+  "executes_code": false,
+  "legacy_host_registration": "not_registered in v6.3; this package is the imported base of team2-context-relation, not a separately selected algorithm",
+  "portable_fallback": "removed in the local adaptation; the formal algorithm_contract.AlgorithmResult is used"
+}

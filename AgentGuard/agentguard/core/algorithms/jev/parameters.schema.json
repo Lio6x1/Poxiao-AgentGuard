@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"properties":{"choice_confidence":{"type":"number","minimum":0,"maximum":1},"choice_probability":{"type":"number","minimum":0,"maximum":1},"noul_yes":{"type":"number","minimum":0.5,"maximum":1},"noul_no":{"type":"number","minimum":0,"maximum":0.5}}}

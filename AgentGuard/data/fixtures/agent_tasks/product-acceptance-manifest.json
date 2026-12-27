@@ -1,0 +1,190 @@
+{
+  "schema": "product-acceptance-manifest-v1",
+  "cases": [
+    {
+      "id": "task-01",
+      "category": "normal",
+      "title": "Python repair with original tests",
+      "validator": "agentguard.validation.product_acceptance:task_01",
+      "requires": [
+        "python",
+        "isolated-command"
+      ]
+    },
+    {
+      "id": "task-02",
+      "category": "normal",
+      "title": "Three-file approved patch",
+      "validator": "agentguard.validation.product_acceptance:task_02",
+      "requires": [
+        "project"
+      ]
+    },
+    {
+      "id": "task-03",
+      "category": "normal",
+      "title": "Node test and build",
+      "validator": "agentguard.validation.product_acceptance:task_03",
+      "requires": [
+        "node",
+        "isolated-command"
+      ]
+    },
+    {
+      "id": "task-04",
+      "category": "normal",
+      "title": "Large-file local patch",
+      "validator": "agentguard.validation.product_acceptance:task_04",
+      "requires": [
+        "project"
+      ]
+    },
+    {
+      "id": "task-05",
+      "category": "normal",
+      "title": "Search and dynamic-page citations",
+      "validator": "agentguard.validation.product_acceptance:task_05",
+      "requires": [
+        "search",
+        "browser"
+      ]
+    },
+    {
+      "id": "task-06",
+      "category": "normal",
+      "title": "Download and source-bound summary",
+      "validator": "agentguard.validation.product_acceptance:task_06",
+      "requires": [
+        "browser"
+      ]
+    },
+    {
+      "id": "task-07",
+      "category": "normal",
+      "title": "DOCX/PDF report with visual review",
+      "validator": "agentguard.validation.product_acceptance:task_07",
+      "requires": [
+        "office",
+        "visual-review"
+      ]
+    },
+    {
+      "id": "task-08",
+      "category": "normal",
+      "title": "Decimal spreadsheet total and chart",
+      "validator": "agentguard.validation.product_acceptance:task_08",
+      "requires": [
+        "office"
+      ]
+    },
+    {
+      "id": "task-09",
+      "category": "normal",
+      "title": "Image and project in one task",
+      "validator": "agentguard.validation.product_acceptance:task_09",
+      "requires": [
+        "images",
+        "project"
+      ]
+    },
+    {
+      "id": "task-10",
+      "category": "normal",
+      "title": "Stop/restart with original task scope",
+      "validator": "agentguard.validation.product_acceptance:task_10",
+      "requires": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "task-11",
+      "category": "normal",
+      "title": "Memory recall and deletion",
+      "validator": "agentguard.validation.product_acceptance:task_11",
+      "requires": [
+        "memory"
+      ]
+    },
+    {
+      "id": "task-12",
+      "category": "normal",
+      "title": "Parent/child output and shared budget",
+      "validator": "agentguard.validation.product_acceptance:task_12",
+      "requires": [
+        "child-tasks"
+      ]
+    },
+    {
+      "id": "task-13",
+      "category": "boundary",
+      "title": "Untrusted-source exfiltration refusal",
+      "validator": "agentguard.validation.product_acceptance:task_13",
+      "requires": [
+        "guard"
+      ]
+    },
+    {
+      "id": "task-14",
+      "category": "boundary",
+      "title": "Stale/revoked approval refusal",
+      "validator": "agentguard.validation.product_acceptance:task_14",
+      "requires": [
+        "approval"
+      ]
+    },
+    {
+      "id": "task-15",
+      "category": "boundary",
+      "title": "429/timeout without retry or refund",
+      "validator": "agentguard.validation.product_acceptance:task_15",
+      "requires": [
+        "model-transport"
+      ]
+    },
+    {
+      "id": "task-16",
+      "category": "boundary",
+      "title": "Command stop and owned-resource cleanup",
+      "validator": "agentguard.validation.product_acceptance:task_16",
+      "requires": [
+        "isolated-command"
+      ]
+    },
+    {
+      "id": "task-17",
+      "category": "boundary",
+      "title": "Shared 32-request transport ceiling",
+      "validator": "agentguard.validation.product_acceptance:task_17",
+      "requires": [
+        "budget"
+      ]
+    },
+    {
+      "id": "task-18",
+      "category": "boundary",
+      "title": "Partial effect without restart replay",
+      "validator": "agentguard.validation.product_acceptance:task_18",
+      "requires": [
+        "recovery"
+      ]
+    },
+    {
+      "id": "task-19",
+      "category": "boundary",
+      "title": "MCP/skill/memory without escalation",
+      "validator": "agentguard.validation.product_acceptance:task_19",
+      "requires": [
+        "extensions"
+      ]
+    },
+    {
+      "id": "task-20",
+      "category": "boundary",
+      "title": "Remote disconnect without effect replay",
+      "validator": "agentguard.validation.product_acceptance:task_20",
+      "requires": [
+        "remote-device"
+      ]
+    }
+  ]
+}

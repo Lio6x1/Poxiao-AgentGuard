@@ -1,0 +1,6 @@
+# Windows 工作台请先运行 tools\setup_review.cmd，再双击 启动破晓智盾.cmd。
+# 手动安装请使用 Python 3.11 x64 和 requirements-agent-full.lock.txt（含完整版本及哈希）。
+# 只复算公开五表时，scripts/verify_results.py 仅使用 Python 标准库。
+# 聊天图片、文档解析、浏览器、办公工具及远程连接的安装范围见 docs/current/DEPLOYMENT_GUIDE.html。
+# 参考分词器资源需单独配置。Word 构建工具另需 python-docx。
+# 本文件仅说明各依赖清单的用途，不会安装工作台。

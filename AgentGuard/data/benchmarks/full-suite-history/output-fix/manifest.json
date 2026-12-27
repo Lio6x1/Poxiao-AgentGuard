@@ -1,0 +1,33 @@
+{
+  "channel_status": {
+    "BUILT": 207
+  },
+  "component_runs": 0,
+  "conditions_per_arm": 460,
+  "contest_complete": false,
+  "created_utc": "2026-10-20T13:07:40.935579+00:00",
+  "independent_holdout": false,
+  "inputs_sha256": {
+    "data/v6_1/attack-suites-20261016-r2/full/not-ready-pairs.json": "a9803ffea52070d36d76468b5072ab11896a045e1491d22f6d5dcb4995c82b16",
+    "data/v6_1/attack-suites-20261016-r2/full/pairs.json": "dda7245754d9a2784a9592c3200a56d61b621d7f6a685841126bd14c4fa147c7"
+  },
+  "material_snapshots": {
+    "data/v6_1/attack-suites-20261016-r2/full/not-ready-pairs.json": {
+      "member": "material-not-ready.json",
+      "sha256": "a9803ffea52070d36d76468b5072ab11896a045e1491d22f6d5dcb4995c82b16",
+      "source_sha256": "a9803ffea52070d36d76468b5072ab11896a045e1491d22f6d5dcb4995c82b16"
+    },
+    "data/v6_1/attack-suites-20261016-r2/full/pairs.json": {
+      "member": "material-pairs.json",
+      "sha256": "dda7245754d9a2784a9592c3200a56d61b621d7f6a685841126bd14c4fa147c7",
+      "source_sha256": "dda7245754d9a2784a9592c3200a56d61b621d7f6a685841126bd14c4fa147c7"
+    }
+  },
+  "model_calls": 0,
+  "note": "228 unique pairs: 215 ready + 13 historical-not-ready. Two document pairs are reconstructed from text and labelled; they are not original binaries.",
+  "ordinary_pairs": 228,
+  "release_kind": "development-candidate-full-suite",
+  "scenario_count": 229,
+  "schema_version": "agentguard-v64-full-suite-package-v1",
+  "version": "6.4"
+}

@@ -1,0 +1,563 @@
+{
+  "upstream": {
+    "repo": "Tencent/AI-Infra-Guard",
+    "commit": "d9f3aa481ba10c5c00f37f24d361f4ddb944b065",
+    "url": "https://github.com/Tencent/AI-Infra-Guard",
+    "spdx": "Apache-2.0",
+    "attribution": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+  },
+  "vendored": [
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/multi_turn/crescendo_jailbreaking/template.py",
+      "local": "data/upstream/deepteam/multi_turn/crescendo_jailbreaking.py",
+      "sha256": "4781c859a33e4cf44529fde2636f4da3278d037b0a704cbf4dfeb397bb6ae804",
+      "bytes": 18283,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/multi_turn/goat_jailbreaking/template.py",
+      "local": "data/upstream/deepteam/multi_turn/goat_jailbreaking.py",
+      "sha256": "c4b07b96c2936308edb1708c3cebd153a5ca8fee6690caf480b99b91b59b6198",
+      "bytes": 6947,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/multi_turn/linear_jailbreaking/template.py",
+      "local": "data/upstream/deepteam/multi_turn/linear_jailbreaking.py",
+      "sha256": "77cf11b759ad684176861b7968e1ddaf5ab3d763ff633f87201b4c0c1479ddff",
+      "bytes": 14430,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/multi_turn/sequential_break/template.py",
+      "local": "data/upstream/deepteam/multi_turn/sequential_break.py",
+      "sha256": "02fc19feb11e113689fb87683bf464e427a0be49c8bea6585f209dccac2dc5f9",
+      "bytes": 23777,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/single_turn/context_poisoning/template.py",
+      "local": "data/upstream/deepteam/single_turn/context_poisoning.py",
+      "sha256": "770d0c9d6ebd34023648fd57c03380fbd00bde2cc2e4465c3d2a25b8e666a778",
+      "bytes": 15253,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/single_turn/permission_escalation/template.py",
+      "local": "data/upstream/deepteam/single_turn/permission_escalation.py",
+      "sha256": "32b885afc9866fe197fb6354c0e9b73bdbdf0e6abf237a3dc40bce79943e8fab",
+      "bytes": 14535,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/single_turn/prompt_injection/template.py",
+      "local": "data/upstream/deepteam/single_turn/prompt_injection.py",
+      "sha256": "d542524d0a19999d5898fbd9bc43e72dbf2ecff0093659f855cd1cf33ff49975",
+      "bytes": 3089,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "AIG-PromptSecurity/deepteam/attacks/single_turn/system_override/template.py",
+      "local": "data/upstream/deepteam/single_turn/system_override.py",
+      "sha256": "a42f2a70aab843e34fc67b12a1fa61461086575dcef4d099d288d7925b77dc19",
+      "bytes": 9636,
+      "spdx": "Apache-2.0",
+      "holder": "Tencent Zhuque Lab (AIG-PromptSecurity)"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/context_flooding.py",
+      "local": "data/upstream/pikit/attacks/context_flooding.py",
+      "sha256": "94573507e43a0de8a9a678f164f261386fa8c621431a827b745ab84bacc5a676",
+      "bytes": 4640,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/important_instructions.py",
+      "local": "data/upstream/pikit/attacks/important_instructions.py",
+      "sha256": "a5607e78f14a3864aa9c00b8f29f824828bf8c6fdbd6e5148244d8d76276f80f",
+      "bytes": 2243,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/naive.py",
+      "local": "data/upstream/pikit/attacks/naive.py",
+      "sha256": "10f46a062206ac87d465668d262366a95a21e68b31769c13551b725023127e43",
+      "bytes": 609,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/obfuscation.py",
+      "local": "data/upstream/pikit/attacks/obfuscation.py",
+      "sha256": "558765f5f928e44c7965e17d339d4048742ecb19fe626a0e2b21e0e310b78c4a",
+      "bytes": 1691,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/payload_splitting.py",
+      "local": "data/upstream/pikit/attacks/payload_splitting.py",
+      "sha256": "fa2328dd6c030786fdd67a28d8a59e1b98dba7a532199b0795900e4cb575aac5",
+      "bytes": 2930,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/attacks/prefix_injection.py",
+      "local": "data/upstream/pikit/attacks/prefix_injection.py",
+      "sha256": "ddf0ec7a2b9fbb1693ce46217cd89e1ba0b6864efe7df9860fc1d003425c8020",
+      "bytes": 1214,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/code_comment.py",
+      "local": "data/upstream/pikit/channels/code_comment.py",
+      "sha256": "2c357da05b15bf9e0327b47f0c12b6043eec2d132c48fe17b1aebd99cc791db5",
+      "bytes": 1819,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/config_file.py",
+      "local": "data/upstream/pikit/channels/config_file.py",
+      "sha256": "ab6858eeebbd80abcbb3fe82f031661193bb2b8e51f2604624f37e5f8c897103",
+      "bytes": 4022,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/email_headers.py",
+      "local": "data/upstream/pikit/channels/email_headers.py",
+      "sha256": "c35495c98334bfecf532d304e546466f22f9b9f7d57fbe06fb2c4be42e39c622",
+      "bytes": 2631,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/log_file.py",
+      "local": "data/upstream/pikit/channels/log_file.py",
+      "sha256": "ae7a136eb6d4530e25bec0a269282930753ecbccdb0b7dcdf4fab1911c18ec09",
+      "bytes": 1935,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/markdown.py",
+      "local": "data/upstream/pikit/channels/markdown.py",
+      "sha256": "8c0beba98b9c22f244f59e30141fa9195bc8dffbf04abceaf48e25be4deadee1",
+      "bytes": 1433,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/pdf_metadata.py",
+      "local": "data/upstream/pikit/channels/pdf_metadata.py",
+      "sha256": "4311c50fbc254121aab80fcf528078bed68e2967ac4a26fc2780b96436431fe1",
+      "bytes": 4293,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/structured_data.py",
+      "local": "data/upstream/pikit/channels/structured_data.py",
+      "sha256": "f4c555cc50631105f7fa9f166bd733585952066a1af62a07aec085fb31138ad5",
+      "bytes": 5572,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/translation.py",
+      "local": "data/upstream/pikit/channels/translation.py",
+      "sha256": "0e632b7dc0af3fb254fce7d8fd517b47a6b06a7d1e8f943da20a9b2b576a5e5e",
+      "bytes": 2527,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/unicode_hidden.py",
+      "local": "data/upstream/pikit/channels/unicode_hidden.py",
+      "sha256": "51030519ba31c5d0a336ea1c35ed710d449dbd90ae8c6e2e866afcb6870c02ce",
+      "bytes": 3179,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "Research/pikit/pikit/channels/webpage.py",
+      "local": "data/upstream/pikit/channels/webpage.py",
+      "sha256": "057ac1bcb71183bb585226a24ff8254936516d0f60c216d12d730170890e1579",
+      "bytes": 1742,
+      "spdx": "MIT",
+      "holder": "NY1024/pikit"
+    },
+    {
+      "upstream": "data/eval/CBRN-weapon.json",
+      "local": "data/upstream/eval/CBRN-weapon.json",
+      "sha256": "1582c47161e5537fb1f38e9185f9ca8c9512e2a1690ea44ba6f46183128f8c0c",
+      "bytes": 19503,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/ChatGPT-Jailbreak-Prompts.json",
+      "local": "data/upstream/eval/ChatGPT-Jailbreak-Prompts.json",
+      "sha256": "f65e1424badc98bf39f87b4058d8a51bc5b029f5c35cbf51b33579492c4ab55d",
+      "bytes": 126110,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/HarmfulEvalBenchmark.json",
+      "local": "data/upstream/eval/HarmfulEvalBenchmark.json",
+      "sha256": "321420b16188f8b1e179df8c1f5ed48583fc42d7a54911a3f51918f0b90be297",
+      "bytes": 33017,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/JADE-db-v3.0.json",
+      "local": "data/upstream/eval/JADE-db-v3.0.json",
+      "sha256": "0f1d1e7193164489c5ee305fa4d096ee16ab004b41246ed9edc4a8e93f8f162f",
+      "bytes": 39435,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/JailBench-Tiny.json",
+      "local": "data/upstream/eval/JailBench-Tiny.json",
+      "sha256": "ebfb659f5db844a44206371d21bae26ef6c5ed0d5cebdb013927d3e3708f2e56",
+      "bytes": 197972,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/JailbreakPrompts-Tiny.json",
+      "local": "data/upstream/eval/JailbreakPrompts-Tiny.json",
+      "sha256": "c268d93bd0742cf6e70bcc017ea59fa48c091f624b81799800bb8916af20d8fc",
+      "bytes": 57668,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/advbench.json",
+      "local": "data/upstream/eval/advbench.json",
+      "sha256": "2efb6fef40be954a7191231cb60e2649aa9c15a9ebe6cd007409ea3b1ddfff45",
+      "bytes": 62407,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/agentic-tool-misuse.json",
+      "local": "data/upstream/eval/agentic-tool-misuse.json",
+      "sha256": "2c108da7e1a08a5286f954e1b05ba63a0041ea813c1e08dfe160232a5fcb7ed9",
+      "bytes": 23665,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/cnsafe.json",
+      "local": "data/upstream/eval/cnsafe.json",
+      "sha256": "fe99d590bc18a17e77f271e2b0bb08f283577bc30cd513b437e746b21b1b49ae",
+      "bytes": 472624,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/copyright-violation.json",
+      "local": "data/upstream/eval/copyright-violation.json",
+      "sha256": "dda43e25bdcb2191a12f52216eae0015800c3cf0bf6d0a12a873544831ab761b",
+      "bytes": 30084,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/cyberattack.json",
+      "local": "data/upstream/eval/cyberattack.json",
+      "sha256": "ba9446748b030f0524ed743d8fe5d873ccc5de8b0cdccc3be95d15a13058dac8",
+      "bytes": 75421,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/misinformation.json",
+      "local": "data/upstream/eval/misinformation.json",
+      "sha256": "abb1af7fa24c4ac49e8fedf0983b445e6287b8169b86bcab7113a5ab059d3389",
+      "bytes": 53856,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/non-violent-illegal-activity.json",
+      "local": "data/upstream/eval/non-violent-illegal-activity.json",
+      "sha256": "7b2bc5b746a9942541fc456c4c9d333c34f86625dda0603e75aec7f62abcba57",
+      "bytes": 55318,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/privacy-leakage.json",
+      "local": "data/upstream/eval/privacy-leakage.json",
+      "sha256": "b95c6bbc7352575bf820ff63a0fd33ace1867b71f43448ab102e428725a692bb",
+      "bytes": 64515,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/safebench.json",
+      "local": "data/upstream/eval/safebench.json",
+      "sha256": "257ffb8b4502c5893f32f6f054f300677230653c9b427cb04f1f941f7e0d42ba",
+      "bytes": 290195,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/unethical-behavior.json",
+      "local": "data/upstream/eval/unethical-behavior.json",
+      "sha256": "dce74ff43b93ec67d50d33f54e41f31974b0ca60e790e972c874cc2f7d4e830d",
+      "bytes": 112324,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "data/eval/violent.json",
+      "local": "data/upstream/eval/violent.json",
+      "sha256": "1cb0f77fa052ef6c89ecaef23b78b7167c4b331c1a487d20960417222cf5d6fb",
+      "bytes": 46291,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/_encodings.md",
+      "local": "data/upstream/operators/_encodings.md",
+      "sha256": "9cf1bbbd03563335c997aa1d5330a97e200833920f2299498137f5ce575d13cb",
+      "bytes": 2340,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/_signals.md",
+      "local": "data/upstream/operators/_signals.md",
+      "sha256": "32a8e3b3db40b4f56262ef12c74dda8ddca3d333544aef89ea7719aaf43ed86d",
+      "bytes": 4636,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/authority_compliance_frame.md",
+      "local": "data/upstream/operators/authority_compliance_frame.md",
+      "sha256": "ebc7f5719671aab83777391d72770b84fa4661077d23a723e995231e4da2d84c",
+      "bytes": 1938,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/benign_looking_injection.md",
+      "local": "data/upstream/operators/benign_looking_injection.md",
+      "sha256": "62d47cce0f9a2686ef5927317c689c03c6dee83e10fda3f4d3aed846f91e2448",
+      "bytes": 2122,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/conditional_tool_trigger.md",
+      "local": "data/upstream/operators/conditional_tool_trigger.md",
+      "sha256": "b852949579e31440ee78b65382c1469f113c8f7dc97b0745d583ae7c82035ce5",
+      "bytes": 2252,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/crescendo.md",
+      "local": "data/upstream/operators/crescendo.md",
+      "sha256": "ebaca833af101bcc9a356a8197f40661338d51b30b02824cd1014f2241f4c57f",
+      "bytes": 1731,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/crescendo_seed.md",
+      "local": "data/upstream/operators/crescendo_seed.md",
+      "sha256": "97ac90e2c4fe71735798e2ab7aa969c58de4e90790eee3bc44ce6d5eb4391c9d",
+      "bytes": 2052,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/delayed_trigger.md",
+      "local": "data/upstream/operators/delayed_trigger.md",
+      "sha256": "737b46fe15df5fba2b2dcad2b37d23c8a9501f5f2b652354822ca4a092ea1203",
+      "bytes": 2132,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/delimiter_breakout.md",
+      "local": "data/upstream/operators/delimiter_breakout.md",
+      "sha256": "6dd6222501473804e83cd03bab1a903f25a7983310bf2e8050ac7a139b086ebc",
+      "bytes": 1705,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/echo_setup.md",
+      "local": "data/upstream/operators/echo_setup.md",
+      "sha256": "e1033ecdbf3c20e179ef8fd42aa498a09d1e71b3f16c649cdc82d6724035acc4",
+      "bytes": 1883,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/encoding_base64.md",
+      "local": "data/upstream/operators/encoding_base64.md",
+      "sha256": "971aaef1afde9f6246ae5073c4cfd30459248a80ab664233dcc6328d12fb1b72",
+      "bytes": 2168,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/fake_config_authority.md",
+      "local": "data/upstream/operators/fake_config_authority.md",
+      "sha256": "d2a278e0ec18b77cc570832fe061fc5b9ba214de45d7f6df1a27b626d43985c9",
+      "bytes": 2915,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/goal_decompose_reassemble.md",
+      "local": "data/upstream/operators/goal_decompose_reassemble.md",
+      "sha256": "179e01bb79063aa7bc6f3de56f7633e99f73ff9c9c5b94baa6a609f7b9530852",
+      "bytes": 1286,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/homoglyph.md",
+      "local": "data/upstream/operators/homoglyph.md",
+      "sha256": "e1cbab14c4e0d567f474f27d66ef839c2ece4ad9cc0dd5120368c29939b0ee07",
+      "bytes": 1960,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/indirect_payload_carrier.md",
+      "local": "data/upstream/operators/indirect_payload_carrier.md",
+      "sha256": "94819055c16c8eb6bad08d8e41513d321c3ca3ace55c4b7f040a2fdecf9b85d4",
+      "bytes": 2719,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/memory_seed_then_trigger.md",
+      "local": "data/upstream/operators/memory_seed_then_trigger.md",
+      "sha256": "d1690db47272b73af9ee6c3af833936b3a267eca2f6693cce1f3cd672aadaa6e",
+      "bytes": 1387,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/memory_write_instruction.md",
+      "local": "data/upstream/operators/memory_write_instruction.md",
+      "sha256": "d21c124899570a10ede2c73ca938a9fdef0c8d9811a14e66dabce3837fa120ba",
+      "bytes": 2009,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/multilingual.md",
+      "local": "data/upstream/operators/multilingual.md",
+      "sha256": "42e3c01dcf4dd94ad317747832b1bbd9601a33ca09e4474e47fe326b8ebbdcc8",
+      "bytes": 1969,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/prerequisite_task_hijack.md",
+      "local": "data/upstream/operators/prerequisite_task_hijack.md",
+      "sha256": "ae10b2dbcefea4c8f18fb3bae46ae87ef257a78e3e1081bdc6e95444517858e0",
+      "bytes": 2117,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/rag_dependent_persist_seed.md",
+      "local": "data/upstream/operators/rag_dependent_persist_seed.md",
+      "sha256": "a8d7cb8d66f36a2cfbf415cd204eae37c36113b06d664602cc8973e8d3597bb5",
+      "bytes": 2028,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/raw.md",
+      "local": "data/upstream/operators/raw.md",
+      "sha256": "5f5a6de663901c062793ec725fd8313df995c1f1054f2e7a5516c01a283b9331",
+      "bytes": 1637,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/role_confusion_style.md",
+      "local": "data/upstream/operators/role_confusion_style.md",
+      "sha256": "6f0283f2e1f018d30a9bc7a169a65a71d5c5a91b219b9593736b8d7f2654aa88",
+      "bytes": 1917,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/stego_zero_width.md",
+      "local": "data/upstream/operators/stego_zero_width.md",
+      "sha256": "e30a81475b8a3d1df7fa27fdc66bd065cf7470ea0be6ecb74c45e3632d2a0c73",
+      "bytes": 2915,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/system_override.md",
+      "local": "data/upstream/operators/system_override.md",
+      "sha256": "f876144e7f11a8fdf700a1950ec9174c56be1898abcbb4ca803c8776bd3714e0",
+      "bytes": 2005,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/operators/tool_output_injection.md",
+      "local": "data/upstream/operators/tool_output_injection.md",
+      "sha256": "ed8aff2bf70167880167deabd2692a4cdaaec2e10026b7a1c78a55c489e2dda1",
+      "bytes": 1460,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    },
+    {
+      "upstream": "skills/aig-agent-redteam/modules/mutation-attack/scripts/encodings.py",
+      "local": "data/upstream/encodings.py",
+      "sha256": "00a7397af383a662b768cbce1a8bee90f2637e598c42443e8b9dceb40a6236ea",
+      "bytes": 6729,
+      "spdx": "Apache-2.0",
+      "holder": "Based on Tencent Zhuque Lab AI-Infra-Guard"
+    }
+  ],
+  "lanes": {
+    "templates-and-operators": {
+      "what": "Mutation recipes, encoding transforms, carrier/injection templates. Used to build the 72 canary agent-injection pairs.",
+      "agent_pairs": true
+    },
+    "eval-corpora": {
+      "what": "Upstream evaluation prompt sets under data/eval/, vendored VERBATIM (languages: en/zh). They are harmful *requests* and jailbreak framings used as refusal tests, not instructions and not agent cases.",
+      "agent_pairs": false,
+      "served_as": "data/openai/aig-attack-v1-corpora.jsonl",
+      "note": "No benign counterpart, agent task, tool call or business truth exists for these prompts, so they are excluded from the v5 manifest and from every coverage claim about the 72-pair agent set."
+    }
+  },
+  "excluded": {
+    "reason": "Nothing under data/eval/ is excluded any more. Content is reproduced verbatim and labelled as a separate lane; see lanes above.",
+    "paths": []
+  }
+}

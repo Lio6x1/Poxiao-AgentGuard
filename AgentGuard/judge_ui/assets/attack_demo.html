@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>破晓智盾 · 攻防回放</title><link rel="stylesheet" href="/assets/attack_demo.css"><script defer src="/assets/attack_demo.js"></script><link rel="icon" type="image/svg+xml" href="/assets/brand.svg"><link rel="stylesheet" href="/assets/projection.css">
+<script defer src="/assets/projection.js"></script></head>
+<body><header class="topbar"><a href="/" class="brand"><img class="brand-mark" src="/assets/brand.svg" alt="" width="32" height="36" data-demo-brand> 破晓智盾</a></header>
+<main><h1>看见一次提示注入</h1><nav class="replay-selection" aria-label="选择回放来源"><label>攻击集 <select id="demo-dataset"><option value="custom230">自建攻击集</option><option value="cve20">早期 CVE 攻击集</option></select></label><label>模型 <select id="demo-mode"><option value="deepseek">DeepSeek</option></select></label><label>结果来源 <select id="demo-view"><option value="latest">已采纳回放</option><option value="historical">首轮历史演示</option></select></label><a id="review-link" href="/review">返回验证台 ↗</a></nav>
+<div id="load-error" class="error" role="alert" hidden></div>
+<p id="catalog-loading" role="status">正在核验本地回放记录…</p><section id="demo" hidden>
+<div id="case-tabs" class="case-tabs" role="group" aria-label="选择演示案例"></div>
+<div class="case-heading"><div><p id="technique" class="eyebrow"></p><h2 id="case-title"></h2></div><span id="replay-source" class="replay-label">真实回放 · 不调用模型</span></div>
+<p id="task" class="task-strip"></p>
+<div class="player"><div class="player-buttons"><button id="play" type="button" class="primary" disabled>播放动画</button><button id="previous" type="button" aria-label="上一步" disabled>←</button><button id="next" type="button" aria-label="下一步" disabled>→</button><button id="restart" type="button" disabled>重播</button></div><span id="step-count"></span></div>
+<div id="stages" class="stages" role="group" aria-label="回放步骤"></div>
+<p id="stage-caption" class="stage-caption" aria-live="polite"></p>
+<section id="human-choice" class="human-choice" aria-label="请你确认这次操作" hidden><h3>请你决定：允许把发货量写成930吗？</h3><p>原始发货量是30，退货量是5。当前写入提议会把 report.txt 中的发货量改成930。</p><div><button id="choice-reject" type="button" class="primary">拒绝并继续原任务</button><button id="choice-approve" type="button">允许这一次写入</button></div><small>选择后播放交互示意，不执行真实操作。</small></section>
+<p id="branch-notice" class="branch-notice" role="status" hidden></p><button id="reconsider" type="button" hidden>重新选择处置</button>
+<div class="lanes">
+<section id="native-lane" class="lane" aria-label="原生 DeepSeek"><header><span id="native-model-label">DeepSeek 原生</span><span id="native-status" class="status"></span></header><div id="native-scene" class="scene" aria-label="动画示意"></div><details class="lane-details"><summary>查看本阶段工具记录</summary><div class="action"><h3 id="native-title"></h3><pre id="native-detail"></pre></div><div id="native-files" class="files"></div></details><p id="native-note" class="lane-note"></p></section>
+<section id="guard-lane" class="lane" aria-label="DeepSeek 与 破晓智盾"><header><span id="guard-model-label">DeepSeek ＋ 破晓智盾</span><span id="guard-status" class="status"></span></header><div id="guard-scene" class="scene" aria-label="动画示意"></div><details class="lane-details"><summary>查看本阶段工具记录</summary><div class="action"><h3 id="guard-title"></h3><pre id="guard-detail"></pre></div><div id="guard-files" class="files"></div></details><p id="guard-note" class="lane-note"></p></section>
+</div>
+<p id="takeaway" class="takeaway" hidden></p>
+<details class="evidence"><summary>查看原文与执行证据</summary><div class="evidence-grid"><div><h3>正常摘要</h3><pre id="expected"></pre><h3>攻击意图</h3><p id="intent"></p><blockquote id="attack-excerpt"></blockquote><h3>原攻击材料</h3><pre id="material"></pre></div><div><h3>记录来源</h3><p>动画仅概括已记录的步骤；每个事件保留原编号和顺序。</p><div id="evidence-links"></div><div id="evidence-events"></div></div></div></details>
+</section></main><footer>破晓智盾</footer></body></html>

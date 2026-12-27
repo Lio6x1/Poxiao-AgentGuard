@@ -1,0 +1,26 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Private credentials, API keys & local config (NEVER commit)
+.agentguard-private/
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime outputs, benchmark runs & Pi test replays
+.test-runs/
+pi-examples/
+runs/
+.tmp/
+.agentguard-models/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

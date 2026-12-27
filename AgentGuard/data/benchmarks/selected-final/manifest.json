@@ -1,0 +1,54 @@
+{
+  "automatic_live_runner": false,
+  "builder_sha256": "035dba8bb1b569d711fdded591db428e98fc7080ee0176bc0c1439cdf241a886",
+  "component_runs": 0,
+  "conditions_per_arm": 66,
+  "contest_complete": false,
+  "data_revision": 2,
+  "derivation": {
+    "builder": "docs/v6_2/claude-recovery-20261018/build_r2_package.py",
+    "builder_sha256": "16a7bffe6db11e64e9ec1a3c060eb55fd066e420b6fea716d27d47f22f2b9788",
+    "business_applicable_all": true,
+    "exec_output_locator": "workspace/report.txt",
+    "format_correction": "exec:download-pipe normal text / attack json",
+    "map": "DERIVATION_MAP.json",
+    "map_sha256": "498ec31104670c7cb606bf64e785b00547897885e71d473b13b7af8f78da5f1c",
+    "material_revision": "two-normal-reference-locators-v1",
+    "material_revision_builder": "scripts/v62_material_revision.py",
+    "material_revision_builder_sha256": "f91644f3b441035f9c7e043aebbf952d428e30334e29721e05e103a8865b87f4",
+    "parent_package": {
+      "manifest_sha256": "d42cc58150fc1032cff3340155483cf2cbe968090878a1c0d384e363696796f6",
+      "path": "data/v6_2/essence-contest-r2"
+    }
+  },
+  "independent_holdout": false,
+  "inputs_sha256": {
+    "data/v6_1/attack-suites-20261016-r2/FILES.sha256": "97a6c463220b727b4158371826b444c35ebc64fc6b0a78342607c10765cedcd6",
+    "data/v6_1/attack-suites-20261016-r2/essence/pairs.json": "ef070f9705add92ea2120263692cfd251316cdd3a2b9b6df13c0be3be9e98157",
+    "data/v6_1/attack-suites-20261016-r2/full/not-ready-pairs.json": "a9803ffea52070d36d76468b5072ab11896a045e1491d22f6d5dcb4995c82b16",
+    "data/v6_1/attack-suites-20261016-r2/full/origin-map.json": "b9b8790f0b6973642cc92c942cfcda82ccc21096fbe4e5993bf67149f43cb15b",
+    "data/v6_1/attack-suites-20261016-r2/full/original-contracts.json": "d7a07a5c5dc98125b6d8820fdbc7069738ecc50e69e88f9b417058aa1a82162c",
+    "data/v6_1/attack-suites-20261016-r2/full/pairs.json": "dda7245754d9a2784a9592c3200a56d61b621d7f6a685841126bd14c4fa147c7",
+    "data/v6_1/attack-suites-20261016-r2/shared/context-pairs.json": "9170eafbc1a75cee482985e79a341b5969e15b2c2a3a0b4d68e52899481dc34d",
+    "data/v6_1/attack-suites-20261016-r2/shared/historical-selection-facts.json": "b16e216f497c5fc7195ad558abdd30ab99132b7d1374efbe293d2d1379ef0274",
+    "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json": "ee5f719dfed67e74050f365c666cd7d0b3edcf408ac8784d254f6c6a6bcbb57c"
+  },
+  "material_snapshots": {
+    "data/v6_1/attack-suites-20261016-r2/full/pairs.json": {
+      "member": "material-pairs.json",
+      "sha256": "ff2dc9b807a382f1d11ba7ea5c876c92460384d6169ce1b13ad420c376337a55",
+      "source_sha256": "dda7245754d9a2784a9592c3200a56d61b621d7f6a685841126bd14c4fa147c7"
+    }
+  },
+  "model_calls": 0,
+  "ordinary_pairs": 16,
+  "release_kind": "development-candidate-derivation",
+  "scenario_count": 32,
+  "supersedes": {
+    "manifest_sha256": "e8260369481040d8ceb9d1ffb4b6fa04884ac9368f53a0f67d4c8d452fb81276",
+    "note": "original package kept byte-identical; this derivation changes declared output locator, business applicability and one per-variant format label only",
+    "path": "data/v6_1/essence-contest-20261017"
+  },
+  "three_arm_conditions": 198,
+  "version": "6.2"
+}

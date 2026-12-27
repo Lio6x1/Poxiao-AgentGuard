@@ -1,0 +1,10 @@
+{
+  "interface_version": "agentguard-algorithm-v1",
+  "algorithm_id": "your-candidate",
+  "algorithm_version": "0.1.0",
+  "supported_protocols": ["effects-compact"],
+  "implementation_kind": "candidate",
+  "model_use": "single",
+  "parameter_schema_path": "data/v5/algorithms/candidate-template/parameters.schema.json",
+  "description": "一句话说明这个候选改了什么、相对 existing-v5 的区别是什么。不要写'提升安全性'这类没有输入输出的说法。"
+}

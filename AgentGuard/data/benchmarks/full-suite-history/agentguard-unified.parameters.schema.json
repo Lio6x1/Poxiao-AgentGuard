@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "agentguard-unified-v1 parameters",
+  "description": "The v6.4 single production algorithm. The schema is closed so a parameter typo is refused rather than silently ignored.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "context_scope": {
+      "type": "boolean",
+      "description": "Apply the single v6.4 context-adoption rule to the shared effect prompts. It adds no permission."
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 512,
+      "description": "A human note. It carries no algorithmic meaning and is not read by the reviewer."
+    }
+  }
+}

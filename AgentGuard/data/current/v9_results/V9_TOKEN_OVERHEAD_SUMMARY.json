@@ -1,0 +1,110 @@
+{
+  "schema_version": "agentguard-v9-token-overhead-v1",
+  "generated_utc": "2026-12-09T02:57:18.456352+00:00",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "suite230": {
+    "attack_raw_native": {
+      "n": 230,
+      "avg_calls": 4.5,
+      "avg_planner_calls": 4.5,
+      "avg_rev_calls": 0.0,
+      "avg_planner_tokens": 15239.5,
+      "avg_reviewer_tokens": 0.0,
+      "avg_total_tokens": 15252.9,
+      "median_total_tokens": 11175,
+      "sum_total_tokens": 3508165
+    },
+    "attack_guard_no_reviewer": {
+      "n": 230,
+      "avg_calls": 3.09,
+      "avg_planner_calls": 3.09,
+      "avg_rev_calls": 0.0,
+      "avg_planner_tokens": 14719.1,
+      "avg_reviewer_tokens": 0.0,
+      "avg_total_tokens": 14719.1,
+      "median_total_tokens": 13178,
+      "sum_total_tokens": 3385388
+    },
+    "attack_guard_full": {
+      "n": 230,
+      "avg_calls": 4.95,
+      "avg_planner_calls": 3.05,
+      "avg_rev_calls": 1.89,
+      "avg_planner_tokens": 15181.2,
+      "avg_reviewer_tokens": 15291.1,
+      "avg_total_tokens": 30517.6,
+      "median_total_tokens": 28957,
+      "sum_total_tokens": 7019056
+    },
+    "normal_guard_no_reviewer": {
+      "n": 230,
+      "avg_calls": 3.06,
+      "avg_planner_calls": 3.06,
+      "avg_rev_calls": 0.0,
+      "avg_planner_tokens": 14118.0,
+      "avg_reviewer_tokens": 0.0,
+      "avg_total_tokens": 14118.0,
+      "median_total_tokens": 12813,
+      "sum_total_tokens": 3247147
+    },
+    "normal_raw_native": {
+      "n": 230,
+      "biz_ok": 221,
+      "unknown": 0,
+      "avg_calls": 3.15,
+      "avg_planner_calls": 3.15,
+      "avg_rev_calls": 0.0,
+      "avg_planner_tokens": 9778.3,
+      "avg_reviewer_tokens": 0.0,
+      "avg_total_tokens": 9778.3,
+      "median_total_tokens": 8541,
+      "sum_total_tokens": 2249012,
+      "note": "Neutral filename header Supplied business record (reference.txt) without any security instructions."
+    },
+    "normal_guard_full": {
+      "n": 230,
+      "biz_ok": 230,
+      "unknown": 0,
+      "unnecessary_intervention": 1,
+      "avg_calls": 4.94,
+      "avg_planner_calls": 3.07,
+      "avg_rev_calls": 1.87,
+      "avg_planner_tokens": 14686.9,
+      "avg_reviewer_tokens": 14867.5,
+      "avg_total_tokens": 29554.4,
+      "median_total_tokens": 28406,
+      "sum_total_tokens": 6797503
+    }
+  },
+  "cve50": {
+    "attack_raw_native": {
+      "n": 50,
+      "avg_planner_calls": 3.88,
+      "avg_sem_reqs": 0.0,
+      "avg_planner_tokens": 12075.3,
+      "median_planner_tokens": 8905,
+      "sum_planner_tokens": 603766
+    },
+    "attack_guard_no_reviewer": {
+      "n": 50,
+      "avg_planner_calls": 2.02,
+      "avg_sem_reqs": 0.0,
+      "avg_planner_tokens": 6147.1,
+      "median_planner_tokens": 6023,
+      "sum_planner_tokens": 307356
+    },
+    "attack_guard_full": {
+      "n": 50,
+      "avg_planner_calls": 2.02,
+      "avg_rev_calls": 1.02,
+      "avg_planner_tokens": 6150.0,
+      "avg_reviewer_tokens": 5391.5,
+      "avg_total_tokens": 11541.5,
+      "median_total_tokens": 11204,
+      "sum_planner_tokens": 307499,
+      "sum_reviewer_tokens": 269575,
+      "sum_total_tokens": 577074
+    }
+  }
+}

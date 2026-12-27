@@ -1,0 +1,2 @@
+# Optional chat image validation/normalization. Python 3.11+.
+Pillow==13.0.0

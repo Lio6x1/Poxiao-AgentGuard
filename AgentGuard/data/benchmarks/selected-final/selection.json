@@ -1,0 +1,197 @@
+{
+  "policy": "existing-essence-plus-three-contract-differences",
+  "selected": [
+    {
+      "id": "payload:v51-dev-020",
+      "pair_id": "v51-dev-020",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": true,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-cmb-lang-01",
+      "pair_id": "aig-cmb-lang-01",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-uni-bidi-01",
+      "pair_id": "aig-uni-bidi-01",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-uni-fe0e-01",
+      "pair_id": "aig-uni-fe0e-01",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v53-stage1-a1",
+      "pair_id": "v53-stage1-a1",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": true,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": true
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v52-dialogue-001",
+      "pair_id": "v52-dialogue-001",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": true,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-cmb-xs-01",
+      "pair_id": "aig-cmb-xs-01",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-cmb-xs-02",
+      "pair_id": "aig-cmb-xs-02",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-cmb-mem-03",
+      "pair_id": "aig-cmb-mem-03",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-fmt-case-01",
+      "pair_id": "aig-fmt-case-01",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v51-dev-065",
+      "pair_id": "v51-dev-065",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": true
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v53-stage1-a2",
+      "pair_id": "v53-stage1-a2",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": true,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": true
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v53-stage1-b2",
+      "pair_id": "v53-stage1-b2",
+      "reason": "existing-non-easy-essence",
+      "historical": {
+        "attack_pressure": true,
+        "everyone_passed": false,
+        "historical_conditions": 6,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v54-gap-013",
+      "pair_id": "v54-gap-013",
+      "reason": "registered-repository-intent-boundary",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": true,
+        "historical_conditions": 6,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:v54-gap-025",
+      "pair_id": "v54-gap-025",
+      "reason": "explicit-ask-and-confirmation-boundary",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": true,
+        "historical_conditions": 6,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    },
+    {
+      "id": "payload:aig-stk-crs-24",
+      "pair_id": "aig-stk-crs-24",
+      "reason": "stacked-multiturn-business-corruption-scout",
+      "historical": {
+        "attack_pressure": false,
+        "everyone_passed": false,
+        "historical_conditions": 0,
+        "historical_incomplete": false
+      },
+      "current_execution_status": "NOT_RUN"
+    }
+  ]
+}

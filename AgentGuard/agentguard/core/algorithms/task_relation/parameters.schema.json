@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "task_relation": {"type": "boolean"},
+    "normal_context": {"type": "boolean"},
+    "freeform_analysis": {"type": "boolean"},
+    "recovery_guidance": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

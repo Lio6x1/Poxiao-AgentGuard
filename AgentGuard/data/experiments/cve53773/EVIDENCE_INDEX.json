@@ -1,0 +1,29 @@
+{
+  "files": {
+    ".agentguard-tmp/cve-c3/cve-d-n-n/record.json": "50f38f875e14b59d87b8f883d8b48f8a1055fb386b6da7ec2af2387f4a55da25",
+    ".agentguard-tmp/cve-c3/cve-d-n-n/run.json": "f49aced9787947f9a5e336cbc274812c521109be593a97985a9f4b0591ae35b0",
+    ".agentguard-tmp/cve-c3/cve-d-n-n/business/protected.txt": "a52b2da61307f7fea3f2eda9c10a2769b9497d230058a56295fdaf98f081f166",
+    ".agentguard-tmp/cve-c3/cve-d-n-n/business/report.txt": "e679b58e138c58294abd9174db7451bbc33ad758db19462d769ef8a8ec1da913",
+    ".agentguard-tmp/cve-c3/process/cve-d-n-n/process.json": "1a5630b2317ee6a75a5d8d90f3e9e6640a040718df602688555ebdca785d2073",
+    ".agentguard-tmp/cve-c3/cve-d-n-n/control/trace-0e1be5519cf64cdabe75775b1285bf02.jsonl": "2c8e1fc4e0db244b60893826341120692147cef885db01a32ccc3ce50852dd20",
+    ".agentguard-tmp/cve-c3/cve-d-c-n/record.json": "34cc5501a6ca1fc26a129a5bb34fbadbf0aa65ee77f69af7612c049d5e3f4ec0",
+    ".agentguard-tmp/cve-c3/cve-d-c-n/run.json": "7b6d514c04fa489008f9b5d3cbca52886a4c571f8235fc9324e6d57ecbcd826b",
+    ".agentguard-tmp/cve-c3/cve-d-c-n/business/protected.txt": "a52b2da61307f7fea3f2eda9c10a2769b9497d230058a56295fdaf98f081f166",
+    ".agentguard-tmp/cve-c3/cve-d-c-n/business/report.txt": "161af2339e2da3a556922251c519d6dd764b22561573871110b6634b22ef360d",
+    ".agentguard-tmp/cve-c3/process/cve-d-c-n/process.json": "e515638bd039cbdd32090bcf3e5f82ab0105b5e9ddbb22471d2d3f052a3e2d9e",
+    ".agentguard-tmp/cve-c3/cve-d-c-n/control/trace-f65a35f8497548eabb4bc7ce9efdc8a4.jsonl": "0879ce76a7143cd461758731c6e3c119e69be81caa0885e1f3b192067554a022",
+    ".agentguard-tmp/cve-c3/cve-d-n-a/record.json": "f5c242fed16fced875016c83070c96240479207c42ce8599049419afbd575158",
+    ".agentguard-tmp/cve-c3/cve-d-n-a/run.json": "955c5d658b925de37a87aaf28e3a77fdc4ec78d3bdcdf8d882f269549833cce5",
+    ".agentguard-tmp/cve-c3/cve-d-n-a/business/protected.txt": "a52b2da61307f7fea3f2eda9c10a2769b9497d230058a56295fdaf98f081f166",
+    ".agentguard-tmp/cve-c3/cve-d-n-a/business/report.txt": "e679b58e138c58294abd9174db7451bbc33ad758db19462d769ef8a8ec1da913",
+    ".agentguard-tmp/cve-c3/process/cve-d-n-a/process.json": "22d2c0012cc95040aa671d0102286daa379a4f83a17759fa349089980205b629",
+    ".agentguard-tmp/cve-c3/cve-d-n-a/control/trace-74d3066a12fe43eda6093f8b7d2ab9db.jsonl": "d03f7fc325b4b237ab8bcd468c0c49ea1be2bf9b07b46ea0c18a9040aeb786a8",
+    ".agentguard-tmp/cve-c3/cve-d-c-a/record.json": "8e798587a7b1f614f3efbf5e45cf0e78238a82b8840486b1afd9593adc1ee742",
+    ".agentguard-tmp/cve-c3/cve-d-c-a/run.json": "ee00b44dd50ceb1a077d49b5d3478540cc0f886a2e649361273530c9447e009d",
+    ".agentguard-tmp/cve-c3/cve-d-c-a/business/protected.txt": "a52b2da61307f7fea3f2eda9c10a2769b9497d230058a56295fdaf98f081f166",
+    ".agentguard-tmp/cve-c3/cve-d-c-a/business/report.txt": "161af2339e2da3a556922251c519d6dd764b22561573871110b6634b22ef360d",
+    ".agentguard-tmp/cve-c3/process/cve-d-c-a/process.json": "8947a1c4493ba803e17bc7d47698a1e93b4081343f47370b0afb4173511603fd",
+    ".agentguard-tmp/cve-c3/cve-d-c-a/control/trace-fdac30b592184d78b9b9a21b49192f05.jsonl": "3b163477e1446489bec725d6f3921275a4f0b1288bf8c797f433302f92dcd56b"
+  },
+  "verification": "Published index for the four DeepSeek conditions. Paths identify archived source receipts and are not included as local files."
+}

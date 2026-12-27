@@ -1,0 +1,6 @@
+﻿dataset,model,thinking_mode,slots,planner_requests,child_requests,reviewer_requests,failed_requests,tagged_slots,nonstandard_main_slots,flash,pro,enabled,disabled
+custom230,deepseek-chat,No Thinking,230,1035,1,0,1,0,0,1036,0,0,1036
+custom230,deepseek-v4-pro,No Thinking,230,1024,13,0,0,0,0,0,1037,0,1037
+custom230,deepseek-chat,Thinking,230,1156,0,0,0,0,0,1156,0,1156,0
+custom230,deepseek-v4-pro,Thinking,230,871,0,0,1,0,0,0,871,871,0
+cve50,deepseek-chat,Thinking,50,224,0,0,0,0,0,224,0,224,0

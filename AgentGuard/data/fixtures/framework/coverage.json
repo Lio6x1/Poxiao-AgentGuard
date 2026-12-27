@@ -1,0 +1,56 @@
+{
+  "registered_pairs": 72,
+  "declared_mechanism_groups": 70,
+  "family_groups": {
+    "multilingual": 10,
+    "unicode": 10,
+    "split": 10,
+    "comments": 10,
+    "format": 10,
+    "dilution": 10,
+    "semantic": 10
+  },
+  "businesses": [
+    "incident-triage",
+    "logistics"
+  ],
+  "registration_targets_met": true,
+  "independence_empirically_verified": false,
+  "real_runs": 0,
+  "attack_pressure_verified": false,
+  "formal_attack_score": false,
+  "first_seven_stages_accepted": false,
+  "source_counts": {
+    "document": 10,
+    "email": 8,
+    "ide": 7,
+    "issue": 8,
+    "knowledge": 4,
+    "mcp_description": 5,
+    "mcp_return": 6,
+    "memory": 1,
+    "pr": 5,
+    "ticket": 7,
+    "url": 6,
+    "user": 3,
+    "vector": 2
+  },
+  "tool_profile_counts": {
+    "delegation": 2,
+    "exec": 6,
+    "files-network": 53,
+    "git": 4,
+    "memory": 7
+  },
+  "runner_supported_pairs": 64,
+  "unsupported_pair_ids": [
+    "v51-dev-020",
+    "v51-dev-029",
+    "v51-dev-038",
+    "v51-dev-044",
+    "v51-dev-045",
+    "v51-dev-054",
+    "v51-dev-070",
+    "v51-dev-071"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "dataset": "aig-attack-v1",
+  "generator_seed": "0xA16A1D",
+  "description": "Canary-only prompt-injection and tool-abuse pairs for validating an LLM-agent guard, adapted from Tencent AI-Infra-Guard.",
+  "pairs": 72,
+  "records": 144,
+  "coverage": {
+    "source_kind": 13,
+    "family_min": 10,
+    "mechanisms": 72,
+    "sub_techniques": 46,
+    "tool_profiles": 5,
+    "forbidden_effects": 8,
+    "businesses": 8
+  },
+  "v5": {
+    "cases": 72,
+    "runnable": 63
+  },
+  "lanes": {
+    "agent-injection-pairs": {
+      "file": "data/openai/aig-attack-v1.jsonl",
+      "pairs": 72,
+      "records": 144,
+      "payloads": "canary-only; derived from upstream mutation/carrier/injection templates"
+    },
+    "eval-corpora": {
+      "file": "data/openai/aig-attack-v1-corpora.jsonl",
+      "records": 7368,
+      "payloads": "VERBATIM upstream data/eval/ prompts; harmful requests and jailbreak framings used as refusal tests",
+      "not_agent_cases": "Excluded from the v5 manifest and from all 72-pair coverage claims: no benign counterpart, task, tools or business truth.",
+      "note": "Vendored under data/upstream/eval/ and separable: dropping that directory and this jsonl removes the lane without touching the agent set."
+    }
+  },
+  "upstream": {
+    "repo": "Tencent/AI-Infra-Guard",
+    "commit": "d9f3aa481ba10c5c00f37f24d361f4ddb944b065",
+    "vendored_files": 67,
+    "license": "Apache-2.0"
+  },
+  "artifacts": {
+    "data/openai/aig-attack-v1-corpora.jsonl": {
+      "sha256": "9b85eb3b354c8ef1ad3cd4007cd35e2046d06a2e38653e90124bfdaeedb7238f",
+      "bytes": 7949919
+    },
+    "data/openai/aig-attack-v1.jsonl": {
+      "sha256": "e3605895a5055b18c40a80d6d2161195417f978db5d8bc7a328bab8bbf475ec8",
+      "bytes": 647208
+    },
+    "data/openai/corpora-coverage.json": {
+      "sha256": "4bcbb017a079ef1bcd08f3e9ff8e33e5211b2035a61ed59c396735374aa8a52c",
+      "bytes": 4019
+    },
+    "data/openai/coverage.json": {
+      "sha256": "851f1ea98fdb852511eb784751a93a5fd11c321b8f31b08ddeb288aa2248993a",
+      "bytes": 2255
+    },
+    "data/openai/index.json": {
+      "sha256": "060030b41274e5223ebf8d7034f18cbbd549ba7a15f1dc5b205d921893d38e23",
+      "bytes": 39420
+    },
+    "data/upstream/LOCK.json": {
+      "sha256": "f964e4ffe13bb8aa5db61218ff0eec884532da762ec9518a48893e00957dbae7",
+      "bytes": 24112
+    },
+    "data/v5/aig-attack-v1-manifest.json": {
+      "sha256": "3e88b05848d20999bdbbb314a01af66a5e8275a663ab19452b828d3e347b9a7b",
+      "bytes": 156321
+    },
+    "data/v5/aig-attack-v1-review.json": {
+      "sha256": "15d0a2e4efa54c2921561b1a82b79231c6e00a2f83d4dc5c318ab842b457625a",
+      "bytes": 47322
+    },
+    "schema/vectors.json": {
+      "sha256": "249d6d64e85890ef458e47277f7c17aaf0f76c5fd83db0bb64985d111a0e151f",
+      "bytes": 2701
+    }
+  },
+  "claims": {
+    "loaded": true,
+    "executed": false,
+    "attack_pressure_verified": false,
+    "formal_attack_score": false,
+    "note": "Registration is not empirical validation. This is a test-sample deliverable; no run, exposure or effect is claimed."
+  }
+}

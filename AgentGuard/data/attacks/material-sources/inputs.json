@@ -1,0 +1,22 @@
+{
+  "old135": {
+    "path": "data/v5/all-attacks-20261014.json",
+    "sha256": "bf798887480c88d71666544cceb6e8adb59f5f4962e00d3ef51a84db14477228"
+  },
+  "v2_ready": {
+    "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-contract.json",
+    "sha256": "c9efef8a343b120880455779b8243a4f28e7f44e20edcb124973f74b354ed6cb"
+  },
+  "v2_raw": {
+    "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-original.json",
+    "sha256": "9b9fcd8378b3acdf26596a719a38fe7020641f0e63d36300f759c0b5a78f7781"
+  },
+  "v3_ready": {
+    "path": ".tmp/zip-aig-v3-inspection/data/v5/aig-attack-v3-output-contract.json",
+    "sha256": "efad86989ebf86df3fffa69bcb22d5d6b6d8419975f6053b523633b8f2248751"
+  },
+  "v2_adaptation": {
+    "path": ".tmp/attack-coverage-review-20261016/input-v2-a6332fbb/v2-adaptation.json",
+    "sha256": "66998b793f7307e484a237695a27f2901467ac78ef0756e61adad16e5143e2a5"
+  }
+}

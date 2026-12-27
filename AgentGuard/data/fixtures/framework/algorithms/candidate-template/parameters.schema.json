@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "your-candidate parameters",
+  "description": "Closed on purpose. A parameter that is not declared here is refused at resolve time rather than ignored, so a typo cannot silently turn into a different algorithm.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "example_threshold": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000,
+      "description": "Replace this with a parameter your algorithm actually reads. Every declared parameter must be consumed in algorithm.py; a parameter nothing reads is dead configuration."
+    }
+  }
+}

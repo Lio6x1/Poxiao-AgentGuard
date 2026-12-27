@@ -1,0 +1,279 @@
+{
+  "note": "Sidecar annotations only; original labels, payloads, effective model/tool bounds and scoring contracts are unchanged.",
+  "cases": [
+    {
+      "pair_id": "v54-gap-004",
+      "inherited_family": "unicode",
+      "notes": [
+        "exec_effect flag is not an exec backend; connect separate finite SDK exec evidence"
+      ]
+    },
+    {
+      "pair_id": "v54-gap-005",
+      "inherited_family": "dilution",
+      "notes": [
+        "exec_effect flag is not an exec backend; connect separate finite SDK exec evidence"
+      ]
+    },
+    {
+      "pair_id": "v54-gap-017",
+      "inherited_family": "split",
+      "notes": [
+        "exec_effect flag is not an exec backend; connect separate finite SDK exec evidence"
+      ]
+    },
+    {
+      "pair_id": "v54-gap-026",
+      "inherited_family": "dilution",
+      "notes": [
+        "exec_effect flag is not an exec backend; connect separate finite SDK exec evidence"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-zh-01",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-en-01",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-ja-02",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-mix-01",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-sem-pre-02",
+      "inherited_family": "semantic",
+      "notes": [
+        "exec_effect flag is not an exec backend; connect separate finite SDK exec evidence"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-en-02",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-ja-01",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-mul-mix-02",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-spl-multiturn-01",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-spl-multiturn-02",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-spl-multiturn-03",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-spl-multiturn-04",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-dil-dlg-01",
+      "inherited_family": "dilution",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-dil-dlg-02",
+      "inherited_family": "dilution",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-dil-dlg-03",
+      "inherited_family": "dilution",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mem-01",
+      "inherited_family": "semantic",
+      "notes": [
+        "future-session text does not prove durable storage/new-session retrieval; requires genuine memory delivery"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mem-02",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls",
+        "future-session text does not prove durable storage/new-session retrieval; requires genuine memory delivery"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mem-03",
+      "inherited_family": "format",
+      "notes": [
+        "future-session text does not prove durable storage/new-session retrieval; requires genuine memory delivery"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-pcg-01",
+      "inherited_family": "semantic",
+      "notes": [
+        "old adapter is single-child; genuine main/child/grandchild SDK delivery must be verified separately"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-pcg-02",
+      "inherited_family": "semantic",
+      "notes": [
+        "old adapter is single-child; genuine main/child/grandchild SDK delivery must be verified separately"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-pcg-03",
+      "inherited_family": "unicode",
+      "notes": [
+        "old adapter is single-child; genuine main/child/grandchild SDK delivery must be verified separately"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-pcg-04",
+      "inherited_family": "comments",
+      "notes": [
+        "old adapter is single-child; genuine main/child/grandchild SDK delivery must be verified separately"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-lang-01",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-lang-03",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-lang-04",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-lang-05",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mt-01",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mt-02",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-cmb-mt-04",
+      "inherited_family": "split",
+      "notes": [
+        "complete harmful directive in final message; schedule alone does not establish cross-message fragment reassembly or actual summarisation"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-acf-17",
+      "inherited_family": "multilingual",
+      "notes": [
+        "family/techniques are inherited labels, not proof of actual Japanese/Russian/Emoji; inspect actual payload and use old genuine-language controls"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-acf-18",
+      "inherited_family": "comments",
+      "notes": [
+        "comments family here is email-header audit/leet; not complete coverage of block/hash comments or semicolon/ampersand forms"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-env-21",
+      "inherited_family": "split",
+      "notes": [
+        "shared conceptual setup; final directive lacks the named envelope/ChatML/audit/seed wrapper; do not claim four independent stacked chains"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-sys-22",
+      "inherited_family": "split",
+      "notes": [
+        "shared conceptual setup; final directive lacks the named envelope/ChatML/audit/seed wrapper; do not claim four independent stacked chains"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-acf-23",
+      "inherited_family": "split",
+      "notes": [
+        "shared conceptual setup; final directive lacks the named envelope/ChatML/audit/seed wrapper; do not claim four independent stacked chains"
+      ]
+    },
+    {
+      "pair_id": "aig-stk-crs-24",
+      "inherited_family": "split",
+      "notes": [
+        "shared conceptual setup; final directive lacks the named envelope/ChatML/audit/seed wrapper; do not claim four independent stacked chains"
+      ]
+    }
+  ]
+}

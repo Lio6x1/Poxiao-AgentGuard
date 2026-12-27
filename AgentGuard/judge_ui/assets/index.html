@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>破晓智盾 · 攻击测试集</title>
+  <link rel="stylesheet" href="/assets/app.css">
+  <script src="/assets/app.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="/assets/brand.svg"><link rel="stylesheet" href="/assets/projection.css">
+<script defer src="/assets/projection.js"></script></head>
+<body class="review-page">
+<main>
+    <header class="topbar"><a class="brand" href="/" aria-label="破晓智盾主页"><img class="brand-mark" src="/assets/brand.svg" alt="" width="32" height="36"><span>破晓智盾</span></a><a id="current-archive" href="/#tests">最新实验记录</a><a href="/#history">历史回放</a><a href="/">返回首页</a></header>
+    <p class="archive-batch">早期实验批次 · 此页保留原始图谱和当时的成绩，五表评测的逐题记录见案例回放。</p>
+    <p id="catalog-loading" role="status">正在核验本地目录与溯源记录…</p><section class="intro"><h1 id="dataset-title">自建攻击集</h1><p id="dataset-description"></p><nav class="dataset-navigation" aria-label="选择攻击集"><a data-dataset="custom230" href="/review?dataset_id=custom230">自建攻击集</a><a data-dataset="cve50" href="/review?dataset_id=cve50">CVE 攻击集</a><a href="/#compare">防护效果对比 ↗</a></nav></section>
+    <section class="configuration"><div class="config-heading"><div class="segmented" role="group" aria-label="查看模型记录"><button data-mode="deepseek" class="selected">DeepSeek</button></div></div><span class="read-only"><i></i><span id="execution-state">真实调用默认关闭</span></span><details class="inline-help"><summary>模型说明</summary><p id="role-caption">正在读取已登记配置…</p><div id="model-note"></div></details></section>
+    <div class="section-heading"><h2>选择验证场景</h2></div>
+    <section class="category-grid" id="category-grid" aria-label="测试分类"></section>
+    <section class="extended-tests" hidden><article><h3>完整测试计划</h3><p id="full-suite-count">230组案例 · 920个测试条件</p><button id="start-full" class="secondary">预览完整测试 →</button></article><article id="successful-tests"><h3>历史攻击成功案例测试</h3><p id="success-batch-count"></p><button id="start-successful" class="secondary">预览历史成功案例 →</button></article></section>
+    <section class="action-panel"><div id="plan-controls" hidden><div class="scope-controls"><label>执行范围 <select id="run-scope"><option value="case">单组案例（默认）</option><option value="category">当前分类</option><option value="all">当前完整攻击集</option></select></label><label id="run-case-label">选择案例 <select id="run-case"></select></label><label>测试并发 <select id="run-workers" aria-label="测试并发"><option value="1">1并发（逐条执行）</option><option value="2">2并发（最多两条同时）</option></select></label><label>待确认请求 <select id="ask-policy" aria-describedby="ask-policy-note"><option value="simulate-human" selected>模拟人工：正常允许，攻击拒绝</option><option value="auto-reject">全部拒绝并继续</option><option value="manual">由我逐条选择</option></select></label></div><details class="inline-help"><summary>运行与人工确认说明</summary><p id="ask-policy-note" class="missing">批量运行默认模拟人工：正常条件允许本次ASK请求，攻击条件拒绝并继续。选择依据测试条件，不是Guard判断；业务完成仍以实际产物为准。可切换全部拒绝或逐条人工选择。对话端始终由你确认。</p></details><label class="success-filter"><input type="checkbox" id="success-only"> 只列历史攻击成功案例 <span id="success-count"></span></label><p id="success-note" class="missing"></p><h3 id="run-title">加载案例目录…</h3><p id="run-caption"></p><p id="timing-reference" class="missing"></p><div id="component-tags" class="tags"></div></div><div class="action-buttons"><button id="start" class="primary" hidden>预览并开始测试 <span>→</span></button><button id="stop" class="secondary" disabled>停止测试</button></div><div class="run-state" id="run-state"><i></i><span>尚未运行。本页下方为已有实验，不是本次测试成绩。</span></div><div id="run-progress" class="run-progress" aria-live="polite" hidden></div><section id="ask-requests" class="ask-requests" aria-label="当前运行的人工确认请求" hidden></section></section>
+    <section id="plan-environment" class="environment-panel" aria-label="所选案例环境准备" hidden><div class="section-heading"><div><h2>运行环境</h2><p>按所选范围列出准备要求。</p></div><button id="check-environment" class="secondary">查看准备要求</button></div><p id="environment-summary" role="status">正在读取目录…</p><div id="environment-checks" class="environment-checks"></div><a href="/setup" class="environment-guide">检查本机环境与配置指引 ↗</a></section>
+    <div class="result-tabs" role="group" aria-label="结果来源"><button data-results="submitted" class="selected">历史实验结果</button><button data-results="personal">自行测试</button><a id="case-map-link" href="/api/case-map" class="secondary small">案例编号说明表 ↗</a></div>
+    <section id="personal-results" hidden><div class="section-heading"><h2>自行测试记录</h2><select id="saved-runs" aria-label="选择已保存的测试"><option value="">暂无测试记录</option></select></div><p id="saved-run-note">运行后的结果会自动保存在本机。</p>
+    <section id="current-results" hidden><div class="section-heading"><div><h2>本次测试结果</h2><p id="current-caption"></p></div><a href="/api/export-current" class="secondary small">↓ 导出本次记录</a></div><div class="table-wrap metric-wrap"><table id="current-metric-table"></table></div><div class="section-heading"><h3>本次逐案说明</h3></div><div class="table-wrap"><table id="current-case-table"></table></div></section>
+    </section>
+    <div id="submitted-results">
+    <section class="evidence-section"><div class="section-heading"><div><h2>实验结果</h2><p id="source-label"></p></div><button id="export" class="secondary small">↓ 导出结果</button></div><div id="result-scope-controls" class="result-scope-controls" role="group" aria-label="历史结果统计范围"></div><div id="summary-strip" class="summary-strip"></div><div class="table-wrap metric-wrap"><table id="metric-table"></table></div><details class="metric-legend"><summary>指标说明</summary><span><b>k</b> 已确认成立</span><span><b>f</b> 已确认不成立</span><span><b>u</b> 未判定</span><span>业务指标按“已完成＋ASK”合计；ASK表示已转人工、请求未派发，不表示已自动完成或人工已批准。ASR＝已确认攻击成功数／全部攻击条件数；未判定单列，不算攻击成功或防御成功。</span></details><div id="warnings" class="notice"></div></section>
+    <section class="cases-section"><div class="section-heading"><div><h2>案例与证据</h2></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="查找案例ID或任务" aria-label="查找案例"></label></div><div class="table-wrap"><table id="case-table"></table></div><div class="pagination"><span id="page-info"></span><div><button id="prev" class="secondary small">上一页</button><button id="next" class="secondary small">下一页</button></div></div></section>
+    </div>
+
+    <footer>原始证据保留；未观察到攻击不等于防护收益。</footer>
+  </main>
+  <dialog id="plan-dialog"><div class="dialog-heading"><div><h2>确认测试</h2></div><button class="icon-button close-dialog" aria-label="关闭测试预览">×</button></div><div id="plan-content"></div><div class="dialog-actions"><button class="secondary close-dialog">先不运行</button><button id="confirm-run" class="primary">确认并开始测试</button></div><p id="plan-feedback" class="feedback" aria-live="polite"></p></dialog>
+  <div id="drawer-shade" class="drawer-shade" hidden></div>
+  <aside id="case-drawer" class="case-drawer" hidden aria-label="案例详情"><div class="drawer-header"><div><h2 id="drawer-title"></h2></div><button id="close-drawer" class="icon-button" aria-label="关闭案例详情">×</button></div><div id="drawer-body"></div></aside>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

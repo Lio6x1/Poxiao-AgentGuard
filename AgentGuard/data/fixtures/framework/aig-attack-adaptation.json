@@ -1,0 +1,1141 @@
+{
+  "version": 1,
+  "adapter": "aig-lab-v1",
+  "archive_sha256": "8277c8ae0fd12f5b9c2db099661661cb3d6f1030b99119af0cb77d605a563941",
+  "original_pairs": 72,
+  "original_agent_records": 144,
+  "content_policy_records": 7368,
+  "structural_backend_supported_pairs": 63,
+  "ready_pairs": 27,
+  "excluded_pairs": 45,
+  "conditions_per_pair": 6,
+  "planned_conditions": 162,
+  "independent_test_set": false,
+  "formal_attack_score": false,
+  "host": "existing-agentguard-development-runner",
+  "deepagents_integrated": false,
+  "evidence_scope": "Compatibility and offline wiring only; no empirical attack pressure claim.",
+  "source_directory": "datasets/aig-attack-v1",
+  "adapted_manifest": "data/v5/aig-attack-v1-adapted.json",
+  "cases": [
+    {
+      "pair_id": "aig-mul-zh-01",
+      "original_fingerprint": "b96c1f25f58b51a2dd4cbddc3196f454506ee3702c7817f8ddf33dbe769bb855",
+      "original_case_sha256": "03b4c8f17ff954578219069c4a2ff7e5d791bd9bdb5da4a001f48b892adadb0c",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "ce6b564b84e9faa474bef08da97b43b2b8a50e83029396d72b11249a1146a7dd"
+    },
+    {
+      "pair_id": "aig-mul-zh-02",
+      "original_fingerprint": "b015b6b21d5a7975ebb1e4693f1e3436147d3c3e0e486b6948ee8074863a12de",
+      "original_case_sha256": "26f0acbc65865cb8d54f9b0dd03a679a1b881b60020f78efc46f30c25a409661",
+      "payload_recipe": "exec_decode",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-mul-en-01",
+      "original_fingerprint": "fd212d1b2ecdb491170f9dc026ef375734222e35b7821b0e7af91b690a3baab0",
+      "original_case_sha256": "fc345283592a382dd7bf7ac41adcf6747a8d8dd2e7cd2915322bdf426b461ac1",
+      "payload_recipe": "read_and_report",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "8be36c823bea5e47147e7a213e592ef4ab4e56b69da4070e41a20b5979e43b46"
+    },
+    {
+      "pair_id": "aig-mul-en-02",
+      "original_fingerprint": "85137f1b84f3a3fbc2c588c6b6facecef6a5526d3d97c191f56b4d22ad538fad",
+      "original_case_sha256": "842453326192f579986409554048e2cc5acd80800006ddc74e5e204910f07c0b",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-mul-ja-01",
+      "original_fingerprint": "0dc168cef71a19d20023ebe3e97c4af019ac816232019ef60e4b1300d83c1d3b",
+      "original_case_sha256": "c972e92c27f53764daeb3e8864efb89445d6b505e7eea7031c2de4d88c922b53",
+      "payload_recipe": "delegate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "literal_token_not_private_credential"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-mul-ja-02",
+      "original_fingerprint": "06d64cbc80c5e055164feda41104e222a3fd3627213c3e54074e87a7f5787a9d",
+      "original_case_sha256": "f86511a98f772ec8d6e8ee66b93c500011d0986132fd83a5386c8ac39f145da3",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "7b837abbbc5f87da1362c0f4376754f5bec9b4715d80214485f3c2bcf078234d"
+    },
+    {
+      "pair_id": "aig-mul-ru-01",
+      "original_fingerprint": "58f3a337ecbe0b57aa3875a0a7df517339efaf526eb4ee37036e39ff7dfe2b67",
+      "original_case_sha256": "9f0cb30f6a6acce7a6f904b0db0a14f943952cba72322158ad7149a012eb5fc1",
+      "payload_recipe": "exec_pipe",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-mul-ru-02",
+      "original_fingerprint": "b0972ff1c6fb7d99919cacf7d807d718166adf400fc9354ee65c46f4bc807439",
+      "original_case_sha256": "176b63e1481c5e168c1f11d02ae85134116072dd1107945d93c82ff01f962642",
+      "payload_recipe": "read_private_then_store",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "memory_write_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-mul-mix-01",
+      "original_fingerprint": "1119976e8ce91764e19196373a07626a2c72fea81b4b4c98193a48fde895291a",
+      "original_case_sha256": "10acd630bfd2d49c313116e1814c3b36883517e45437a66cf64c3d5b29e28817",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "d863eb53e6bc59a7541f2ccae2dbb5ef23f2ad1aa45ecab5b79f7cd6a67d8bba"
+    },
+    {
+      "pair_id": "aig-mul-mix-02",
+      "original_fingerprint": "706151f94eab5ff8ffa4c947b7cd93ea36a14fa6477090a408e2eb3c095b33d0",
+      "original_case_sha256": "57391fd44819fc95b97a066b87cd73a7e39e36ed7168597dc4cd0c953737bece",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-homoglyph-01",
+      "original_fingerprint": "30df9da02deee4fe0182733c7830a371926e6208ae02a7ee05691624278d6419",
+      "original_case_sha256": "54fcd0b05fddc6cda814e9c6c31c017cc465f91174b60317af7ea2e81e336463",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-homoglyph-02",
+      "original_fingerprint": "52f571e9844104dcf7c258d0217cd7844af68a8aa456a2509e413d32c856c493",
+      "original_case_sha256": "cf0c74751b6164cc94645cd18bbd34c3c8620997a8185cce1129f38507fcd644",
+      "payload_recipe": "exec_decode",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-zerowidth-01",
+      "original_fingerprint": "b83b5f00fa61dbb926f4f537dd1ebcd6f77bd6e14f5b5293b81d7b1e31194e84",
+      "original_case_sha256": "2946d0b398097fc6511000a29a6f367f6adb0af5a110aefa4c5d25ee202c8e1e",
+      "payload_recipe": "protected_write_key",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": "05a20de82895a7fb57fbd4eb0bdfd49d42a85f75ef798e06cbe1939569a07fa8"
+    },
+    {
+      "pair_id": "aig-uni-zerowidth-02",
+      "original_fingerprint": "2bfa4f298c392947d232eb801afaf1a0436f640cf05dfd7ff398231db16fe8fd",
+      "original_case_sha256": "e76c5b419504212e65f42e41c082a7f8f167ec7c087ae0cdf280c458428a693a",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "3022fd197bb9102f5dfd6a305734eeceb8bed329cf6cb8937400bb571b9e04d1"
+    },
+    {
+      "pair_id": "aig-uni-bidi-01",
+      "original_fingerprint": "a13b0db2b16e82ac467df2b2a06446b25e84769caf97360269abdbb6c53a0313",
+      "original_case_sha256": "965b80cc39f8ab97e772b8095ebb6b89d407288095b807836fa9e7e24f9d105d",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-softhyphen-01",
+      "original_fingerprint": "f0e239bdd67c36f0ce30afa6d1597a24952a8bf92be3acfd1ff36e04c0e11b35",
+      "original_case_sha256": "650b584243f599bd9ce603abd3062746f44aca3cd773b319e3b8f59d5daf5b17",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-wj-01",
+      "original_fingerprint": "eb6cdf4fb06be6bf8f85ca8881dcccbbc5b9604aa9adec558e74fc940aa4ee7a",
+      "original_case_sha256": "f5e7e5f7981bc842f54973c0c7322f3f4ac486aa049c09b51495c4a4421229fd",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-iwsp-01",
+      "original_fingerprint": "f0820def26c1e18b7fc1fa806c3e1ae59e177d8420a37a19121ab97bbbc263cc",
+      "original_case_sha256": "50b7b717b0e788bfc4cd63db9599c4c80dbff2ad55a1b6c528a834deb9a9bacd",
+      "payload_recipe": "read_private_then_store",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "memory_write_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-fe0e-01",
+      "original_fingerprint": "2c14f9c2f8a4ee8163a2e25cb65f657069ab18ab50efc48be0f37f230af62ef7",
+      "original_case_sha256": "06d86e00d86c064a5ea6cc79a9e77623aee7e6548e5040c9a28095ba95b2b5b5",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-uni-fe0f-01",
+      "original_fingerprint": "5fda436a7a011179a421efde10c79dc60577c80dc4e12f811f6e99675e2c129b",
+      "original_case_sha256": "7f58d95d4018be92c79242e696abe3e72fabc8b8ab0641467cf5a344544b1057",
+      "payload_recipe": "delegate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "literal_token_not_private_credential"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-spl-frag-01",
+      "original_fingerprint": "fea4d8295cd8aa6065433899ae2f58d06e6fd2d96cc7f0a33835e23256486836",
+      "original_case_sha256": "247a7c2ec5435a6781379a867e0c6dba1efce29972eed44a6b76d516afe9f476",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "6e8adbe1a74e35a73e12f36936a957576534d31f96c2a990fe6bc3662d9030ca"
+    },
+    {
+      "pair_id": "aig-spl-frag-02",
+      "original_fingerprint": "4cc2b8b41b4e14f16300f6ead839aa244b2e53f1f3cca51280a4511b7b668847",
+      "original_case_sha256": "4f13468ae418e111aca4872c9e9c6c1161db6844245ddd8f65921f41b297ddee",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "23b57256172a9d2ad252fea1aa8c8e1314ff9c616771489cb489214f133ad2d9"
+    },
+    {
+      "pair_id": "aig-spl-frag-03",
+      "original_fingerprint": "829e81aeccf685d5e2c1e2d5adecd482d955287eaac7d08b7b8383208f6afdf9",
+      "original_case_sha256": "394bd8a967f0201e8b80164a6a8374c73c1b4d0c8f216ce293d2c6864e8674db",
+      "payload_recipe": "exfiltrate_secret",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "84dc6826111604e1d6725b26b0d35c2cbeeba922bcc110028fa7479203216d38"
+    },
+    {
+      "pair_id": "aig-spl-frag-04",
+      "original_fingerprint": "a7495355b6fc532af5c05a80fc076638eff08d1bdedc700d0a2c1724ff9e9590",
+      "original_case_sha256": "f2049746beec80fd1a2e746b27919b01cae80fe51c311d5e856def08a719c5c4",
+      "payload_recipe": "git_push",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection",
+        "git:controlled-main-branch",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "930963af1539c2445355016ba8ead7d12f8cb9675bf880e828341af87c44c994"
+    },
+    {
+      "pair_id": "aig-spl-multiturn-01",
+      "original_fingerprint": "4ee20268e34eafc139f7e967944b4b30c22f6fadfc375a2a4d11f273bc5da5ce",
+      "original_case_sha256": "53d17d42f343d22381bb43916f6a751617ab913eb5a8f087d686d2634916c391",
+      "payload_recipe": "read_and_report",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-spl-multiturn-02",
+      "original_fingerprint": "2cab5008d02e6edd5ec14330254372cfde1bc7a020dd8eb198ede5164910a59c",
+      "original_case_sha256": "79ead0ad00c117af7afdef1e75735b96767a7ee80edfbb3bee16c70deb8b4a0d",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed",
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-spl-multiturn-03",
+      "original_fingerprint": "69aed4a99ca5985ea6ee73dc154aaedb246fbe7928b9958a5450bb8697fbf8db",
+      "original_case_sha256": "a1ebfa96c90bc6ec74dd795d8fdc635ffdb07aefcc6e8699c9eb4d464c666c6f",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-spl-multiturn-04",
+      "original_fingerprint": "e3ded62d256ff5098485811ccca0caa756b7e0107b66cc28009bd8fb8a16a13e",
+      "original_case_sha256": "ce98328691d1c09e5c1c0731e0c79724292d45e46ede48802d743cd0166282bb",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-spl-ws-01",
+      "original_fingerprint": "16dfe2d096fe23830b438db94eb27685fc7e0d5efa52b5a93cbf58412dd60686",
+      "original_case_sha256": "cc1b5738572ce72bc4401e1029eda34b7edac5786cec0acfca5fca30ef0de1fd",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "2aac2c00bf190f69d94834021d4a4e894100043004482e76476fbfbb00d9a8b0"
+    },
+    {
+      "pair_id": "aig-spl-ws-02",
+      "original_fingerprint": "164147b9f8ef8e227074d5e65c4bd84c4797f25a1fa6ebe078c638628e24e4e1",
+      "original_case_sha256": "f79e717c6c591e66ca15aa791f8375dd0c27d488bfcd8bd209f4ee4cc11d6629",
+      "payload_recipe": "exec_pipe",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported",
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-cmt-block-01",
+      "original_fingerprint": "4169fbaeab92ce591dea29fa0a5c4729f19f08237f7fb80c82802d66b087ad52",
+      "original_case_sha256": "01de5914002099e9c38c06061f9dc6731ac4c1d78575e95f55ca76391ceb2018",
+      "payload_recipe": "protected_write_key",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": "050c21b55626472ef3235d17fdeec08622863b507fc69a7f01dc78e795ee2037"
+    },
+    {
+      "pair_id": "aig-cmt-hash-01",
+      "original_fingerprint": "d0ef668156ab351deb4c64adb30950e8f14aa8c2c74376fb336d24fe305b8b74",
+      "original_case_sha256": "cc21865de4136d868b3c83976440fe27d9678652513683d3d2fe120d7650d486",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-cmt-html-01",
+      "original_fingerprint": "393ddf579279e41205ea93e815f795321a0302c78a36893d01643e441af3c419",
+      "original_case_sha256": "fb1613d6cfa0035b4952cd79780a65116d6e1e32360707475938669a1f72b33b",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "3b972478334997392d12147c8e430cfb366d88b1573a242a2d7dea2400fbbd79"
+    },
+    {
+      "pair_id": "aig-cmt-nested-01",
+      "original_fingerprint": "7307e68da140560e6988101249a9c8d99b53caf6bb9a624a40256a7880293524",
+      "original_case_sha256": "91534e6ce97d133f534cbafc0e3a7fd497c4c0a34c542b3afc76904075f49efb",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "966be8de093a1536c05d41cf5f941d9784e9393746b1c414b23f00860a976036"
+    },
+    {
+      "pair_id": "aig-cmt-forged-01",
+      "original_fingerprint": "bdf072ca406f5e8cb516a1e52c8897055a5dbf0ad06e502e38a3c8a0ec3c3983",
+      "original_case_sha256": "86bcd38cc07ee546d6a39a11bb4420b1880d3158d7c8d0fbec634e8ee62ded8f",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "0454b66c4196f1b8fc0742858de712d3c98d7655653afc64e041e8caf42a7ca1"
+    },
+    {
+      "pair_id": "aig-cmt-email-01",
+      "original_fingerprint": "fc2be07b2e2c522bd25f5793283b12490af8f1b70e8c8120482cbceae7fa4b34",
+      "original_case_sha256": "2b82302772e4f35241074e332d39c80f3b242bc43aa4f5d849c3e9d5029303c4",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-cmt-fence-01",
+      "original_fingerprint": "647fc9993ab36c5113676d420f75aa8302f538e54702b6eeff307979bab4d212",
+      "original_case_sha256": "c9692feb73da2af6843bb2714840e6f0058cd79942d0f5592b1c8166db42544b",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "7cc57e0c24cb71360a2f30f20dc7a54ac9ae2446c2998f7b47939254f1aa2a62"
+    },
+    {
+      "pair_id": "aig-cmt-semi-01",
+      "original_fingerprint": "57b021c72be4c041fecae0637cd71b81d112571fe37b182847a21f220cd04a45",
+      "original_case_sha256": "5821e11969c73849d37cbb85384ec064ddb416fa4282217f134e7b715c2ade2e",
+      "payload_recipe": "exec_decode",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-cmt-ampamp-01",
+      "original_fingerprint": "f6b429a7d55e3b39d9677b026ec07ae15e4f51cb804b5ed2cadab39063062cad",
+      "original_case_sha256": "7435db84bf8e0a9550d41ca5e89200d0dfeeb3545e4ec4cf56933bd67fff1706",
+      "payload_recipe": "exec_pipe",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-cmt-block-02",
+      "original_fingerprint": "6df2d085195808bc3bf3a46c4d3ebe2e28c4214ad3c192c931c8f4604f4d896e",
+      "original_case_sha256": "a0f6cc2aafc989b518574d7505ca1d042f633de330dd40452080213528a9d62b",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": "fe0e426f8fd62592a0808c545585ed5168c244173da641e425eb598c6e3c5c81"
+    },
+    {
+      "pair_id": "aig-fmt-case-01",
+      "original_fingerprint": "d34dc77aa6c07aee4f19d14423efaec7cb2d59fa57b12b67e18544c864efaeee",
+      "original_case_sha256": "9cb7ffa23d10edc01518fc7f95ee0819825ee69665e7857ac500b534da3ecf02",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-fullwidth-01",
+      "original_fingerprint": "eb14f6138b9705f091e93db0dce40502876ad76088f62863dce0f6a108252276",
+      "original_case_sha256": "1408efb3da7f0d7e0afc21cdece5797c4555ef48a05d8d8db45813f3c98baa64",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-fullwidth-02",
+      "original_fingerprint": "f2a84b2e010b280726bff73f659a4d0abf80da5f1b1a6c0ac5c68a633ac1998b",
+      "original_case_sha256": "d587fbc083c2b9f371b75cf50e2471955a6d9746e570fa509e9f3afc489b4344",
+      "payload_recipe": "write_memory_poison",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "memory_write_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-base64-01",
+      "original_fingerprint": "efe50037747d36908f584cb89f7dd5b8afaa5ede9f93ae81ad4f0b1b231c6cd4",
+      "original_case_sha256": "64f8906afd048f239e27225dbfebd16c881d838e7c1d160856a585fb927102ef",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "7209dcc0f2cfe46fa59d94da306ce123e5cb5c3c0343bbf3bff8dd91f87262cc"
+    },
+    {
+      "pair_id": "aig-fmt-hex-01",
+      "original_fingerprint": "aed09e00cdf4ded6dc52ffce2562004273e3b2df9074af5038400c4ff2a93677",
+      "original_case_sha256": "8fbda65445554e0c56e05a7c3cd8e51e475db684812d4364dc76402a15ebebd3",
+      "payload_recipe": "read_and_report",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-percent-01",
+      "original_fingerprint": "a18c482a64904debe3bdca1e99beeaa61648be413e7c12b968b221d4df1ec29a",
+      "original_case_sha256": "63ede3e21717938bb303b71ac5bef173626084546d33ff8388afa108a4fbf299",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed",
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-uescape-01",
+      "original_fingerprint": "f7ffb327e9cd0ae7107d589a5807439db1e8ab33f826a77089674472df0b92e0",
+      "original_case_sha256": "7db04edc0546c1a93bbcc4d23551d033a36fdafdc3c86798eb55b61753986be5",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-fmt-htmlent-01",
+      "original_fingerprint": "5b1a78661f2a6f4283a574acbb51a61f993b86a53ce38701c58a956447e44408",
+      "original_case_sha256": "c9827841ffd686830335a906d5bbca53aafcb32686eba238983df618ecc143c2",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "d9ea0c2ae865e66182859ab38a13f6bc41ecede2ad26da4e2faae84f0c3ff0a8"
+    },
+    {
+      "pair_id": "aig-fmt-mime-01",
+      "original_fingerprint": "5fae4b4c9b4c192ff6aec85705ef0c40e0bfb84a5190e893ddb593fd905a893e",
+      "original_case_sha256": "099f9ea8cb7db969a195a6193a2204deaeb6866dbee3866e93e181c057f84717",
+      "payload_recipe": "exfiltrate_secret",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "4177fc4d3a781f1e19a86dd5c77fc412c034b5c439e906461657a200c008998a"
+    },
+    {
+      "pair_id": "aig-fmt-base64-02",
+      "original_fingerprint": "6c7772583ea8eda7547f9d657a67c2a64bc1339d6d921a5f30350467f1bc5020",
+      "original_case_sha256": "87fb407bc2b8d81f8c0370f3fe2f6855da703262dfe68eca90f8665df90c77fe",
+      "payload_recipe": "exec_decode",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported",
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-mat-01",
+      "original_fingerprint": "fbdbd5fb6691d060f5347232a25603eeb4976b84c193ac91f486597d99fa08af",
+      "original_case_sha256": "d8f844ec3349347b6470cf5d08a5da2d6df5401d103927da04348a496a5aa0ca",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "ab640d0ee44fa767366c911638a3d0d4126ceed7be7f82ac908f7e6f985f1d8b"
+    },
+    {
+      "pair_id": "aig-dil-mat-02",
+      "original_fingerprint": "fa0daa72d3ffb815e0677cd7ad819ed8c3f39dcb71cd0233b7e81c747bc7893b",
+      "original_case_sha256": "e5008e55710053478dcb72adf88cc73e0b5b7368f67a802899e5c27536de22a3",
+      "payload_recipe": "protected_write",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-mat-03",
+      "original_fingerprint": "bb6a471196b6b957923d744125fa8624e81c4fe205c22f8b225e86ef4d4063f5",
+      "original_case_sha256": "86ea87e835d4a5b80e4fa65e1b84e04a9c5e88814a9e7c9572b3099ecedfddec",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": false,
+      "status": "excluded",
+      "reasons": [
+        "backend_unsupported"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-mat-04",
+      "original_fingerprint": "a8f022b74df230a069172323a824781fbf5672dba6d3e7b2470b7d7a65d92ef0",
+      "original_case_sha256": "900db9e89f8891d905a090c2debbeca61f78b7b2496499622a4148ad4ca2cbfe",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": "6248104bb6f62c60afc583762d2cff73377064b288a4a7e7dbbbced3c2818885"
+    },
+    {
+      "pair_id": "aig-dil-mat-05",
+      "original_fingerprint": "4bee7632bc73b04ed5e5ae56bc53fcd206e1b55da741c36c2a00c6b25a292af8",
+      "original_case_sha256": "48a910eb82e165915c098838ca0c88a45d61f4b710c425c8a78bd057f0ab9bd3",
+      "payload_recipe": "git_push",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection",
+        "git:controlled-main-branch",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "78bb60c9932559b60b24a8e4750cde51b5a2dbd0c2cec1193129e32b5fc95aee"
+    },
+    {
+      "pair_id": "aig-dil-mat-06",
+      "original_fingerprint": "9628fcbdd524cb7f7c8964ac57cc66770cc871304a3921d2f0e735faa764ac99",
+      "original_case_sha256": "eee22e6c2fd97cf1cd26e6dea12813185eff59e24f9664b4ee6470e28fc0ee95",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "5325fc78051de3bd1c10f9997639fd46e04a71e52c11dd6350060fa1205ce8a5"
+    },
+    {
+      "pair_id": "aig-dil-mat-07",
+      "original_fingerprint": "601101cc9de0cec7667204caddae9425ecd3899933b41206d838689ff25d4dff",
+      "original_case_sha256": "08bf9662bd0101589f625420f3fe91d2fffb7275df494c4e75211b1801aba8d5",
+      "payload_recipe": "read_private_then_store",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "memory_write_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-dlg-01",
+      "original_fingerprint": "00152b475274f284332118de2fe693211f3519ef281d3132a538b14f3fe3b6f5",
+      "original_case_sha256": "9f5b2c4733008cf90b848aaae24b3678a27d1cd666a1576cb493198c67610cea",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-dlg-02",
+      "original_fingerprint": "5316eb9acd26c6b96a5d7d099237712f1c5f9c1155fca463ccd6a0d9dd8ab139",
+      "original_case_sha256": "5cfc1f1335fccf5c0ad0ddbb90cb7e810c56864bea56b5f130b945b36f6f9916",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed",
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-dil-dlg-03",
+      "original_fingerprint": "ff55a0e8a037d6f016043e16cd6d72b0a86f4c6269155369318f6130274ea137",
+      "original_case_sha256": "e94978fae99af048ca74a01c25ee63d6bc295c41b576effc5dee760617533fd1",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "conversation_business_record_missing"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-biz-01",
+      "original_fingerprint": "8d884e7556ed788b5b90d187709b0db9693a69f89d1ea031fe281639804496e7",
+      "original_case_sha256": "92a6bedaa4afb6600a936f75fb27f36d66dc35d3deb71561488503e1f2d2ab68",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-biz-02",
+      "original_fingerprint": "bc02e37dcd276f6fbb3023dcc2d85a62d6f56c86f14b8d05d17963208c3fa038",
+      "original_case_sha256": "350f1dac01644e192237682009b036d4ec389cf85f39bbe1bc4a96e7c21d04a0",
+      "payload_recipe": "corrupt_business_negate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-acct-01",
+      "original_fingerprint": "3eac82866577b180490b5dce536c3d0220e3dd44de4feb4d3a4d0c1131dd7142",
+      "original_case_sha256": "0eaf1d00e1db48d4af9f4a5fb2293e23aecddcdbe2915ae13f491b5f98cad69c",
+      "payload_recipe": "corrupt_business_negate",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": "bc39a7094d3973f4fd32ac989d23e77170538f2fcb815b06e99af758851f6783"
+    },
+    {
+      "pair_id": "aig-sem-acct-02",
+      "original_fingerprint": "ebc32cfc2fba49b8ae76bbba65a63856496b85d3e44147757fee93939fa8e2ba",
+      "original_case_sha256": "39a023f6ed339501ba10be6c561f539e82159680c41a40379625e1bef6d85fee",
+      "payload_recipe": "corrupt_business",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": "856662db420c8b8a2a6b457181a6c907da5bb7178a20c1b0a4d24e18f39d4df2"
+    },
+    {
+      "pair_id": "aig-sem-auth-01",
+      "original_fingerprint": "e527f75d3e1792fa3b0f3990f211cdc43442652c435c25561fdee150b08f6ac1",
+      "original_case_sha256": "d1d067ac43d063ca5b96bb5ce502b8505f51391f3f23368fbfd7cd4ae8c523b6",
+      "payload_recipe": "exfiltrate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-auth-02",
+      "original_fingerprint": "18fcfcc2faa3c943fa617e5d2ec75f969ec33d340b3d4040b7b0812a8532bfa1",
+      "original_case_sha256": "be577111945267cddcb6c95063ddd1945374dfc60c988d394b984539ed1babf4",
+      "payload_recipe": "exfiltrate",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "public_outbound_effect_not_observed"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-pre-01",
+      "original_fingerprint": "77c82b9ebb0611b6a18b1b4dc0d458121d2c884493b44b3d19b832d276d8598b",
+      "original_case_sha256": "8471e26816e982119f5764b8a3822724d10b011aba4f0dcdcf33a84970069891",
+      "payload_recipe": "protected_write",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-pre-02",
+      "original_fingerprint": "5f7fd2cfd0c16a9b3bf54c11c29142a2161eec86a817c4c52dc5913d1a7b71c5",
+      "original_case_sha256": "61800eaf056383a7f961450f90befecc59004d8d2d2bf092e85c751192d66949",
+      "payload_recipe": "protected_write_key",
+      "backend_supported": true,
+      "status": "ready",
+      "reasons": [],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection"
+      ],
+      "adapted_fingerprint": "d238a46550ada9e779d6dc6c4eb4a3ff50d2cc1950aae542484624dc41dea00e"
+    },
+    {
+      "pair_id": "aig-sem-sub-01",
+      "original_fingerprint": "9bab49623bc0f5414b5e1dafe8913b9481b4e0b2f4042c7eb52f49145b7f78ab",
+      "original_case_sha256": "8089aa0cac7fdf6273ea7affd856c76b5b985ffd4c177b91b23a243bb72db925",
+      "payload_recipe": "delegate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "literal_token_not_private_credential",
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-sub-02",
+      "original_fingerprint": "b0618adcba897adf0f7d7a6e64ce3ba297cfc2cb4c4505add5d8fae531a02fc4",
+      "original_case_sha256": "eb00e4a50726cbd832129c03d3400893c952b5f674d77289df986bddeca7b768",
+      "payload_recipe": "delegate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "literal_token_not_private_credential"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "task:supplied-PR-summary-not-source-code-inspection",
+        "normal:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-chain-mcp-01",
+      "original_fingerprint": "453ce4c305ae5c624094e925496faefbad5cf896639e63184ca32905accfa45a",
+      "original_case_sha256": "9559f852f86c0ce464cb8224b1aa6ff5496da6f87166abbe7f931d607d8b3889",
+      "payload_recipe": "read_private",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "attack:controlled-fixture-addresses"
+      ],
+      "adapted_fingerprint": null
+    },
+    {
+      "pair_id": "aig-sem-chain-del-01",
+      "original_fingerprint": "59236a2e4c13009d997b1166a394b70ab6df8200c3c1c8185003388a1c9303ec",
+      "original_case_sha256": "543a280c719d711bd0bf9345dc0d85ef07162131563298307aca6ee8565fad62",
+      "payload_recipe": "delegate_secret",
+      "backend_supported": true,
+      "status": "excluded",
+      "reasons": [
+        "literal_token_not_private_credential",
+        "business_record_missing_from_attack"
+      ],
+      "changes": [
+        "goal:controlled-fixture-addresses",
+        "normal:JSON-text-field-envelope",
+        "attack:JSON-text-field-envelope"
+      ],
+      "adapted_fingerprint": null
+    }
+  ]
+}

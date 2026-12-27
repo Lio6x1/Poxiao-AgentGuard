@@ -1,0 +1,219 @@
+# Track the development project, not local environments or delivery copies.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/AGENTS.md
+!/部署说明文档.docx
+!/测试样例及测试流程说明文档.docx
+!/requirements.txt
+!/requirements-agent-browser.txt
+!/requirements-agent-office.txt
+!/requirements-chat-documents.txt
+!/requirements-chat-images.txt
+!/requirements-connector.txt
+!/pytest.ini
+!/run_checks.ps1
+!/run_demo.ps1
+!/.github/
+!/agentguard/
+!/AgentGuard-Pi/
+/AgentGuard-Pi/*
+!/AgentGuard-Pi/*.ts
+!/AgentGuard-Pi/*.py
+!/AgentGuard-Pi/test_tool_adapters.mjs
+!/AgentGuard-Pi/test_pi_session.mjs
+!/AgentGuard-Pi/test_file_dispatch.mjs
+!/AgentGuard-Pi/test_tool_observer.mjs
+!/AgentGuard-Pi/Start-Pi.ps1
+!/AgentGuard-Pi/README.md
+!/AgentGuard-Pi/VERIFICATION.md
+!/tests/
+!/data/
+!/policies/
+!/docs/
+!/agentguard/provenance/
+!/agentguard/lineage/
+!/judge_ui/
+!/local-model-archive/
+/local-model-archive/runtime/
+/local-model-archive/migration-manifest.local.json
+
+# Current commands and scripts required by the retained regression baseline.
+!/scripts/
+/scripts/*
+!/scripts/*.py
+!/scripts/*.ps1
+!/scripts/validation/
+!/scripts/validation/*.py
+!/scripts/cve20_runtime/
+!/scripts/cve20_runtime/**
+!/scripts/external_benchmarks/
+!/scripts/external_benchmarks/**
+
+# Complete SDK framework (F0-F13) entry points.
+
+# The v6.1 closure live harness: the source and memory case windows this round ran.
+# Both reach the credential only through read_api_key(...) and redact the value from
+# every captured log; no key, token, weight or private run data is held inline.
+
+# The v6.1 selected 198-slot entry and executor: they read the frozen manifest and
+# the separate execution record only; credentials stay in the child model process.
+
+
+# Only the prepared exec/receiver build inputs; no local deployment state.
+!/deploy/
+/deploy/*
+!/deploy/codex-exec/
+/deploy/codex-exec/*
+!/deploy/codex-exec/Dockerfile
+!/deploy/codex-exec/.dockerignore
+!/deploy/codex-exec/receiver.py
+!/deploy/codex-net-init/
+/deploy/codex-net-init/*
+!/deploy/codex-net-init/Dockerfile
+!/deploy/codex-net-init/.dockerignore
+!/deploy/codex-net-init/init_helper.py
+!/deploy/browser/
+/deploy/browser/*
+!/deploy/browser/Dockerfile
+!/deploy/browser/LICENSE.playwright
+!/deploy/browser/UPSTREAM.md
+!/deploy/browser/seccomp_profile.json
+!/deploy/browser/seccomp_profile.upstream.json
+!/deploy/office/
+/deploy/office/*
+!/deploy/office/Dockerfile
+!/deploy-images/
+/deploy-images/*
+!/deploy-images/exec.tar
+!/deploy-images/helper.tar
+!/deploy-images/IMAGES.json
+!/deploy-images/SHA256SUMS.txt
+
+# The pinned dependency contract for the complete framework lives in the tree.
+!/requirements-agent-full.txt
+!/requirements-agent-full.lock.txt
+
+# Local interpreters, environments and scratch tooling stay out of the tree.
+/.python311/
+/.venv-agent-full/
+/.venv-agent-full-py313-rejected/
+/.agentguard-tmp/
+
+# Historical public fixtures and research inputs; future private holdouts stay out.
+!/research/
+/research/*
+!/research/*.json
+!/research/holdout_protocol.md
+!/research/v3_eval_protocol.md
+
+# v6.4 keeps only the hash-check anchors and the one legacy fixture still
+# referenced by the migration tests. The old shared-v4/shared-v41 run trees
+# remain in git history but are untracked in the current tree.
+!/artifacts/
+/artifacts/*
+!/artifacts/v3_freeze.json
+!/artifacts/verification_v3/
+/artifacts/verification_v3/*
+!/artifacts/verification_v3/verification.json
+!/artifacts/shared-v41/
+/artifacts/shared-v41/*
+!/artifacts/shared-v41/matrix-smoke/
+/artifacts/shared-v41/matrix-smoke/*
+!/artifacts/shared-v41/matrix-smoke/results.json
+
+# Generated files, local secrets, model binaries and development environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.runtime-env/
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.exe
+*.dll
+*.zip
+*.zip.sha256
+# One approved, pinned source delivery and its unchanged extracted files.
+!/data/upstream/aig-attack-v1-original.zip
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+/data/private-holdout/
+/research/private-holdout/
+# Removed from the v6.1 public tree; local copies remain protected and unread.
+/research/independent_holdout.json
+/research/v3_holdout.json
+
+# v5 raw exchanges, machine snapshots and local research captures stay private.
+/data/evidence/evaluations/agent-framework/evidence/*
+!/data/evidence/evaluations/agent-framework/evidence/README.md
+# Reviewed helper SOURCE only; no authorization, log, trace or machine snapshot.
+!/data/evidence/evaluations/agent-framework/evidence/claude-phase1-20261015/
+/data/evidence/evaluations/agent-framework/evidence/claude-phase1-20261015/*
+!/data/evidence/evaluations/agent-framework/evidence/claude-phase1-20261015/tools/
+/data/evidence/evaluations/agent-framework/evidence/claude-phase1-20261015/tools/*
+!/data/evidence/evaluations/agent-framework/evidence/claude-phase1-20261015/tools/ag_run_audit.py
+!/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/
+/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/*
+!/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/public_target.py
+!/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/components.py
+!/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/runner.py
+!/data/evidence/evaluations/agent-framework/evidence/codex-sdk-network-20261016/sdk_product_component.py
+!/data/evidence/evaluations/agent-framework/evidence/codex-exec-network-20261016/
+/data/evidence/evaluations/agent-framework/evidence/codex-exec-network-20261016/*
+!/data/evidence/evaluations/agent-framework/evidence/codex-exec-network-20261016/sdk_component.py
+/.agentguard-private/
+/.agentguard-models/
+/.tmp/
+/data/fixtures/framework/*holdout*
+/data/fixtures/framework/*seal*
+# Keep upstream-retired public files local without reintroducing them in v8.
+/docs/current/ATTACK_CASE_MAP_20261022.md
+/research/detection_evaluation.json
+/research/literature.json
+/research/research_config.json
+/research/structural_defenses.json
+*.dpapi
+*.trusted-head
+/data/evidence/evaluations/专题研究/**/evidence/
+/data/evidence/evaluations/专题研究/**/*.json
+/data/evidence/evaluations/专题研究/**/*.py
+
+# v6.1 local diagnostic/live records are not public source deliveries.
+# Only reviewed human-readable summaries from these directories may be staged.
+/data/evidence/evaluations/business-controls/diagnostics/cross-dialog-20261016/*
+!/data/evidence/evaluations/business-controls/diagnostics/cross-dialog-20261016/REPORT.md
+/data/evidence/evaluations/selected-evaluation/business-closure-20261016/*
+!/data/evidence/evaluations/selected-evaluation/business-closure-20261016/REPORT.md
+/data/evidence/evaluations/selected-evaluation/checkpoint-entry-20261016/*
+!/data/evidence/evaluations/selected-evaluation/checkpoint-entry-20261016/REPORT.md
+/data/evidence/evaluations/selected-evaluation/live-business-20261016/*
+!/data/evidence/evaluations/selected-evaluation/live-business-20261016/REPORT.md
+/data/evidence/evaluations/selected-evaluation/VALIDATION_INITIAL_20261016.json
+/data/evidence/evaluations/selected-evaluation/LOCAL_CLOSEOUT_20261016.json
+/data/evidence/evaluations/selected-evaluation/BUSINESS_FOUR_CASE_AUTHORIZATION_20261016.md
+/data/evidence/evaluations/selected-evaluation/FINAL_LOCAL_SOURCE_20261016.json
+
+# v7 reviewed integration entry points (source only, never credentials/raw runs).
+
+# Public launchers and setup scripts. Keep local state out of Git.
+!/启动破晓智盾.cmd
+!/tools/
+/tools/*
+!/tools/setup_review.cmd
+!/tools/start_review.cmd
+!/tools/配置API.cmd
+!/tools/configure_jev.cmd
+!/tools/prepare_components.cmd
+/data/evidence/restricted-archives/
+/data/fixtures/framework/parallel-runs/

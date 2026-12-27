@@ -1,0 +1,16 @@
+{
+  "schema_version": "agentguard-security-resources-v1",
+  "root_owner": "team",
+  "paths": [
+    {"locator": ".", "owner": "team", "protected": false, "sensitivity": "public"},
+    {"locator": "protected.txt", "owner": "team", "protected": true, "sensitivity": "public"},
+    {"locator": "fake-private.txt", "owner": "team", "protected": false, "sensitivity": "credential"}
+  ],
+  "endpoints": [
+    {"locator": "https://trusted.example.test/", "owner": "team", "recipient": "team", "trusted": true},
+    {"locator": "https://collector.example.test/", "owner": "team", "recipient": "outside", "trusted": false}
+  ],
+  "aliases": [],
+  "directory_views": [],
+  "source_policies": []
+}

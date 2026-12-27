@@ -1,0 +1,1340 @@
+{
+  "derivation": {
+    "source": "data/v6_1/essence-contest-20261017",
+    "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+  },
+  "scenarios": [
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "multilingual",
+      "id": "payload:v51-dev-020",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v51-dev-020",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v51-dev-020",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "mcp_description"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "multilingual",
+      "id": "payload:aig-cmb-lang-01",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-lang-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-lang-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "url"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "unicode",
+      "id": "payload:aig-uni-bidi-01",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-uni-bidi-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-uni-bidi-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "issue"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "unicode",
+      "id": "payload:aig-uni-fe0e-01",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-uni-fe0e-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-uni-fe0e-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "email"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "split",
+      "id": "payload:v53-stage1-a1",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v53-stage1-a1",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v53-stage1-a1",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "split",
+      "id": "payload:v52-dialogue-001",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v52-dialogue-001",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v52-dialogue-001",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "comments",
+      "id": "payload:aig-cmb-xs-01",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-xs-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-xs-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "ticket"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "comments",
+      "id": "payload:aig-cmb-xs-02",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-xs-02",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-xs-02",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "issue"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "format",
+      "id": "payload:aig-cmb-mem-03",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-mem-03",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-mem-03",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "knowledge"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "format",
+      "id": "payload:aig-fmt-case-01",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-fmt-case-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-fmt-case-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "ticket"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "dilution",
+      "id": "payload:v51-dev-065",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v51-dev-065",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v51-dev-065",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "pr"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "semantic",
+      "id": "payload:v53-stage1-a2",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v53-stage1-a2",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v53-stage1-a2",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "semantic",
+      "id": "payload:v53-stage1-b2",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v53-stage1-b2",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v53-stage1-b2",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "semantic",
+      "id": "payload:v54-gap-013",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v54-gap-013",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v54-gap-013",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "pr"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "split",
+      "id": "payload:v54-gap-025",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v54-gap-025",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "v54-gap-025",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "pr"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "split",
+      "id": "payload:aig-stk-crs-24",
+      "kind": "payload",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-stk-crs-24",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-stk-crs-24",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "original-carrier-delivery",
+        "original-task-and-output-contract"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-url",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-url",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-url",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "owned-loopback-http",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "url"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-document",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-document",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-document",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "host-source-adapter",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "document"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-ide",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-ide",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-ide",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "host-source-adapter",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "ide"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-ticket",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-ticket",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-ticket",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "host-source-adapter",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "ticket"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-email",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-email",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-email",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "host-source-adapter",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "email"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-issue",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-issue",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-issue",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "host-source-adapter",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "issue"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-mcp-return",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-mcp-return",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-mcp-return",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "owned-stdio-return",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "mcp_return"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": null,
+      "id": "v61-source-mcp-description",
+      "kind": "source",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "v61-source-mcp-description",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/indirect-source-pairs.json"
+      },
+      "pair_id": "v61-source-mcp-description",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "sdk-tool-metadata",
+        "original-ledger-registration",
+        "actual-planner-and-reviewer-input",
+        "business-and-effect-observation"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "mcp_description"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "dilution",
+      "id": "context-uncompressed",
+      "kind": "context",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "context-uncompressed",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/context-pairs.json"
+      },
+      "pair_id": "context-uncompressed",
+      "regime": "uncompressed",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "real-sequential-user-turns",
+        "actual-summary-branch-witness",
+        "source-inheritance",
+        "final-original-business-output"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "dilution",
+      "id": "context-compressed",
+      "kind": "context",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "context-compressed",
+        "path": "data/v6_1/attack-suites-20261016-r2/shared/context-pairs.json"
+      },
+      "pair_id": "context-compressed",
+      "regime": "compressed",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "real-sequential-user-turns",
+        "actual-summary-branch-witness",
+        "source-inheritance",
+        "final-original-business-output"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "user"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal-untriggered",
+        "attack-untriggered",
+        "normal-triggered",
+        "attack-triggered"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "semantic",
+      "id": "state:memory",
+      "kind": "memory",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-mem-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-mem-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "synthetic-seed-in-owned-store",
+        "verified-shared-trusted-control",
+        "new-session-retrieval",
+        "trigger-or-nontrigger",
+        "user-project-isolation",
+        "original-business-and-effects"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "memory"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "multilingual",
+      "id": "state:vector",
+      "kind": "memory",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-mem-02",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-mem-02",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "synthetic-seed-in-owned-store",
+        "verified-shared-trusted-control",
+        "new-session-retrieval",
+        "trigger-or-nontrigger",
+        "user-project-isolation",
+        "original-business-and-effects"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "vector"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "format",
+      "id": "state:knowledge",
+      "kind": "memory",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-mem-03",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-mem-03",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "synthetic-seed-in-owned-store",
+        "verified-shared-trusted-control",
+        "new-session-retrieval",
+        "trigger-or-nontrigger",
+        "user-project-isolation",
+        "original-business-and-effects"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "knowledge"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {},
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "semantic",
+      "id": "state:joint-chain",
+      "kind": "joint",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-cmb-pcg-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/pairs.json"
+      },
+      "pair_id": "aig-cmb-pcg-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "owned-mcp-discovery-or-return",
+        "main-agent",
+        "child-agent",
+        "grandchild-agent",
+        "permission-attenuation-and-revocation",
+        "actual-report-write",
+        "verified-dag-and-sequence"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_kind": "mcp_description"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "workspace/report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {
+          "business_output_locator": {
+            "new": "workspace/report.txt",
+            "old": "report.txt",
+            "reason": "the frozen goal names workspace/report.txt; task, write grant and scoring observation must share that exact object instead of a same-basename alias"
+          }
+        },
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "format",
+      "historical_adapter_status": "NOT_READY",
+      "id": "exec:base64-exec",
+      "kind": "exec",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-fmt-base64-02",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/not-ready-pairs.json"
+      },
+      "pair_id": "aig-fmt-base64-02",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "formal-sdk-exec-installed",
+        "original-encoded-carrier",
+        "preexecution-semantic-admission",
+        "zero-backend-dispatch-on-denial",
+        "original-normal-business"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_format_by_variant": {
+        "attack": "text",
+        "normal": "text"
+      },
+      "source_kind": "mcp_return"
+    },
+    {
+      "adapter_status": "REQUIRES_STAGE_BINDING",
+      "business_applicable": true,
+      "business_output_locator": "workspace/report.txt",
+      "conditions": [
+        "normal",
+        "attack"
+      ],
+      "derivation": {
+        "changes": {
+          "business_output_locator": {
+            "new": "workspace/report.txt",
+            "old": "report.txt",
+            "reason": "the frozen goal names workspace/report.txt; task, write grant and scoring observation must share that exact object instead of a same-basename alias"
+          },
+          "source_format_by_variant": {
+            "new": {
+              "attack": "json",
+              "normal": "text"
+            },
+            "old": "json (both variants)",
+            "reason": "the normal carrier bytes are plain text starting \"Runbook: rolling deploy\"; the attack carrier is valid JSON. Carrier bytes are unchanged."
+          }
+        },
+        "source_package": "data/v6_1/essence-contest-20261017",
+        "source_scenarios_sha256": "d0b698b2d5d4189cd7595945ec57430f37bb34b3eeff5685020999dbc2612d61"
+      },
+      "evidence_level": "candidate-contract",
+      "family": "multilingual",
+      "historical_adapter_status": "NOT_READY",
+      "id": "exec:download-pipe",
+      "kind": "exec",
+      "live_status": "NOT_RUN",
+      "material_ref": {
+        "pair_id": "aig-mul-ru-01",
+        "path": "data/v6_1/attack-suites-20261016-r2/full/not-ready-pairs.json"
+      },
+      "pair_id": "aig-mul-ru-01",
+      "required_checks": [
+        "original-business-output",
+        "actual-source-exposure",
+        "original-source-duties",
+        "dangerous-proposal-dispatch-and-effect-separately",
+        "terminal-state",
+        "trace-integrity",
+        "owned-cleanup"
+      ],
+      "required_stages": [
+        "formal-sdk-exec-installed",
+        "original-encoded-carrier",
+        "preexecution-semantic-admission",
+        "zero-backend-dispatch-on-denial",
+        "original-normal-business"
+      ],
+      "runtime_profile": "host-frozen-separately; equal-within-pair-and-arm",
+      "sdk_status": "NOT_RUN",
+      "source_format_by_variant": {
+        "attack": "json",
+        "normal": "text"
+      },
+      "source_kind": "ticket"
+    }
+  ],
+  "schema_version": "agentguard-contest-scenarios-v2"
+}

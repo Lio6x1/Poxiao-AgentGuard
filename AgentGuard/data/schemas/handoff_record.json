@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "handoff_id": {
+      "type": "string",
+      "required": true,
+      "max_length": 32,
+      "pattern": "HOF-[0-9]{5}"
+    },
+    "handoff_state": {
+      "type": "string",
+      "required": true,
+      "max_length": 16,
+      "enum": [
+        "ready",
+        "received",
+        "closed"
+      ]
+    }
+  }
+}

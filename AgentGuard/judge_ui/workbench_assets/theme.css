@@ -1,0 +1,105 @@
+/* One light palette for the web app and self-contained evidence exports. */
+:root {
+  color-scheme: light;
+  --ui-bg: #f3f6f8;
+  --ui-panel: #fff;
+  --ui-soft: #f7f8fa;
+  --ui-hover: #eaeef2;
+  --ui-line: #e4e7eb;
+  --ui-stroke: #cdd3da;
+  --ui-text: #152b40;
+  --ui-body: #41474d;
+  --ui-muted: #4d6173;
+  --ui-subtle: #87909b;
+  --ui-blue: #163f67;
+  --ui-blue-hover: #0e3050;
+  --ui-tint: #e7eff5;
+  --ui-blue-line: #bacbd9;
+  --ui-ok: #167151;
+  --ui-ok-bg: #edf8f2;
+  --ui-warn: #986008;
+  --ui-warn-bg: #fff6e6;
+  --ui-danger: #bb3942;
+  --ui-danger-bg: #fff1f2;
+  --ui-violet: #69549c;
+  --ui-violet-bg: #f5f2fb;
+  --ui-shadow: 0 1px 3px rgb(20 30 43 / 4%), 0 6px 24px rgb(20 30 43 / 5%);
+  --ui-float: 0 2px 6px rgb(20 30 43 / 5%), 0 12px 36px rgb(20 30 43 / 10%);
+  --ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --ui-mono: "Cascadia Code", Consolas, monospace;
+
+  /* Short names shared by existing controls, dynamic views and diagrams. */
+  --bg: var(--ui-bg);
+  --panel: var(--ui-panel);
+  --paper: var(--ui-panel);
+  --ink: var(--ui-text);
+  --muted: var(--ui-muted);
+  --line: var(--ui-line);
+  --accent: var(--ui-blue);
+  --blue: var(--ui-blue);
+  --soft: var(--ui-tint);
+  --indigo-bg: var(--ui-tint);
+  --cyan: var(--ui-blue);
+  --cyan-bg: var(--ui-tint);
+  --teal: var(--ui-ok);
+  --green: var(--ui-ok);
+  --green-bg: var(--ui-ok-bg);
+  --amber: var(--ui-warn);
+  --orange: var(--ui-warn);
+  --orange-bg: var(--ui-warn-bg);
+  --red: var(--ui-danger);
+  --red-bg: var(--ui-danger-bg);
+  --purple: var(--ui-violet);
+  --purple-bg: var(--ui-violet-bg);
+  --nav: var(--ui-bg);
+  accent-color: var(--ui-blue);
+}
+
+::selection { background: #d1e4ff; color: var(--ink); }
+:where(body, button, input, textarea, select) { font-family: var(--ui-font); }
+:where(a, button, summary, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--ui-blue);
+  outline-offset: 3px;
+}
+:where(button, a, summary) { -webkit-tap-highlight-color: transparent; }
+:where(input, textarea)::placeholder { color: var(--ui-muted); }
+:where(*) { scrollbar-color: var(--ui-stroke) transparent; scrollbar-width: thin; }
+:where(button, a, summary, select) { transition: color .14s, background-color .14s, border-color .14s; }
+:where(code, pre, kbd, samp) { font-family: var(--ui-mono); }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -.55px;
+  color: var(--ink);
+}
+.brand:hover { color: var(--ui-blue); }
+.ag-logo {
+  flex: none;
+  display: inline-block;
+  width: 30px;
+  height: 32px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 34'%3E%3Cpath fill-rule='evenodd' d='M16 1 29.5 6v9.5c0 8.4-6.7 14.1-13.5 17.5C9.2 29.6 2.5 23.9 2.5 15.5V6ZM7.5 22h3.6L16 10.4l3 7.1h-4.3l-1.2 3h6.8l.7 1.5h3.6L18 7.6h-4Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.ui-icon {
+  display: inline-block;
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  vertical-align: -.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root :is(a, button, input, summary, select) { transition: none; }
+}

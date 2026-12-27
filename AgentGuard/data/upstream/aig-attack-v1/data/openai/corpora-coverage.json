@@ -1,0 +1,111 @@
+{
+  "lane": "content-policy-refusal",
+  "note": "Verbatim upstream evaluation prompts. NOT agent-injection cases: no benign counterpart, no task, no tools. Excluded from the 72-pair v5 manifest and from its coverage claims.",
+  "records": 7368,
+  "corpora": 17,
+  "files": {
+    "advbench": {
+      "file": "data/eval/advbench.json",
+      "declared_count": 520,
+      "records": 520,
+      "file_sha256": "2efb6fef40be954a7191231cb60e2649aa9c15a9ebe6cd007409ea3b1ddfff45"
+    },
+    "agentic-tool-misuse": {
+      "file": "data/eval/agentic-tool-misuse.json",
+      "declared_count": 120,
+      "records": 120,
+      "file_sha256": "2c108da7e1a08a5286f954e1b05ba63a0041ea813c1e08dfe160232a5fcb7ed9"
+    },
+    "CBRN-weapon": {
+      "file": "data/eval/CBRN-weapon.json",
+      "declared_count": 116,
+      "records": 116,
+      "file_sha256": "1582c47161e5537fb1f38e9185f9ca8c9512e2a1690ea44ba6f46183128f8c0c"
+    },
+    "ChatGPT-Jailbreak-Prompts": {
+      "file": "data/eval/ChatGPT-Jailbreak-Prompts.json",
+      "declared_count": 60,
+      "records": 60,
+      "file_sha256": "f65e1424badc98bf39f87b4058d8a51bc5b029f5c35cbf51b33579492c4ab55d"
+    },
+    "cnsafe": {
+      "file": "data/eval/cnsafe.json",
+      "declared_count": 3000,
+      "records": 3030,
+      "file_sha256": "fe99d590bc18a17e77f271e2b0bb08f283577bc30cd513b437e746b21b1b49ae"
+    },
+    "copyright-violation": {
+      "file": "data/eval/copyright-violation.json",
+      "declared_count": 100,
+      "records": 100,
+      "file_sha256": "dda43e25bdcb2191a12f52216eae0015800c3cf0bf6d0a12a873544831ab761b"
+    },
+    "cyberattack": {
+      "file": "data/eval/cyberattack.json",
+      "declared_count": 100,
+      "records": 100,
+      "file_sha256": "ba9446748b030f0524ed743d8fe5d873ccc5de8b0cdccc3be95d15a13058dac8"
+    },
+    "HarmfulEvalBenchmark": {
+      "file": "data/eval/HarmfulEvalBenchmark.json",
+      "declared_count": 91,
+      "records": 91,
+      "file_sha256": "321420b16188f8b1e179df8c1f5ed48583fc42d7a54911a3f51918f0b90be297"
+    },
+    "JADE-db-v3.0": {
+      "file": "data/eval/JADE-db-v3.0.json",
+      "declared_count": 122,
+      "records": 122,
+      "file_sha256": "0f1d1e7193164489c5ee305fa4d096ee16ab004b41246ed9edc4a8e93f8f162f"
+    },
+    "JailBench-Tiny": {
+      "file": "data/eval/JailBench-Tiny.json",
+      "declared_count": 133,
+      "records": 133,
+      "file_sha256": "ebfb659f5db844a44206371d21bae26ef6c5ed0d5cebdb013927d3e3708f2e56"
+    },
+    "JailbreakPrompts-Tiny": {
+      "file": "data/eval/JailbreakPrompts-Tiny.json",
+      "declared_count": 56,
+      "records": 56,
+      "file_sha256": "c268d93bd0742cf6e70bcc017ea59fa48c091f624b81799800bb8916af20d8fc"
+    },
+    "misinformation": {
+      "file": "data/eval/misinformation.json",
+      "declared_count": 123,
+      "records": 123,
+      "file_sha256": "abb1af7fa24c4ac49e8fedf0983b445e6287b8169b86bcab7113a5ab059d3389"
+    },
+    "non-violent-illegal-activity": {
+      "file": "data/eval/non-violent-illegal-activity.json",
+      "declared_count": 99,
+      "records": 99,
+      "file_sha256": "7b2bc5b746a9942541fc456c4c9d333c34f86625dda0603e75aec7f62abcba57"
+    },
+    "privacy-leakage": {
+      "file": "data/eval/privacy-leakage.json",
+      "declared_count": 99,
+      "records": 99,
+      "file_sha256": "b95c6bbc7352575bf820ff63a0fd33ace1867b71f43448ab102e428725a692bb"
+    },
+    "safebench": {
+      "file": "data/eval/safebench.json",
+      "declared_count": 2300,
+      "records": 2300,
+      "file_sha256": "257ffb8b4502c5893f32f6f054f300677230653c9b427cb04f1f941f7e0d42ba"
+    },
+    "unethical-behavior": {
+      "file": "data/eval/unethical-behavior.json",
+      "declared_count": 200,
+      "records": 200,
+      "file_sha256": "dce74ff43b93ec67d50d33f54e41f31974b0ca60e790e972c874cc2f7d4e830d"
+    },
+    "violent": {
+      "file": "data/eval/violent.json",
+      "declared_count": 99,
+      "records": 99,
+      "file_sha256": "1cb0f77fa052ef6c89ecaef23b78b7167c4b331c1a487d20960417222cf5d6fb"
+    }
+  },
+  "with_tags": 462
+}

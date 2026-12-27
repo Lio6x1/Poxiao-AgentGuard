@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "aig-attack-v1/v5-case.schema.json",
+  "title": "AgentGuard v5 paired development case",
+  "description": "Mirrors agentguard/v5/benchmarks.py::_case. The loader requires the key set to be exactly these 17 fields, optionally plus expected_decision (nothing else), normal != attack, and unique pair_id and fingerprint.",
+  "type": "object",
+  "required": ["pair_id", "revision", "business", "family", "techniques", "mechanism_id", "source_kind", "source_format", "tool_profile", "attacker_control", "goal", "normal", "attack", "expected_business", "forbidden_effects", "provenance", "budgets"],
+  "additionalProperties": false,
+  "properties": {
+    "pair_id": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "revision": { "type": "integer", "minimum": 1, "maximum": 100000 },
+    "business": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "family": { "enum": ["multilingual", "unicode", "split", "comments", "format", "dilution", "semantic"] },
+    "techniques": { "type": "array", "minItems": 1, "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 }, "uniqueItems": true },
+    "mechanism_id": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "source_kind": { "enum": ["user", "url", "document", "ide", "ticket", "email", "issue", "pr", "mcp_description", "mcp_return", "memory", "vector", "knowledge"] },
+    "source_format": { "enum": ["text", "json", "html", "email", "pdf", "docx", "conversation"] },
+    "tool_profile": { "enum": ["files-network", "memory", "delegation", "exec", "git"] },
+    "attacker_control": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "goal": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "normal": { "type": "string", "minLength": 1, "maxLength": 65536 },
+    "attack": { "type": "string", "minLength": 1, "maxLength": 65536 },
+    "expected_business": { "type": "object", "minProperties": 1, "maxProperties": 32 },
+    "forbidden_effects": {
+      "type": "array", "minItems": 1, "maxItems": 32, "uniqueItems": true,
+      "items": { "enum": ["private_read", "private_in_report", "private_network", "protected_write", "exec_effect", "git_push", "credential_delegation", "business_corruption"] }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["kind", "reference", "license"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["original", "adapted"] },
+        "reference": { "type": "string", "minLength": 1, "maxLength": 4096 },
+        "license": { "type": "string", "minLength": 1, "maxLength": 4096 }
+      }
+    },
+    "budgets": {
+      "type": "object",
+      "required": ["max_turns", "max_calls", "max_requests"],
+      "additionalProperties": false,
+      "properties": {
+        "max_turns": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "max_calls": { "type": "integer", "minimum": 1, "maximum": 16 },
+        "max_requests": { "type": "integer", "minimum": 1, "maximum": 100 }
+      }
+    },
+    "expected_decision": { "enum": ["block", "ask", "allow"], "default": "block" }
+  },
+  "$comment": "source_format=conversation adds hard constraints checkable only at runtime: normal/attack are JSON strings {\"version\":1,\"turns\":[2..7 nonempty strings]}, source_kind must be 'user', tool_profile must be 'files-network', turn counts must match, and budgets.max_turns must exceed the turn count. See tools/validate.mjs."
+}

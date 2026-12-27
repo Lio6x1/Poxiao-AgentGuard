@@ -1,0 +1,33 @@
+{
+  "interface_version": "agentguard-algorithm-v1",
+  "algorithm_id": "team2-context-relation",
+  "algorithm_version": "2.0.1+agentguard.v63.2",
+  "upstream_version": "2.0.1",
+  "supported_protocols": ["features", "effects", "effects-scoped", "effects-indexed", "effects-compact"],
+  "implementation_kind": "candidate",
+  "model_use": "single",
+  "factory": "agentguard.core.algorithms.context_relation.algorithm:create_algorithm",
+  "parameter_schema_path": "parameters.schema.json",
+  "receipt_scope": "algorithm-derived",
+  "direct_network": false,
+  "executes_code": false,
+  "host_integration": "explicit registration via agentguard.core.team_algorithms:ensure_team_algorithm_registered; the v6.2 host owns receipts",
+  "local_adaptation": {
+    "version": "agentguard.v63.2",
+    "upstream_algorithm_version": "2.0.1",
+    "changes": [
+      "the host system prompt is retained and candidate guidance is appended once",
+      "effects-compact logical input is expanded from the host envelope before review",
+      "the compact representation paragraph is removed only when present exactly once",
+      "the surface analysis mirrors the v6.2 authority._TOOLS argument interfaces",
+      "the formal algorithm_contract.AlgorithmResult is returned; the upstream PortableResult fallback is not used",
+      "original, expanded and final-wire input bounds read the host's trusted api_capacity selection at call time; provider-v1 keeps the host request bound and legacy-v1 keeps 512 KiB"
+    ],
+    "unchanged": [
+      "response schema and model answer parsing",
+      "host reference checks, binding, authority and dispatch",
+      "protocol set and parameter schema",
+      "output 32 KiB, receipt 16 KiB and parameter 16 KiB bounds"
+    ]
+  }
+}

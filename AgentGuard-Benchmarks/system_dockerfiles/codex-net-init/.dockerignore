@@ -1,0 +1,4 @@
+*
+!Dockerfile
+!init_helper.py
+!.dockerignore

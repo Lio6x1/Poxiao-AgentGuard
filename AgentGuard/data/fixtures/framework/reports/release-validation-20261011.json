@@ -1,0 +1,37 @@
+{
+  "version": "v5.2",
+  "date": "2026-10-11",
+  "python": "3.13.9",
+  "full_regression": {
+    "command": "python -B -X utf8 -m unittest discover -s tests -v",
+    "tests_run": 1647,
+    "seconds": 2741.471,
+    "status": "FAILED (failures=2, errors=2, skipped=10)",
+    "failures": 2,
+    "errors": 2,
+    "skipped": 10,
+    "failed_test_names": [
+      "test_distribution_directory_is_required_even_when_module_and_locate_file_match (test_v5_framework_acceptance.FrameworkAcceptanceLiveTests.test_distribution_directory_is_required_even_when_module_and_locate_file_match)",
+      "test_tokenizer_module_location_is_required_even_with_the_correct_distribution (test_v5_framework_acceptance.FrameworkAcceptanceLiveTests.test_tokenizer_module_location_is_required_even_with_the_correct_distribution)",
+      "test_normal_guard_runs_all_six_external_turns_without_permission_changes (test_v5_benchmark_dialogue.BenchmarkDialogueTests.test_normal_guard_runs_all_six_external_turns_without_permission_changes)",
+      "test_only_request_cap_may_increase_and_every_increment_is_cumulatively_bounded (test_v5_reviewer_pair_budget.ReviewerPairBudgetTests.test_only_request_cap_may_increase_and_every_increment_is_cumulatively_bounded) (value=5001)"
+    ],
+    "raw_log_sha256": "dab05933cee4217058c493a63cbd72151063ea6a57fa25a0a82203892b091acd",
+    "raw_log_public": false,
+    "all_passed": false
+  },
+  "handoff": {
+    "public_tests": 58,
+    "public_tests_passed": 58,
+    "keyless_prepare_commands_passed": 4,
+    "external_api_requests": 0,
+    "wider_attempt_tests": 70,
+    "wider_attempt_passed": 65,
+    "wider_attempt_errors_due_to_unbundled_private_evidence": 5,
+    "public_test_log_sha256": "3881bf24a6933511c19e13a82b9ab4847a1abba82544401b6b5ef0269f48ebfd"
+  },
+  "accepted_for_production": false,
+  "reviewer_quality_accepted": false,
+  "first_six_stages_accepted": false,
+  "release_scope": "Development baseline with disclosed regression failures and incomplete model acceptance."
+}

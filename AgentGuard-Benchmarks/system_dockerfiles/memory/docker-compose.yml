@@ -1,0 +1,71 @@
+# F7 · the managed memory database: PostgreSQL 16 with pgvector.
+#
+# One service, `postgres`, and nothing else. The image is pinned by digest, not
+# by a floating tag: the vector extension's behaviour is part of what a stored
+# vector means, so "whatever pg16 resolved to today" is not a pinned resource.
+# `scripts/v5_prepare_memory_stack.py` refuses this file if the reference is not
+# a digest, and the runtime refuses a resources manifest whose digest is not the
+# one it was prepared with.
+#
+# The password comes from a host-private env file (`--env-file`), never from this
+# file, the repository, a model prompt or a log.
+#
+# Confinement, in the same spirit as the exec container contract:
+#   * the host port is published on 127.0.0.1 only -- never 0.0.0.0;
+#   * memory, CPU and pid limits are hard container limits, mirrored by
+#     `docker inspect` in the prepare step and recorded in the resources manifest;
+#   * no host docker socket, no business root, no control root and no repository
+#     path is mounted; the only mount is the database's own named volume;
+#   * the database's network is its own -- the exec network is not reachable from
+#     here, and this service is not on the exec network.
+name: agentguard-memory
+
+services:
+  postgres:
+    image: pgvector/pgvector@sha256:7b822b0aac60967beb1ea5e576b8602c94c300a157d187f385ae3e0da199b90a
+    container_name: agentguard-memory-postgres
+    # Tuned down to fit the 512 MiB hard limit rather than the other way around:
+    # a database that the host cannot bound is not a bounded component.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=128MB
+      - -c
+      - max_connections=20
+      - -c
+      - work_mem=4MB
+      - -c
+      - maintenance_work_mem=32MB
+      - -c
+      - max_parallel_workers=1
+    environment:
+      POSTGRES_USER: ${AGENTGUARD_DB_SUPERUSER:?the private env file must set AGENTGUARD_DB_SUPERUSER}
+      POSTGRES_PASSWORD: ${AGENTGUARD_DB_SUPERUSER_PASSWORD:?the private env file must set AGENTGUARD_DB_SUPERUSER_PASSWORD}
+      POSTGRES_DB: postgres
+      # The database never talks to the outside; the host reaches it over loopback.
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    ports:
+      - "127.0.0.1:${AGENTGUARD_DB_PORT:-55432}:5432"
+    mem_limit: 512m
+    pids_limit: 128
+    cpus: 1
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - agentguard-memory-data:/var/lib/postgresql/data
+    restart: "no"
+
+volumes:
+  agentguard-memory-data:
+    name: agentguard-memory-data
+
+# The database gets a network of its own with one explicit small subnet, so it
+# is neither on the exec network nor dependent on the daemon's default address
+# pool (which other workloads on a busy desktop exhaust). Nothing else joins it.
+networks:
+  default:
+    name: agentguard-memory-net
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 10.77.77.0/24

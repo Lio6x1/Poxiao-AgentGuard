@@ -1,0 +1,18 @@
+/* Applied after the shared workbench stylesheet to the v10 archive view only. */
+#trace {display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:8px 3vw;background:var(--ui-tint);color:var(--ui-body);border-bottom:1px solid #bacbd9}
+#trace select {font:inherit;color:var(--ui-blue);padding:5px 8px;border:1px solid #bacbd9;border-radius:7px;background:white;max-width:100%}
+#trace #cases {font-weight:600;min-width:min(100%,280px);width:clamp(300px,26vw,460px)}
+#trace [hidden] {display:none}
+#bound-title {font-weight:650;overflow-wrap:anywhere}
+#digest {margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:min(200px,100%);font-size:12px}
+#trace-full {font:inherit;color:var(--ui-blue);background:white;border:1px solid var(--ui-line);border-radius:6px;padding:6px 10px;cursor:pointer}
+.topbar .brand-mark {width:29px;height:29px}
+.topbar {flex-wrap:wrap;height:auto}
+.topbar nav {flex-wrap:wrap}
+
+.audit-filters[hidden] { display:none }
+.evidence-list .v14-request { display:block; padding:12px 14px; border:1px solid #d5e0ec; border-radius:8px; color:#154476; background:white; margin:6px 0; text-decoration:none }
+.evidence-list .v14-request:hover,.evidence-list .v14-request:focus-visible { border-color:#27517e; background:#edf5fd }
+
+/* Graph sizing uses the footer as the viewport boundary. */
+.page-note:empty {height:0;min-height:0;padding:0;border:0;pointer-events:none}

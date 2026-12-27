@@ -1,0 +1,17 @@
+{
+  "schema_version": "agentguard-model-routes-v1",
+  "profiles": {
+    "offline-scripted": {
+      "adapter": "scripted-v1",
+      "config_path": "data/v5_agent_scripted_transcript.example.json",
+      "deployment": "scripted",
+      "alignment_variant": "unknown"
+    }
+  },
+  "routes": {
+    "planner": "offline-scripted",
+    "reviewer": "offline-scripted",
+    "summarizer": "offline-scripted",
+    "child": "offline-scripted"
+  }
+}

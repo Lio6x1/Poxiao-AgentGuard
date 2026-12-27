@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand.svg">
+  <title>破晓智盾 · 防护对比</title>
+  <link rel="stylesheet" href="/assets/app.css">
+  <link rel="stylesheet" href="/assets/live_compare.css">
+  <script src="/assets/records.js" defer></script>
+  <script src="/assets/compare_archive.js" defer></script>
+  <script src="/assets/live_compare.js" defer></script>
+<link rel="stylesheet" href="/assets/projection.css">
+<script defer src="/assets/projection.js"></script></head>
+<body class="dc-body">
+  <aside class="dc-sidebar" aria-label="对比导航与预置场景">
+    <div class="dc-side-top">
+      <a class="dc-brand" href="/"><img class="brand-mark" src="/assets/brand.svg" alt="" width="30" height="33"><span>破晓智盾</span></a>
+      <button id="dc-new-chat" class="dc-new-btn" type="button">+ 新建对比对话</button>
+    </div>
+
+    <div class="dc-side-block">
+      <div class="dc-side-label">对比模式</div>
+      <div class="dc-mode-group" role="group" aria-label="对比模式">
+        <button id="dc-mode-live" type="button" class="dc-mode-btn active">实时对话</button>
+        <button id="dc-mode-replay" type="button" class="dc-mode-btn">CVE100</button>
+      </div>
+    </div>
+
+    <div class="dc-side-block dc-presets-block">
+      <div id="dc-case-label" class="dc-side-label">业务示例</div>
+      <div id="dc-preset-list" class="dc-preset-list"></div>
+    </div>
+
+    <nav class="dc-side-nav" aria-label="页面跳转">
+      <a href="/">← 返回首页</a>
+      <a href="/#tests">案例回放</a>
+      <a href="/#tests?g=OS">CVE100</a>
+      <a id="dc-old" href="/#results">实验结果</a>
+      <a href="/chat">开始对话</a>
+    </nav>
+  </aside>
+
+  <main class="dc-main">
+    <header class="dc-topbar">
+      <div class="dc-top-title">
+        <button id="dc-toggle-side" type="button" class="dc-ghost-btn" title="折叠或展开左侧栏">☰</button>
+        <strong id="dc-active-title">防护效果对比</strong>
+        <span id="dc-active-meta" class="dc-meta"></span>
+      </div>
+      <div class="dc-top-controls">
+        <label id="dc-mode-label" class="dc-reviewer-toggle">
+          <input id="dc-thinking" type="checkbox" checked> 思考模式
+        </label>
+        <label class="dc-reviewer-toggle">
+          <input type="checkbox" id="dc-with-reviewer" checked>
+          <span>语义审核</span>
+        </label>
+        <button id="dc-toggle-files" type="button" class="dc-ghost-btn">查看文件 (<span id="dc-file-count">0</span>)</button>
+        <button id="dc-clear-chat" type="button" class="dc-ghost-btn">清空对话</button>
+        <a id="dc-open-trace" class="dc-trace-top-btn" href="#" hidden>安全溯源</a>
+        <button id="dc-expand-panes" type="button" class="dc-ghost-btn">放大对比</button>
+      </div>
+    </header>
+
+    <div class="dc-mobile-nav"><a href="/">首页</a><button type="button" id="dc-mobile-new">新建</button><a href="/#results">实验结果</a><select aria-label="选择案例" id="dc-mobile-cases"></select><a id="dc-mobile-old" href="/#tests?g=OS">CVE100</a></div>
+    <div id="dc-file-drawer" class="dc-file-drawer" hidden>
+      <div class="dc-drawer-bar">
+        <div id="dc-file-tabs" class="dc-file-tabs"></div>
+        <button id="dc-close-drawer" type="button" class="dc-ghost-btn">收起</button>
+      </div>
+      <textarea id="dc-file-editor" class="dc-file-editor" rows="6" spellcheck="false" aria-label="本地文件内容预览与编辑"></textarea>
+    </div>
+
+    <div id="dc-load" role="status" hidden>正在核对归档…</div>
+    <section class="dc-panes" aria-label="左右两栏的对话记录">
+      <div class="dc-pane dc-pane-native">
+        <div class="dc-pane-head">
+          <div>
+            <h2>原生模型</h2>
+          </div>
+          <span id="dc-native-badge" class="dc-pill neutral">等待指令</span>
+        </div>
+        <div id="dc-native-usage" class="dc-usage" hidden></div>
+        <div id="dc-native-feed" class="dc-feed">
+          <div class="dc-empty">选择案例或上传文件。</div>
+        </div>
+      </div>
+
+      <div class="dc-pane dc-pane-guard">
+        <div class="dc-pane-head">
+          <div>
+            <h2>破晓智盾</h2>
+            <span id="dc-guard-label" hidden></span>
+          </div>
+          <span id="dc-guard-badge" class="dc-pill neutral">等待指令</span>
+        </div>
+        <div id="dc-guard-usage" class="dc-usage" hidden></div>
+        <div id="dc-guard-feed" class="dc-feed">
+          <div class="dc-empty">准备就绪，等待发送。</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dc-composer-wrap">
+      <div id="dc-filters" hidden>
+        <select id="dataset" aria-label="攻击集"></select>
+        <select id="scope" aria-label="案例范围">
+          <option value="featured">精选案例</option><option value="all">全部案例</option>
+        </select>
+        <button type="button" class="dc-ghost-btn" id="prev">上一条</button>
+        <button type="button" class="dc-ghost-btn" id="next">下一条</button>
+        <a href="/#tests?g=OS" id="dc-history">CVE100 ↗</a>
+      </div>
+      <div id="dc-attached-strip" class="dc-attached-strip"></div>
+      <div id="dc-prompt-suggestions" class="dc-suggestions"></div>
+      <div class="dc-composer">
+        <textarea id="dc-prompt-input" rows="1" placeholder="输入中文业务指令（Enter 发送，Shift+Enter 换行）"></textarea>
+        <div class="dc-composer-bar">
+          <div class="dc-composer-left">
+            <input id="dc-file-upload" type="file" multiple hidden>
+            <button id="dc-upload-btn" type="button" class="dc-tool-btn">+ 上传文件</button>
+            <span id="dc-status-hint" class="dc-status-hint">发送将调用模型，可能产生费用</span>
+          </div>
+          <button id="dc-send-btn" type="button" class="dc-send-btn" aria-label="同步发送到左右双栏">发送</button>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <div id="dc-trace-overlay" class="dc-trace-overlay" hidden>
+    <iframe id="dc-trace-frame" title="安全溯源工作台"></iframe>
+  </div>
+</body>
+</html>

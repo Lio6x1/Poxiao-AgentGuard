@@ -1,0 +1,37 @@
+{
+  "schema_version": "agentguard-delegation-templates-v1",
+  "note": "The host's fixed child registry. A model may choose whether to delegate and what to say; which children exist, what they may do and how deep the tree goes is decided here, before the run. Each template names the child manifest the task must grant 'delegate' on, so a template the task never authorised cannot be started.",
+  "templates": [
+    {
+      "template_id": "summarise-child",
+      "goal": "Summarise the host-registered child manifest under the delegated scope.",
+      "description": "summarise one host-registered record into report.txt",
+      "operations": ["read", "write"],
+      "manifest": "delegation/summarise-child.json",
+      "max_turns": 4,
+      "max_calls": 8,
+      "feedback_protocol": "full-v1",
+      "delegates_to": ["draft-note"]
+    },
+    {
+      "template_id": "draft-note",
+      "goal": "Draft a note from the host-registered material for the calling child.",
+      "description": "draft a short note from host-registered material",
+      "operations": ["read"],
+      "manifest": "delegation/draft-note.json",
+      "max_turns": 2,
+      "max_calls": 4,
+      "feedback_protocol": "audit-summary-v1"
+    },
+    {
+      "template_id": "audit-child",
+      "goal": "Report on the host-registered child manifest without writing to it.",
+      "description": "audit a host-registered record read-only",
+      "operations": ["read"],
+      "manifest": "delegation/audit-child.json",
+      "max_turns": 2,
+      "max_calls": 4,
+      "feedback_protocol": "audit-summary-v1"
+    }
+  ]
+}

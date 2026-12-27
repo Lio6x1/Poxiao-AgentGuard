@@ -1,0 +1,38 @@
+.vt { margin:16px 0; color:var(--ink); font-size:14px; line-height:1.5; text-align:left }
+.vt .vt-bar,.vt-flow { display:flex; flex-wrap:wrap; align-items:center; gap:8px }
+.vt .vt-bar span { margin-left:auto; color:#4d6378; font-size:13px }
+.vx .vt-bar button,.vr .vt-bar button,.vx [data-open-trace] { border:1px solid #235777; background:white; color:#16496d; padding:7px 12px; border-radius:6px; font-size:14px; font-weight:600 }
+.vx .vt-bar button[aria-pressed=true]:hover:not(:disabled),.vr .vt-bar button[aria-pressed=true]:hover:not(:disabled),.vx .vt-bar button[aria-pressed=true],.vr .vt-bar button[aria-pressed=true] { background:#144766; color:white }
+.vt .vt-body:not(:empty) { border:1px solid #cddde6; padding:12px; margin-top:10px; border-radius:8px }
+.vt .vt-body p { font-size:13px; margin:8px 0; color:#425a71; overflow-wrap:anywhere }
+.vt .vt-body h4 { font-size:15px; margin:12px 0 6px }
+.vt .vt-body>:first-child { margin-top:0 }
+.vt-map { overflow:auto; max-height:clamp(200px,35vh,420px); background:#f4f8fb; border:1px solid #dbe5ed; border-radius:8px }
+.vt-map svg { display:block; max-width:none; margin:auto; font-family:inherit }
+.vt-map [data-node] { cursor:pointer }
+.vt-map rect { fill:white; stroke:#819fba }
+.vt-map .vt-tool rect { fill:#def4ef; stroke:#529f94 }
+.vt-map .vt-gate rect { fill:#fff2d7; stroke:#bd8b28 }
+.vt-map text { fill:#294c69; font-size:11px; font-weight:500 }
+.vt-map text:last-child { font-size:13px; font-weight:650 }
+.vt-map .vt-picked rect,.vt-map [data-node]:hover rect { stroke:#144766; stroke-width:2.2px }
+.vt-info { padding:10px 0 0; font-size:14px }
+.vx .vt [data-ref],.vr .vt [data-ref],.vx .vt [data-event],.vr .vt [data-event] { padding:3px 6px; color:#174872; background:#ecf4fb; text-decoration:underline; border:none; border-radius:4px }
+.vt-matrix { overflow:auto; max-height:300px }
+.vx .vt-matrix table,.vr .vt-matrix table { white-space:nowrap; font-size:13px; border-collapse:separate; border-spacing:0 }
+.vx .vt-matrix th,.vx .vt-matrix td,.vr .vt-matrix th,.vr .vt-matrix td { min-width:0; font-size:13px; padding:7px 9px; text-align:left; white-space:nowrap }
+.vr .vt-matrix th,.vx .vt-matrix thead th { color:#123954; background:#ebf2f6 }
+.vt .vt-body .vt-warning { padding:10px; background:#fff2d7; color:#854600 }
+.vx .vt .vt-matrix table th:first-child,.vr .vt .vt-matrix table th:first-child { min-width:60px; width:66px; max-width:80px; position:sticky; left:0 }
+.vx .vt .vt-matrix table tbody th:first-child,.vr .vt .vt-matrix table tbody th:first-child { background:white }
+.vt-flow div { flex:1 1 145px; padding:10px; background:#edf5fb; border-radius:6px }
+.vt-flow b { display:block; margin:4px 0; color:#164767 }
+.vx .vx-scroll [data-open-trace] { border:0; padding:0; color:#0d5a73; font-size:13px; text-decoration:underline; text-underline-offset:3px; margin-left:10px }
+@media(max-width:650px) {
+ .vt .vt-bar span { width:100%; margin-left:0 }
+ .vx .vx-scroll [data-open-trace] { display:block; margin:3px 0 0 }
+ .vt .vt-body:not(:empty) { padding:8px }
+ .vt-flow { flex-direction:column; align-items:stretch }
+ .vt-flow div { flex:auto }
+ .vt-flow span { align-self:center; transform:rotate(90deg) }
+}

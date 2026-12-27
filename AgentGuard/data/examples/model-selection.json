@@ -1,0 +1,5 @@
+{
+  "backend": "api",
+  "api_profile": "data/v5_api_model_profile.json",
+  "local_fallback": false
+}

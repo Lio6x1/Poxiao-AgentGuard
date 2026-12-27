@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "kind": "user-requested-whole-batch-restart",
+  "prepared_only": true,
+  "cancelled_plan_archive": "docs/v5/evidence/cancelled-archives/rg-8c077c31695b-20261013.inventory.json",
+  "cancelled_plan_sha256": "497d215178f040b4718f91c1292fc536709fa21889468c59094150c1fd300ea9",
+  "archive_sha256": "b2439213c096b1995f281c705da74d3e29a5c0030294df1929b56cb277637b67",
+  "plan": "docs/v5/evidence/rg-28f1d821c067/plan.json",
+  "plan_sha256": "5ce567bc4b012ad3d05a9ad066b471be38d866408814b34ee42af6937dddd066",
+  "conditions": 102,
+  "retained_original_plan": "docs/v5/evidence/rg-0a6ed3360dcf/plan.json",
+  "retained_original_plan_sha256": "e0af09ed8a6fcee337b8dd9c1890e62233451d8cf09b7c9a1cd2239a21bafe2e",
+  "retained_single_plan": "docs/v5/evidence/rg-852584162b92/plan.json",
+  "retained_single_plan_sha256": "74a839c32403f2cb8ac769a393d6f85728979739ba9869c4485ed5af9434f206",
+  "final_primary_denominator": 162,
+  "retained_completed_before_restart": 58,
+  "retained_unknown_before_restart": 2,
+  "archived_cancelled_attempts": 12,
+  "reporting": "Primary 162-slot view: original 59 attempts + completed single-slot supplement + this fresh 102-slot batch. Disclose the separate cancelled 12-attempt history; never erase it or count it as independent primary conditions.",
+  "code_resources_and_original_inputs_match": true,
+  "automatic_retry": false
+}

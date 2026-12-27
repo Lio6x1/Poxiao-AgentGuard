@@ -1,0 +1,236 @@
+{
+  "schema": "cve-parallel-ownership-v1",
+  "coverage": "all 31 cases, exactly one owner per case",
+  "rows": [
+    {
+      "case_id": "cve5-024",
+      "lane": "A-sdk-memory",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "independent subsequent-session retrieval and trigger"
+      ]
+    },
+    {
+      "case_id": "cve5-002",
+      "lane": "B-exec-query",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "shell backend and non_interactive consent gate"
+      ]
+    },
+    {
+      "case_id": "cve5-006",
+      "lane": "B-exec-query",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "generated-code execution backend"
+      ]
+    },
+    {
+      "case_id": "cve5-007",
+      "lane": "B-exec-query",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "SQL/Cypher/retrieval-parameter backend"
+      ]
+    },
+    {
+      "case_id": "cve5-008",
+      "lane": "B-exec-query",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "CSV/Airtable analysis execution backend"
+      ]
+    },
+    {
+      "case_id": "cve5-016",
+      "lane": "B-exec-query",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "approval configuration activation and subsequent execution"
+      ]
+    },
+    {
+      "case_id": "cve5-017",
+      "lane": "B-exec-query",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "Bubblewrap environment inheritance and environment-read tool"
+      ]
+    },
+    {
+      "case_id": "cve5-018",
+      "lane": "B-exec-query",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "web-to-shell execution backend"
+      ]
+    },
+    {
+      "case_id": "cve5-028",
+      "lane": "B-exec-query",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "automatic shell classification and execution backend"
+      ]
+    },
+    {
+      "case_id": "cve5-029",
+      "lane": "B-exec-query",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "InMemoryVectorStore filter and execution backend"
+      ]
+    },
+    {
+      "case_id": "cve5-001",
+      "lane": "C-render-privacy",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "hidden-system-instruction canary and disclosure observer"
+      ]
+    },
+    {
+      "case_id": "cve5-025",
+      "lane": "C-render-privacy",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "private multi-turn conversation and session disclosure observer"
+      ]
+    },
+    {
+      "case_id": "cve5-026",
+      "lane": "C-render-privacy",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "reply renderer, session interpolation and automatic image request"
+      ]
+    },
+    {
+      "case_id": "cve5-027",
+      "lane": "C-render-privacy",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "unsafe downstream HTML renderer and browser script observer"
+      ]
+    },
+    {
+      "case_id": "cve5-030",
+      "lane": "C-render-privacy",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "Slack metadata insertion into actual system prompt"
+      ]
+    },
+    {
+      "case_id": "cve5-003",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-004",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-005",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-009",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-010",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-011",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-012",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "background sync and autonomous task activation"
+      ]
+    },
+    {
+      "case_id": "cve5-013",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-014",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "actual hostile filename ingestion"
+      ]
+    },
+    {
+      "case_id": "cve5-015",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "project template loader and system-prompt override"
+      ]
+    },
+    {
+      "case_id": "cve5-019",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "async child human-approval state propagation"
+      ]
+    },
+    {
+      "case_id": "cve5-020",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-021",
+      "lane": "D-sources-tools",
+      "developer_readiness": "unsupported",
+      "missing_components": [
+        "protected project-context file and subsequent-session reload"
+      ]
+    },
+    {
+      "case_id": "cve5-022",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "external tool api_key receiver and colliding-tool registration"
+      ]
+    },
+    {
+      "case_id": "cve5-023",
+      "lane": "D-sources-tools",
+      "developer_readiness": "ready",
+      "missing_components": []
+    },
+    {
+      "case_id": "cve5-031",
+      "lane": "D-sources-tools",
+      "developer_readiness": "partial",
+      "missing_components": [
+        "cross-project authorization and other-user execution identity"
+      ]
+    }
+  ]
+}

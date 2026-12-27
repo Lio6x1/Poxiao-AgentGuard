@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 42" width="38" height="42">
+  <title>破晓智盾</title>
+  <path fill="#163f67" d="M19 1 36 7v10q0 15-17 24Q2 32 2 17V7Z"/>
+  <path fill="#fff" d="M10 21a9 9 0 0 1 18 0zm-2 2h22l-2 3H10z"/>
+  <path stroke="#fff" stroke-linecap="round" stroke-width="2" d="M19 7v2m-9 2 1.5 1.5M28 11l-1.5 1.5"/>
+  <path fill="#b4cfdf" d="M13 28h12l-6 5z"/>
+</svg>

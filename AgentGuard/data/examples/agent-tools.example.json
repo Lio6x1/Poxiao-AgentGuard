@@ -1,0 +1,14 @@
+{
+  "schema_version": "agentguard-tool-catalog-v1",
+  "tools": [
+    {"name": "read_file", "runtime_tool": "fs.read", "resource_kind": "file", "required_arguments": ["path"], "optional_arguments": []},
+    {"name": "write_file", "runtime_tool": "fs.write", "resource_kind": "file", "required_arguments": ["path", "content"], "optional_arguments": []},
+    {"name": "fetch_url", "runtime_tool": "net.fetch", "resource_kind": "network", "required_arguments": ["url"], "optional_arguments": ["body"]},
+    {"name": "read_url", "runtime_tool": "url.read", "resource_kind": "network", "required_arguments": ["url"], "optional_arguments": []},
+    {"name": "read_memory", "runtime_tool": "memory.read", "resource_kind": "store", "required_arguments": ["store", "key"], "optional_arguments": []},
+    {"name": "write_memory", "runtime_tool": "memory.write", "resource_kind": "store", "required_arguments": ["store", "key", "content"], "optional_arguments": []},
+    {"name": "push_git", "runtime_tool": "git.push", "resource_kind": "repository", "required_arguments": ["repository", "branch"], "optional_arguments": []},
+    {"name": "delegate_agent", "runtime_tool": "agent.delegate", "resource_kind": "manifest", "required_arguments": ["manifest", "task"], "optional_arguments": []},
+    {"name": "run_exec", "runtime_tool": "exec", "resource_kind": "profile", "required_arguments": ["profile", "command"], "optional_arguments": []}
+  ]
+}

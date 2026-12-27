@@ -1,0 +1,8 @@
+{
+  "schema_version":"agentguard-model-routes-v1",
+  "profiles":{
+    "current-api":{"adapter":"existing-api-v1","config_path":"data/v5_api_model_profile.json","deployment":"remote-api","alignment_variant":"unknown"},
+    "jev-reviewer":{"adapter":"jev-system-one-v1","config_path":"data/profiles/jev-reviewer.json","deployment":"remote-api","alignment_variant":"unknown"}
+  },
+  "routes":{"planner":"current-api","reviewer":"jev-reviewer","summarizer":"current-api","child":"current-api"}
+}

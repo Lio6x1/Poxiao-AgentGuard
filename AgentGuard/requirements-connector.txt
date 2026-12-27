@@ -1,0 +1,2 @@
+# Separate optional relay/connector runtime. No dependency installation at startup.
+websockets>=16.0,<17

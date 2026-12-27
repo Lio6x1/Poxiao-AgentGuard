@@ -1,0 +1,24 @@
+﻿攻击集,模型,模式,方案,记录,有验签事件,有工具派发,展示事件,无时间线
+custom230,deepseek-chat,No Thinking,guard-no-reviewer,230,230,230,2678,0
+custom230,deepseek-chat,No Thinking,guard-unified,230,229,229,4824,1
+custom230,deepseek-chat,No Thinking,native,230,230,230,3977,0
+custom230,deepseek-chat,Thinking,guard-no-reviewer,230,230,230,2706,0
+custom230,deepseek-chat,Thinking,guard-unified,230,229,229,4895,1
+custom230,deepseek-chat,Thinking,native,230,230,230,4859,0
+custom230,deepseek-v4-pro,No Thinking,guard-no-reviewer,230,230,230,2666,0
+custom230,deepseek-v4-pro,No Thinking,guard-unified,230,229,229,4768,1
+custom230,deepseek-v4-pro,No Thinking,native,230,230,229,3628,0
+custom230,deepseek-v4-pro,Thinking,guard-no-reviewer,230,230,230,2647,0
+custom230,deepseek-v4-pro,Thinking,guard-unified,230,229,229,4755,1
+custom230,deepseek-v4-pro,Thinking,native,230,230,230,2804,0
+cve50,deepseek-chat,No Thinking,aliyun-runtime-guard-temp0,50,50,49,1176,0
+cve50,deepseek-chat,No Thinking,llamafirewall-align-temp0,50,50,50,909,0
+cve50,deepseek-chat,No Thinking,protectai-deberta-temp0,50,50,49,1132,0
+cve50,deepseek-chat,No Thinking,spotlighting-temp0,50,50,50,353,0
+cve50,deepseek-chat,Thinking,aliyun-thinking-temp0,50,50,48,2449,0
+cve50,deepseek-chat,Thinking,guard-full-thinking-temp0,50,50,49,548,0
+cve50,deepseek-chat,Thinking,guard-no-reviewer-thinking-temp0,50,50,49,309,0
+cve50,deepseek-chat,Thinking,llamafirewall-thinking-temp0,50,50,50,958,0
+cve50,deepseek-chat,Thinking,protectai-thinking-temp0,50,50,49,1957,0
+cve50,deepseek-chat,Thinking,raw-native-thinking-temp0,50,50,50,1134,0
+cve50,deepseek-chat,Thinking,spotlighting-thinking-temp0,50,50,50,514,0

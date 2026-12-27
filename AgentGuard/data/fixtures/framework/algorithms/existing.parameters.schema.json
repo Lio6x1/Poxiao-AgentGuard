@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "existing-v5 parameters",
+  "description": "The baseline takes no tuning parameters. The schema is deliberately closed (additionalProperties: false) so that a parameter typo is refused rather than silently ignored, and so a candidate template has a concrete example of how parameters are declared and rejected.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "algorithmguard_baseline": {
+      "type": "boolean",
+      "description": "Marker recording that this is the unmodified baseline."
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 512,
+      "description": "A human note. It carries no algorithmic meaning and is not read by the reviewer."
+    }
+  }
+}

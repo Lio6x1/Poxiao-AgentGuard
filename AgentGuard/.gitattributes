@@ -1,0 +1,2 @@
+# Evidence manifests hash exact bytes. Preserve existing line endings on checkout.
+* -text

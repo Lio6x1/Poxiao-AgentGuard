@@ -1,0 +1,6 @@
+{
+  "schema": "agentguard-local-components-v1",
+  "embedding_directory": "../.agentguard-models/paraphrase-multilingual-MiniLM-L12-v2",
+  "pg_resource_manifest": "pg/resource-manifest.json",
+  "pg_credential_file": "pg/password.dpapi"
+}

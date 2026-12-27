@@ -1,0 +1,40 @@
+{
+  "schema_version": "agentguard-host-v1",
+  "host_id": "team-handoff-baseline-offline",
+  "model_routes_path": "data/examples/agent-models.scripted.example.json",
+  "execution_kind": "scripted",
+  "algorithm": {
+    "id": "agentguard-unified-v1",
+    "protocol": "features",
+    "semantic_scope": "global-v1",
+    "semantic_drift_action": "confirm-v1",
+    "focus_uncertain": false,
+    "feedback_protocol": "full-v1",
+    "parameters_path": null
+  },
+  "capacity_profile": "provider-v1",
+  "resources_manifest_path": null,
+  "policy_path": "data/examples/agent-policy.example.json",
+  "security_resources_path": "data/examples/agent-security-resources.example.json",
+  "business_root": "data/fixtures/agent_tasks/python_package",
+  "control_root": "data/examples",
+  "tool_catalog_path": "data/examples/agent-tools.example.json",
+  "delegation_templates_path": "data/examples/agent-delegation.example.json",
+  "memory": {
+    "dsn_env": "AGENTGUARD_MEMORY_DSN",
+    "namespace_prefix": "agentguard",
+    "embedding_resource_id": "minilm-multilingual-v1",
+    "load_keys": []
+  },
+  "checkpoint": {
+    "dsn_env": "AGENTGUARD_CHECKPOINT_DSN"
+  },
+  "context": {
+    "trigger_tokens": 80000,
+    "keep_messages": 20,
+    "trim_tokens": 4000
+  },
+  "sdk_max_concurrency": 1,
+  "exec_profile_id": null,
+  "large_document_support": "deferred_by_user"
+}

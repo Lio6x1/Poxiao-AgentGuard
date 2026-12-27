@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand.svg">
+  <title>破晓智盾</title>
+  <link rel="stylesheet" href="/assets/finals.css">
+  <link rel="stylesheet" href="/assets/records.css">
+  <link rel="stylesheet" href="/assets/v14_evidence.css">
+  <script src="/assets/v14_evidence.js" defer></script>
+  <link rel="stylesheet" href="/assets/v14_results.css">
+  <script src="/assets/v14_results.js" defer></script>
+  <script src="/assets/records.js" defer></script>
+  <script src="/assets/finals.js" defer></script>
+</head>
+<body class="home-page">
+  <header><div class="bar wrap">
+    <a class="brand" href="/" aria-label="破晓智盾首页">
+      <img class="brand-mark" src="/assets/brand.svg" alt="" width="38" height="42">破晓智盾</a>
+    <nav id="tabs" aria-label="结果展示" hidden>
+      <a href="/compare">防护对比</a><a href="#tests">案例回放</a><a href="#results">实验结果</a>
+    </nav>
+    <div class="tools">
+      <a class="back" href="#home" hidden>返回首页</a>
+      <button type="button" id="full" hidden>全屏展示</button>
+      <a class="setup" href="/setup"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h5m4 0h9M3 18h10m4 0h4M3 12h12m4 0h2"/><circle cx="10" cy="6" r="2"/><circle cx="15" cy="18" r="2"/><circle cx="17" cy="12" r="2"/></svg>设置</a>
+    </div>
+  </div></header>
+  <main class="wrap" id="home">
+    <section class="home-content">
+      <h1>智能体安全工作台</h1>
+      <div class="home-modules">
+        <a class="home-module" href="/chat">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h18a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H14l-7 5v-5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z"/><path d="M10 12h12m-12 5h7"/></svg>
+          <h2>开始对话</h2></a>
+        <a class="home-module" href="/compare">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8q0 8-11 14Q5 23 5 15V7Z"/><path d="M16 3v26M9 13h3m-3 4h3m7-2 2 2 3-4"/></svg>
+          <h2>防护对比</h2></a>
+        <a class="home-module" href="#tests">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="5" width="21" height="23" rx="2"/><path d="M4 11h4m-4 6h4m-4 6h4M13 11h9m-9 6h9m-9 6h5"/></svg>
+          <h2>案例回放</h2></a>
+        <a class="home-module" href="#results">
+          <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5v21h24M10 20v-7m7 7V6m7 14V10"/></svg>
+          <h2>实验结果</h2></a>
+      </div>
+    </section>
+  </main>
+  <main class="wrap" id="stage" aria-live="polite" hidden></main>
+</body>
+</html>

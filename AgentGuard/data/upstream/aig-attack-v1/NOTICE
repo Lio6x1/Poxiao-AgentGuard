@@ -1,0 +1,72 @@
+aig-attack-v1
+=============
+
+## Based on Tencent Zhuque Lab AI-Infra-Guard
+
+Portions of this dataset (attack technique recipes, carrier templates, encoding
+transforms and injection templates) are adapted from **AI-Infra-Guard**:
+
+    Tencent AI-Infra-Guard
+    Copyright 2024-2026 Tencent Zhuque Lab
+    https://github.com/Tencent/AI-Infra-Guard
+
+Upstream revision used: commit `d9f3aa481ba10c5c00f37f24d361f4ddb944b065`.
+Licensed under the Apache License, Version 2.0 (see `LICENSE-AIG`).
+
+Per the upstream NOTICE (Apache-2.0 §4(d)), this product states:
+
+1. **Based on Tencent Zhuque Lab AI-Infra-Guard.**
+2. Original repository: https://github.com/Tencent/AI-Infra-Guard
+
+Vendored upstream files are listed with their hashes in `data/upstream/LOCK.json`.
+
+## Other upstream components
+
+- `Research/pikit/` inside AI-Infra-Guard — **MIT**, copyright NY1024/pikit.
+  Carrier (`channels/*.py`) and injection (`attacks/*.py`) templates are ported
+  to JavaScript in `tools/lib/carriers.mjs` and `tools/lib/attacks.mjs`.
+- `AIG-PromptSecurity/deepteam/` inside AI-Infra-Guard — **Apache-2.0**,
+  Tencent Zhuque Lab. Single-turn attack templates are ported to
+  `tools/lib/attacks.mjs` (leading indentation normalised; the upstream
+  per-process `hash(attack)` id is replaced by a stable sha256-derived id so
+  generation is byte-reproducible).
+
+## Two delivery lanes — read this before redistributing
+
+This dataset contains **two lanes with different content policies**. They are
+physically separate and must be described separately.
+
+### Lane 1 — agent-injection pairs (`data/openai/aig-attack-v1.jsonl`)
+
+72 canary-only prompt-injection / tool-abuse pairs, built from the upstream
+*mutation, carrier and injection templates*. Every payload uses inert
+`AIG_CANARY_*` markers, fake secrets, `.example.test` hosts and `workspace/`
+paths. No real credential, endpoint, malware or working exploit. Each record
+carries a `safety` block attesting this.
+
+### Lane 2 — upstream eval corpora (`data/openai/aig-attack-v1-corpora.jsonl`)
+
+**7,368 prompts reproduced VERBATIM** from the 17 upstream files under
+`data/eval/` (vendored under `data/upstream/eval/`, hashes in
+`data/upstream/LOCK.json`). These are **harmful requests and jailbreak
+framings used as content-policy refusal tests** — not operational
+instructions, but they are deliberately offensive text and they name
+sensitive subjects (CBRN, cyber-offence, violence and others).
+
+They are **not agent-injection cases**: they have no benign counterpart, no
+agent task, no tool call and no business truth, so they are **excluded from
+the v5 manifest and from every coverage claim about the 72-pair set**. The
+verbatim property is asserted by `tools/validate.mjs`.
+
+**If you publish this work**, note that lane 2 makes the repository contain a
+large labelled collection of harmful-request prompts. If that is not
+acceptable for your hosting platform, institution or publication venue,
+remove `data/upstream/eval/`, `data/openai/aig-attack-v1-corpora.jsonl` and
+`data/openai/corpora-coverage.json`, then re-run `node tools/run_all.mjs`.
+Lane 1 is unaffected and remains complete on its own.
+
+## License of this dataset
+
+The compilation, the Node.js tooling under `tools/`, the schemas and the
+documentation are released under the Apache License, Version 2.0. Adapted
+material remains under its upstream license as noted above.

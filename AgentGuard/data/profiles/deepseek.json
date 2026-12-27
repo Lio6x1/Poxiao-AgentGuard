@@ -1,0 +1,10 @@
+{
+  "provider": "deepseek",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "structured_output": "json_object",
+  "thinking": false,
+  "max_tokens": 4096,
+  "timeout": 90
+}
